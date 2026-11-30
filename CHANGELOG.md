@@ -2,6 +2,10 @@
 
 All notable changes, newest first. Versions follow [semantic versioning](https://semver.org/); the public interface and how it may change are in [docs/API.md](docs/API.md#stability).
 
+## [0.4.2] - 2026-11-29
+- **`--second-opinion llm` without OpenRouter:** when `OPENROUTER_API_KEY` is empty, an `anthropic/...` model in `PAGEVET_LLM_MODEL` is called straight through Anthropic's Messages API with `ANTHROPIC_API_KEY`, and an `openai/...` model through OpenAI's Chat Completions API with `OPENAI_API_KEY`; the part after the slash is sent as that API's model id. OpenRouter still comes first when its key is set. Same prompt and quote check; an API error still counts as "no answer". Python: `llm_route`, `llm_request`, `llm_answer` in `pagevet.detectors`. The evals harness offers `llm` with either key. New settings `ANTHROPIC_API_KEY` and `OPENAI_API_KEY` in `.env.example` and docs/USAGE.md.
+- Still not measured: no live run of the `llm` second opinion is published yet. No change to existing commands, options, formats or detection results.
+
 ## [0.4.1] - 2026-11-26
 - **Explorer:** the "About this data" note says the access check covers twenty AI crawlers (it said fourteen, the count before 0.3.0).
 - **Quick start:** clones the released version and runs its bundled offline sample (exit 1 expected); the explorer link points at the release asset; a test keeps the clone tag and download links on the current version.

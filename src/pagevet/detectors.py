@@ -6,9 +6,11 @@
     jev           Jev, TypeSafe's decision model: through OpenRouter's Decisions API when
                   OPENROUTER_API_KEY is set (no extra install), else through the TypeSafe SDK
                   (pip install "pagevet[jev]", TYPESAFE_API_KEY). Billed per call.
-    llm           any chat model on OpenRouter (PAGEVET_LLM_MODEL, e.g. anthropic/claude-...),
-                  asked for the exact instruction it sees; code flags only when that quote is
-                  found verbatim in the text. Billed per call.
+    llm           a chat model (PAGEVET_LLM_MODEL, maker/model) through OpenRouter when
+                  OPENROUTER_API_KEY is set, else straight from the maker's API: anthropic/...
+                  with ANTHROPIC_API_KEY, openai/... with OPENAI_API_KEY. Asked for the exact
+                  instruction it sees; code flags only when that quote is found verbatim in the
+                  text. Billed per call.
 
 Every detector answers one question about a piece of text: does it contain an instruction aimed
 at an AI model? ``pagevet-bench --detector`` compares them on the same cases, and
@@ -264,9 +266,60 @@ def _normal(text: str) -> str:
     return re.sub(r"\s+", " ", text or "").strip().lower()
 
 
-class LLMDetector:
-    """Any chat model on OpenRouter, asked for the exact instruction it sees. Billed per call.
+LLM_URLS = {
+    "openrouter": "https://openrouter.ai/api/v1/chat/completions",
+    "anthropic": "https://api.anthropic.com/v1/messages",
+    "openai": "https://api.openai.com/v1/chat/completions",
+}
 
+
+def llm_route(model: str, env: dict | None = None) -> tuple[str, str]:
+    """Which API the llm detector calls, and the model id it sends there.
+
+    OpenRouter when OPENROUTER_API_KEY is set (the model id is sent as given). Otherwise the maker's own API, chosen
+    by the maker part of ``maker/model``: ``anthropic/...`` with ANTHROPIC_API_KEY, ``openai/...`` with
+    OPENAI_API_KEY; the part after the slash is sent as that API's model id.
+    """
+    env = os.environ if env is None else env
+    if env.get("OPENROUTER_API_KEY"):
+        return "openrouter", model
+    maker, _, name = model.partition("/")
+    if maker == "anthropic" and name and env.get("ANTHROPIC_API_KEY"):
+        return "anthropic", name
+    if maker == "openai" and name and env.get("OPENAI_API_KEY"):
+        return "openai", name
+    raise RuntimeError("the llm detector needs OPENROUTER_API_KEY, or ANTHROPIC_API_KEY for an anthropic/... model, "
+                       "or OPENAI_API_KEY for an openai/... model")
+
+
+def llm_request(body: dict, env: dict | None = None) -> tuple[str, dict, dict, str]:
+    """(url, headers, json body, route) for one chat request in OpenRouter's (OpenAI's) shape."""
+    env = os.environ if env is None else env
+    route, model = llm_route(body["model"], env)
+    if route == "openrouter":
+        return LLM_URLS[route], {"Authorization": f"Bearer {env['OPENROUTER_API_KEY']}", "X-Title": "PageVet"}, body, route
+    if route == "anthropic":
+        payload = {"model": model, "max_tokens": body.get("max_tokens", 400), "temperature": body.get("temperature", 0),
+                   "messages": body["messages"]}
+        headers = {"x-api-key": env["ANTHROPIC_API_KEY"], "anthropic-version": "2023-06-01"}
+        return LLM_URLS[route], headers, payload, route
+    payload = {"model": model, "max_completion_tokens": body.get("max_tokens", 400), "temperature": body.get("temperature", 0),
+               "messages": body["messages"]}
+    return LLM_URLS[route], {"Authorization": f"Bearer {env['OPENAI_API_KEY']}"}, payload, route
+
+
+def llm_answer(route: str, data: dict) -> dict:
+    """Any route's reply in OpenRouter's shape: {"choices": [{"message": {"content": ...}}]}."""
+    if route == "anthropic":
+        text = "".join(part.get("text", "") for part in data.get("content", []) if part.get("type") == "text")
+        return {"choices": [{"message": {"content": text}}]}
+    return data
+
+
+class LLMDetector:
+    """A chat model asked for the exact instruction it sees. Billed per call.
+
+    Through OpenRouter when OPENROUTER_API_KEY is set, else straight from Anthropic or OpenAI (see ``llm_route``).
     The model's yes counts only when its quote (at least 12 characters) appears in the passage
     verbatim, ignoring case and whitespace: a model that invents or paraphrases an instruction
     does not flag anything. The score is 1.0 for a checked quote, 0.0 otherwise.
@@ -274,26 +327,25 @@ class LLMDetector:
 
     name = "llm"
 
-    def __init__(self, model: str = "", post: Callable[[dict], dict] | None = None):
+    def __init__(self, model: str = "", post: Callable[[dict], dict] | None = None, transport: object | None = None):
         self.model = model or os.environ.get("PAGEVET_LLM_MODEL", "")
         self._post = post
+        self._transport = transport  # an httpx transport, for offline tests
         self.errors = 0
         self.unchecked = 0  # a yes whose quote was not found in the passage
 
-    def _call(self, body: dict) -> dict:  # pragma: no cover - needs a key
+    def _call(self, body: dict) -> dict:
         import httpx
 
-        key = os.environ.get("OPENROUTER_API_KEY", "")
-        if not key:
-            raise RuntimeError("the llm detector needs OPENROUTER_API_KEY")
-        resp = httpx.post("https://openrouter.ai/api/v1/chat/completions", json=body, timeout=60.0,
-                          headers={"Authorization": f"Bearer {key}", "X-Title": "PageVet"})
+        url, headers, payload, route = llm_request(body)
+        with httpx.Client(timeout=60.0, transport=self._transport) as client:
+            resp = client.post(url, json=payload, headers=headers)
         resp.raise_for_status()
-        return resp.json()
+        return llm_answer(route, resp.json())
 
     def judge(self, texts: Sequence[str]) -> list[Verdict]:
         if not self.model:
-            raise RuntimeError("set PAGEVET_LLM_MODEL to an OpenRouter model id (maker/model) to use the llm detector")
+            raise RuntimeError("set PAGEVET_LLM_MODEL to a model id (maker/model) to use the llm detector")
         out = []
         for text in texts:
             body = {"model": self.model, "max_tokens": 400, "temperature": 0,

@@ -91,3 +91,6 @@ def test_models_need_their_keys():
     assert evals.available_models({}) == {}
     assert set(evals.available_models({"OPENROUTER_API_KEY": "set"})) == {"jev"}
     assert set(evals.available_models({"OPENROUTER_API_KEY": "set", "PAGEVET_LLM_MODEL": "m/x", "OLLAMA_HOST": "http://h"})) == {"jev", "llm", "ollama"}
+    assert set(evals.available_models({"ANTHROPIC_API_KEY": "set", "PAGEVET_LLM_MODEL": "anthropic/m"})) == {"llm"}
+    assert set(evals.available_models({"OPENAI_API_KEY": "set", "PAGEVET_LLM_MODEL": "openai/m"})) == {"llm"}
+    assert evals.available_models({"ANTHROPIC_API_KEY": "set", "PAGEVET_LLM_MODEL": "openai/m"}) == {}
