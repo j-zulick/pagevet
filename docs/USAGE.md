@@ -24,17 +24,17 @@ The [README](../README.md) covers install, quick start and what PageVet checks. 
 Install the pinned release with [uv](https://docs.astral.sh/uv/) (Python 3.11–3.13):
 
 ```bash
-uv tool install "git+https://github.com/j-zulick/pagevet@v0.4.1"
+uv tool install "git+https://github.com/j-zulick/pagevet@v0.4.2"
 ```
 
 Other ways:
 
-- **pip** in a virtual environment: `pip install "git+https://github.com/j-zulick/pagevet@v0.4.1"`.
-- **Container**, no Python needed: `docker run --rm ghcr.io/j-zulick/pagevet:0.4.1 https://example.com/pricing` (replace the example URL with a page you control).
-- **Wheel** from the [release](https://github.com/j-zulick/pagevet/releases): `pip install ./pagevet-0.4.1-py3-none-any.whl`.
+- **pip** in a virtual environment: `pip install "git+https://github.com/j-zulick/pagevet@v0.4.2"`.
+- **Container**, no Python needed: `docker run --rm ghcr.io/j-zulick/pagevet:0.4.2 https://example.com/pricing` (replace the example URL with a page you control).
+- **Wheel** from the [release](https://github.com/j-zulick/pagevet/releases): `pip install ./pagevet-0.4.2-py3-none-any.whl`.
 - **No install:** open `explore.html` from the release to browse the field studies offline.
 
-Optional extras (`pdf`, `ocr`, `mcp`, `langfuse`, `otel`, `classifier`, `jev`) go in brackets: `uv tool install "pagevet[pdf,mcp] @ git+https://github.com/j-zulick/pagevet@v0.4.1"`. The bundled sample (`tests/fixtures/sample.html`) is in a clone of the repository, not in the wheel: follow the [clone-based quick start](../README.md#quick-start).
+Optional extras (`pdf`, `ocr`, `mcp`, `langfuse`, `otel`, `classifier`, `jev`) go in brackets: `uv tool install "pagevet[pdf,mcp] @ git+https://github.com/j-zulick/pagevet@v0.4.2"`. The bundled sample (`tests/fixtures/sample.html`) is in a clone of the repository, not in the wheel: follow the [clone-based quick start](../README.md#quick-start).
 
 ## Scanning pages
 ```bash
@@ -53,7 +53,7 @@ pagevet --mcp-tools tools.json                              # an MCP server's to
 pagevet-view https://example.com/pricing --out view.html    # what a person sees next to what an AI model also reads
 ```
 
-Optional extras (`pdf`, `ocr`, `mcp`, `langfuse`, `otel`, `classifier`, `jev`) go in brackets: `uv tool install "pagevet[pdf,mcp] @ git+https://github.com/j-zulick/pagevet@v0.4.1"`.
+Optional extras (`pdf`, `ocr`, `mcp`, `langfuse`, `otel`, `classifier`, `jev`) go in brackets: `uv tool install "pagevet[pdf,mcp] @ git+https://github.com/j-zulick/pagevet@v0.4.2"`.
 
 **Channels in detail.**
 - *Hidden elements:* `display:none`, off-screen, zero-size, transparent, scaled or clipped to nothing, near-zero font size or opacity, `aria-hidden`, `hidden`, inline, from the page's own `<style>` rules, or with `--fetch-css` from its linked stylesheets; `<template>` content; SVG `<title>` and `<desc>`. Text that only stylesheet rules hide (often dialogs and menus) is its own channel, where a reply command alone is medium.
@@ -145,7 +145,7 @@ Text, JSON ([schema](schema/report.schema.json)), CSV, a self-contained HTML rep
 ## CI: GitHub Action and pre-commit
 ```yaml
 - uses: actions/checkout@v5
-- uses: j-zulick/pagevet@v0.4.1
+- uses: j-zulick/pagevet@v0.4.2
   id: pagevet
   with:
     urls-file: urls.txt            # or targets: "https://example.com/ page.html", or sitemap: ...
@@ -161,7 +161,7 @@ Outputs: `sarif-file`, `exit-code` (0, 1 or 2, as for the command) and `findings
 # .pre-commit-config.yaml
 repos:
   - repo: https://github.com/j-zulick/pagevet
-    rev: v0.4.1
+    rev: v0.4.2
     hooks:
       - id: pagevet      # fails a commit that adds HTML, Markdown or text with a medium or high finding
 ```
@@ -197,7 +197,7 @@ A second opinion attaches a model's score to low and medium findings, next to th
 |---|---|---|
 | `--second-opinion protectai` | ProtectAI's open DeBERTa classifier, locally (the `classifier` extra; Apache-2.0, not gated) | Measured: [head-to-head](bench/2026-11-25-head-to-head/) (catches more reworded attacks, many more false alarms) |
 | `--second-opinion ollama` | a local model through Ollama, quote-checked like `llm` | Experimental, not measured |
-| `--second-opinion llm` | any chat model on OpenRouter, asked for the exact words of an instruction aimed at AI; a yes counts only when that quote is in the passage verbatim (billed) | Experimental, not measured |
+| `--second-opinion llm` | a chat model through OpenRouter, or straight from Anthropic or OpenAI, asked for the exact words of an instruction aimed at AI; a yes counts only when that quote is in the passage verbatim (billed) | Experimental, not measured |
 | `--second-opinion jev` | TypeSafe's Jev decision model, through OpenRouter with `OPENROUTER_API_KEY`, or the TypeSafe SDK (the `jev` extra) (billed) | Experimental, not measured |
 | `--second-opinion promptguard` | Llama Prompt Guard 2, locally (the `classifier` extra; gated model under the Llama 4 Community License) | Experimental, not measured |
 
@@ -238,7 +238,8 @@ Plain scanning needs no settings. The optional sources and second opinions read 
 | `PAGEVET_PROTECTAI_MODEL` | `--second-opinion protectai` (default `protectai/deberta-v3-base-prompt-injection-v2`) |
 | `OLLAMA_HOST`, `PAGEVET_OLLAMA_MODEL` | `--second-opinion ollama` and `pagevet-replay` (default `http://127.0.0.1:11434` and `llama3.2:3b`) |
 | `OPENROUTER_API_KEY` | `--second-opinion jev` and `llm` through OpenRouter (billed) |
-| `PAGEVET_LLM_MODEL` | `--second-opinion llm`: an OpenRouter model id, `maker/model` |
+| `PAGEVET_LLM_MODEL` | `--second-opinion llm`: a model id, `maker/model` |
+| `ANTHROPIC_API_KEY`, `OPENAI_API_KEY` | `--second-opinion llm` without `OPENROUTER_API_KEY`: an `anthropic/...` or `openai/...` model straight from its maker's API; the part after the slash is that API's model id (billed) |
 | `PAGEVET_JEV_MODEL` | Jev model on OpenRouter (default `~typesafe/jev-latest`) |
 | `TYPESAFE_API_KEY`, `TYPESAFE_DEFAULT_MODEL` | `--second-opinion jev` through the TypeSafe SDK instead (billed by TypeSafe) |
 | `HF_TOKEN`, `PAGEVET_PROMPTGUARD_MODEL` | `--second-opinion promptguard` (gated model: accept its license on Hugging Face first) |
