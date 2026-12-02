@@ -5,7 +5,7 @@ PageVet's command-line tools are thin wrappers over a few functions you can call
 Install from GitHub (PageVet is not on PyPI):
 
 ```bash
-uv add "pagevet @ git+https://github.com/j-zulick/pagevet@v0.4.2"
+uv add "pagevet @ git+https://github.com/j-zulick/pagevet@v0.5.0"
 ```
 
 ## Scan a page you already have
@@ -151,7 +151,7 @@ save(out["report"])                                     # keep it as next time's
 
 ## Guard, replay and the local API
 
-`pagevet.guard.guard(source, html, policy="high")` returns `GuardResult(allowed, text, findings, removed)`. `pagevet.replay.replay(source, html, ask)` replays a page's findings against a model callable (prompt → answer) and returns a `Replay` or `None`. `pagevet.serve.handle(path, payload, fetcher)` is the request handler behind `pagevet-serve`. `pagevet.view.render_view(source, html)` returns the human-vs-model page; `pagevet.rules.rules_data()` the rules.
+`pagevet.guard.guard(source, html, policy="high")` returns `GuardResult(allowed, text, findings, removed)`. `pagevet.replay.replay(source, html, ask)` replays a page's findings against a model callable (prompt → answer) and returns a `Replay` or `None`. `pagevet.serve.handle(path, payload, fetcher)` is the request handler behind `pagevet-serve`; `pagevet.serve.guard_response(source, html, policy)` builds a `/guard` answer (fields in [USAGE](USAGE.md#in-the-agents-path-guard-http-api-mcp)). `pagevet.view.render_view(source, html)` returns the human-vs-model page; `pagevet.rules.rules_data()` the rules.
 
 ## Stability
 

@@ -1,0 +1,20 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/j-zulick/pagevet/tests/fixtures/serpvet/guard-response.v0.26.0.schema.json",
+  "$comment": "JSON Schema copy of SerpVet v0.26.0 guardResponseSchema (gateway/src/read/pagevet-guard.mjs, zod; Apache-2.0, https://github.com/j-zulick/serpvet/blob/v0.26.0/gateway/src/read/pagevet-guard.mjs). z.optional() means the key may be absent, not null. passthrough() means extra keys are allowed. Change this file only when SerpVet changes its schema, and name the SerpVet version in the file name.",
+  "type": "object",
+  "required": ["allowed", "text", "findings"],
+  "properties": {
+    "allowed": {"type": "boolean"},
+    "text": {"type": "string", "maxLength": 8388608},
+    "findings": {
+      "type": "array",
+      "maxItems": 10000,
+      "items": {"anyOf": [{"type": "string", "maxLength": 2000}, {"type": "object"}]}
+    },
+    "removed": {"anyOf": [{"type": "array", "maxItems": 100000}, {"type": "integer", "minimum": 0}]},
+    "receipt": {"type": "object"},
+    "max_severity": {"type": "string", "maxLength": 40}
+  },
+  "additionalProperties": true
+}

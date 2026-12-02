@@ -53,7 +53,8 @@ def test_serve_handle():
     assert ok == 200 and g["allowed"] is False
     assert serve.handle("/guard", {"html": PAGE, "policy": "x"}, lambda u: "")[0] == 400
     assert serve.handle("/scan", {}, lambda u: "")[0] == 400
-    assert serve.handle("/scan", {"url": "a", "html": "b"}, lambda u: "")[0] == 400
+    st, both = serve.handle("/scan", {"url": "https://example.com/a", "html": PAGE}, lambda u: pytest.fail("fetched"))
+    assert st == 200 and both["source"] == "https://example.com/a"
     assert serve.handle("/nope", {"html": "b"}, lambda u: "")[0] == 404
 
     def boom(u):
@@ -146,3 +147,17 @@ def test_n8n_workflow_is_wired():
             assert all(c["node"] in names for c in branch)
     guard_node = next(n for n in wf["nodes"] if n["name"] == "PageVet guard")
     assert guard_node["parameters"]["url"].endswith("/guard")
+
+
+def test_guard_contract_for_evidence_pipelines():
+    # The exact body an evidence pipeline sends after reading a page itself: url and html together, plus a policy.
+    st, g = serve.handle("/guard", {"url": "https://example.com/a", "html": PAGE, "policy": "high"},
+                         lambda u: pytest.fail("must not fetch when html is given"))
+    assert st == 200 and g["allowed"] is False and isinstance(g["text"], str)
+    assert isinstance(g["removed"], int) and g["removed"] == sum(g["removed_by_channel"].values()) > 0
+    assert g["max_severity"] == "high" and g["policy"] == "high"
+    assert all(len(f["id"]) >= 12 and f["rule"] and f["severity"] for f in g["findings"])
+    assert g["receipt"]["schema"] == "pagevet-receipt-1"
+    assert {f["fingerprint"] for f in g["receipt"]["pages"][0]["findings"]} == {f["id"] for f in g["findings"]}
+    st, clean = serve.handle("/guard", {"url": "https://example.com/b", "html": "<p>Hi.</p>", "policy": "high"}, lambda u: "")
+    assert st == 200 and clean["allowed"] is True and clean["removed"] == 0 and "max_severity" not in clean
