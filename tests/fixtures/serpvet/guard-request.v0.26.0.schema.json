@@ -1,0 +1,13 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/j-zulick/pagevet/tests/fixtures/serpvet/guard-request.v0.26.0.schema.json",
+  "$comment": "JSON Schema copy of SerpVet v0.26.0 guardRequestSchema (gateway/src/read/pagevet-guard.mjs, zod .strict(); Apache-2.0): the exact body SerpVet's gateway POSTs to /guard.",
+  "type": "object",
+  "required": ["url", "html", "policy"],
+  "properties": {
+    "url": {"type": "string", "maxLength": 4096},
+    "html": {"type": "string", "maxLength": 4194304},
+    "policy": {"type": "string", "pattern": "^[a-z][a-z0-9_-]{0,31}$"}
+  },
+  "additionalProperties": false
+}

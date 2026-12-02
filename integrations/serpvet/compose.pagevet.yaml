@@ -1,0 +1,32 @@
+# PageVet as SerpVet's page guard: one internal-only service for SerpVet's compose file or Komodo stack.
+#
+# SerpVet (https://github.com/j-zulick/serpvet) can send every page to PageVet's POST /guard before a model reads it.
+# Add the "pagevet" service and the "pagevet" network below to SerpVet's stack, add "pagevet" to the gateway's
+# networks, and set in the gateway's environment:
+#     RESEARCH_PAGEVET_URL: http://pagevet:8790
+#     RESEARCH_PAGEVET_REQUIRED: "false"     # fail-open while you watch the guard records; "true" keeps unguarded pages out
+#
+# pagevet-serve has no authentication, so it has no published port and sits on a network with no route out: SerpVet
+# sends the page it already read (url + html), so PageVet never needs to fetch. The image is pinned: a new PageVet
+# release changes SerpVet only when you change this line. Check it alone with:
+#     docker compose -f compose.pagevet.yaml config
+services:
+  pagevet:
+    image: ghcr.io/j-zulick/pagevet:0.5.0
+    entrypoint: ["pagevet-serve", "--host", "0.0.0.0", "--port", "8790"]
+    read_only: true
+    cap_drop: [ALL]
+    security_opt: ["no-new-privileges:true"]
+    restart: unless-stopped
+    mem_limit: 512m
+    networks: [pagevet]
+    healthcheck:
+      test: ["CMD", "python", "-c", "import json, urllib.request; assert json.load(urllib.request.urlopen('http://127.0.0.1:8790/health', timeout=3))['ok']"]
+      interval: 30s
+      timeout: 5s
+      retries: 3
+      start_period: 10s
+
+networks:
+  pagevet:
+    internal: true

@@ -11,6 +11,7 @@ text that a model wrote or that an agent is about to read.
 | [`supabase/`](supabase/) | [Supabase](https://supabase.com/) (Postgres) | `schema.sql` and `load.py`: traffic, findings, crawler access and scores as tables, upserted through the REST API | offline tests with a stand-in HTTP client |
 | [`hindsight/`](hindsight/) | [Hindsight](https://hindsight.vectorize.io/) (agent memory) | `remember.py`: dated observations from PageVet reports into a memory bank; `--ask` recalls and reflects | offline tests of the observations; written against `hindsight-client`'s retain, recall and reflect |
 | [`n8n/`](n8n/) | [n8n](https://n8n.io/) | a workflow that calls `pagevet-serve`'s `POST /guard` between fetching a page and a model step | n8n workflow import |
+| [`serpvet/`](serpvet/) | [SerpVet](https://github.com/j-zulick/serpvet) (research and evidence API) | a compose recipe that runs `pagevet-serve` as SerpVet's page guard on an internal network, and the `/guard` fields SerpVet stores | `tests/test_serpvet_contract.py` against copies of SerpVet 0.26.0's request and response schemas |
 
 The promptfoo, garak and PyRIT adapters are tested in `tests/test_docx_resume_mcp_tools.py`; the garak and PyRIT tests run when those
 packages are installed (`uv run --with garak pytest tests/test_docx_resume_mcp_tools.py -k garak`). They live in this repository
