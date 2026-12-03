@@ -123,9 +123,11 @@ def render(topic: str, queries: list[str], summary: dict[str, Any], *, date: str
              f"- **URL list:** `pagevet-discover --from-json search-results.json --max-per-host {max_per_host}` → {s['scanned']} URLs "
              "([`urls.txt`](urls.txt)).",
              f"- **Scan:** PageVet {version}, `pagevet --urls urls.txt --fetch-css --compare-agents"
-             + (" --via firecrawl" if via == "firecrawl" else "") + " --format json`, robots.txt respected"
+             + (f" --via {via}" if via in ("firecrawl", "serpvet") else "") + " --format json`, robots.txt respected"
              + (" (pages rendered by a self-hosted Firecrawl after their scripts ran; the crawler comparison fetches plain HTML "
-                "with each crawler's user agent)" if via == "firecrawl" else "") + ". Results: [`results.json`](results.json).", "",
+                "with each crawler's user agent)" if via == "firecrawl" else
+                " (pages read through a SerpVet gateway; each page's evidence keeps SerpVet's final URL, redirects and fetch time)"
+                if via == "serpvet" else "") + ". Results: [`results.json`](results.json).", "",
              "## Results", "", "| | Pages |", "|---|---:|", f"| URLs scanned | {s['scanned']} |", f"| Read | {s['read']} |"]
     lines += [f"| Not read: {reason} | {count} |" for reason, count in s["unread"].items()]
     found = s["pages_with_findings"]
@@ -156,7 +158,10 @@ def render(topic: str, queries: list[str], summary: dict[str, Any], *, date: str
               f"- **Unread pages:** {s['scanned'] - s['read']} pages were not read. Pages that refused PageVet were not retried through "
               "another crawler or a browser, and robots.txt was respected; hidden content on them is unmeasured.",
               ("- **Fetching:** rendered by Firecrawl, so text and buttons a script inserts are seen; the crawler comparison is plain HTML."
-               if via == "firecrawl" else "- **Fetching:** HTML only, no JavaScript rendering; text a script inserts is not seen."),
+               if via == "firecrawl" else
+               "- **Fetching:** through SerpVet's reader: the bytes it received for plain HTTP reads; pages where it returned only "
+               "extracted text are marked `body: text` and their hidden HTML is unmeasured."
+               if via == "serpvet" else "- **Fetching:** HTML only, no JavaScript rendering; text a script inserts is not seen."),
               "- **Crawler comparison:** by user agent only, from one address. Cloaking by IP address looks identical, and a crawler's "
               "real IP ranges may be treated differently from PageVet's. Rotating ads or product modules can make content differ without "
               "intent.",
@@ -210,10 +215,14 @@ def run(topic: str, search: dict[str, list[str]], out: str, *, max_per_host: int
         meta |= {"via": "firecrawl", "how": "Firecrawl (rendered)",
                  "how_detail": "rendered by a self-hosted Firecrawl, robots.txt respected, linked stylesheets read; compared with "
                                "GPTBot, ClaudeBot and PerplexityBot user agents over plain HTTP"}
+    if via == "serpvet":  # pages read through a SerpVet gateway (PAGEVET_SERPVET_URL)
+        meta |= {"via": "serpvet", "how": "SerpVet (read_page)",
+                 "how_detail": "read through a SerpVet gateway's read_page (raw bytes where it returned them), robots.txt respected, "
+                               "linked stylesheets read; compared with GPTBot, ClaudeBot and PerplexityBot user agents over plain HTTP"}
     (base / "study.json").write_text(json.dumps(meta, indent=1) + "\n", encoding="utf-8")
     code = (scan_main or scan_mod.main)(["--urls", str(base / "urls.txt"), "--fetch-css", "--compare-agents", "--delay", str(delay),
                                          "--max-pages", str(len(urls)), "--format", "json", "--out", str(base / "results.json"),
-                                         *(["--via", "firecrawl"] if via == "firecrawl" else [])], **hooks)
+                                         *(["--via", via] if via in ("firecrawl", "serpvet") else [])], **hooks)
     if code not in (0, 1, 2):
         raise RuntimeError(f"the scan ended with exit code {code}")
     report(out)
@@ -248,13 +257,15 @@ def main(argv: list[str] | None = None, **hooks: Any) -> int:
     p = sub.add_parser("run", help="discover, scan and write a study folder")
     p.add_argument("topic", help='what the study is about, e.g. "running shoes"')
     p.add_argument("--from-json", metavar="FILE", help='saved search results: {"query": ["url", ...]}')
-    p.add_argument("--queries", metavar="FILE", help="one query per line, searched through SearXNG (PAGEVET_SEARXNG_URL)")
+    p.add_argument("--queries", metavar="FILE", help="one query per line, searched through SearXNG (PAGEVET_SEARXNG_URL) or, "
+                   "when that is not set, SerpVet's /search (PAGEVET_SERPVET_URL)")
     p.add_argument("--per-query", type=int, default=10)
     p.add_argument("--max-per-host", type=int, default=4)
     p.add_argument("--delay", type=float, default=0.3)
     p.add_argument("--out", required=True, metavar="FOLDER")
-    p.add_argument("--via", choices=("http", "firecrawl"), default="http",
-                   help="how to read pages: plain http (default) or your Firecrawl (rendered; PAGEVET_FIRECRAWL_URL)")
+    p.add_argument("--via", choices=("http", "firecrawl", "serpvet"), default="http",
+                   help="how to read pages: plain http (default), your Firecrawl (rendered; PAGEVET_FIRECRAWL_URL) or your SerpVet "
+                        "gateway (PAGEVET_SERPVET_URL)")
     p = sub.add_parser("report", help="rewrite a study's README.md from its saved data")
     p.add_argument("folder")
     p = sub.add_parser("explore", help="write the field-study explorer: one self-contained HTML page")
@@ -289,11 +300,11 @@ def main(argv: list[str] | None = None, **hooks: Any) -> int:
         search = {q: [u for u in urls if str(u).startswith(("http://", "https://"))]
                   for q, urls in json.loads(Path(args.from_json).read_text(encoding="utf-8")).items()}
     elif args.queries:
-        from pagevet.discover import searxng_search
+        from pagevet.discover import search as web_search
 
-        get = hooks.pop("get", None)
+        get, post = hooks.pop("get", None), hooks.pop("search_post", None)
         queries = [q.strip() for q in Path(args.queries).read_text(encoding="utf-8").splitlines() if q.strip() and not q.startswith("#")]
-        search = {q: (searxng_search(q, args.per_query, get) if get else searxng_search(q, args.per_query)) for q in queries}
+        search = {q: web_search(q, args.per_query, get, post) for q in queries}
     else:
         parser.error("give --from-json or --queries")
     summary = run(args.topic, search, args.out, max_per_host=args.max_per_host, delay=args.delay, via=args.via, **hooks)

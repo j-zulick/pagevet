@@ -18,13 +18,18 @@
           "sha256": { "type": "string" },
           "fetched_at": { "type": "string" },
           "fetched_via": { "type": "string" },
+          "body": { "enum": ["raw", "text"], "description": "--via serpvet: raw = the response bytes SerpVet's reader received; text = SerpVet's extracted text (no raw bytes were returned, so hidden HTML could not be checked)" },
+          "final_url": { "type": "string", "description": "--via serpvet: the URL SerpVet ended on after redirects" },
+          "redirects": { "type": "array", "description": "--via serpvet: SerpVet's redirect record, as it returned it" },
+          "content_hash": { "type": "string", "description": "--via serpvet: SerpVet's hash of its extracted text" },
+          "http_status": { "type": "integer", "description": "--via serpvet: the page's HTTP status, when SerpVet returned the raw bytes" },
           "fetch": {
             "type": "object",
-            "description": "1.x, with --via auto: which fetcher read the page, every attempt in order, and the total time",
+            "description": "With --via auto or --via serpvet: which fetcher read the page, every attempt in order, and the total time",
             "required": ["how", "attempts", "ms"],
             "additionalProperties": false,
             "properties": {
-              "how": { "enum": ["http", "firecrawl", "crawlee"] },
+              "how": { "enum": ["http", "firecrawl", "crawlee", "serpvet"] },
               "ms": { "type": "integer", "minimum": 0 },
               "attempts": {
                 "type": "array",
@@ -33,7 +38,7 @@
                   "required": ["via", "ok", "ms", "reason"],
                   "additionalProperties": false,
                   "properties": {
-                    "via": { "enum": ["http", "firecrawl", "crawlee"] },
+                    "via": { "enum": ["http", "firecrawl", "crawlee", "serpvet"] },
                     "ok": { "type": "boolean" },
                     "ms": { "type": "integer", "minimum": 0 },
                     "reason": { "type": "string", "description": "why this step didn't produce the page; empty for the one that did" }

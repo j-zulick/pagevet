@@ -1,0 +1,3 @@
+run_at,query,target_rank,ai_overview_trigger_rate,ai_overview_segment,ai_overview_cited_domains
+2026-12-01,best gooseneck kettle,2,1,ai_overview_cited,reviews.example brightkettle.example
+2026-12-01,quiet kettle for office,1,0,no_ai_overview,

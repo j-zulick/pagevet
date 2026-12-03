@@ -1450,7 +1450,7 @@ def read_evidence(source: str, body: str, via: str = "http") -> dict:
     import hashlib
     from datetime import datetime
 
-    how = (via if via in ("firecrawl", "crawlee") else "http") if _is_url(source) else ("stdin" if source == "-" else "file")
+    how = (via if via in ("firecrawl", "crawlee", "serpvet") else "http") if _is_url(source) else ("stdin" if source == "-" else "file")
     return {"sha256": hashlib.sha256(body.encode("utf-8", "replace")).hexdigest(),
             "fetched_at": datetime.now(UTC).strftime("%Y-%m-%dT%H:%M:%SZ"), "fetched_via": how}
 
@@ -1746,8 +1746,9 @@ def main(
                         help="scan the URLs in FILE, one per line (# comments and blank lines skipped); repeatable")
     parser.add_argument("--max-pages", type=int, default=50, metavar="N", help="fetch at most N pages over http(s) (default: 50)")
     parser.add_argument("--delay", type=float, default=0.5, metavar="SECONDS", help="pause between page fetches (default: 0.5)")
-    parser.add_argument("--via", choices=("http", "firecrawl", "auto"), default="http",
-                        help="how to fetch URLs: plain http (default), your Firecrawl service (rendered HTML), or auto: plain http, then "
+    parser.add_argument("--via", choices=("http", "firecrawl", "serpvet", "auto"), default="http",
+                        help="how to fetch URLs: plain http (default), your Firecrawl service (rendered HTML), your SerpVet gateway "
+                             "(the bytes its reader received, with its fetch record), or auto: plain http, then "
                              "Firecrawl, then crawlee-server when a page fails, is blocked or is built by scripts (see pagevet.sources)")
     parser.add_argument("--crawl", metavar="URL", action="append", default=[],
                         help="crawl a site through your crawlee-server and scan every captured page; repeatable")
@@ -1840,6 +1841,16 @@ def main(
             fetcher = page_sources.firecrawl_fetcher()
         except page_sources.SourceError as exc:
             parser.error(str(exc))
+    if args.via == "serpvet" and fetcher is None:
+        try:
+            serpvet = page_sources.serpvet_fetcher()
+        except page_sources.SourceError as exc:
+            parser.error(str(exc))
+
+        def fetcher(url: str) -> str:
+            got = serpvet(url)
+            fetch_log[url] = got
+            return got.body
     for start in args.crawl:
         try:
             pages, notes = (crawler(start, args.max_pages) if crawler
@@ -1903,7 +1914,7 @@ def main(
             body = read_source(src, fetcher)
             page = _profiled(scan_text(src, body, args.include_repetition, page_css(src, body) if _is_url(src) else ""), args.profile)
             page.evidence = read_evidence(src, body, args.via)
-            if src in fetch_log:  # --via auto: say which fetcher read it and why it fell back
+            if src in fetch_log:  # --via auto / serpvet: say which fetcher read it (and why it fell back)
                 got = fetch_log[src]
                 page.evidence = dict(got.evidence) if got.evidence else read_evidence(src, body, got.how)
                 page.evidence["fetch"] = got.summary()
