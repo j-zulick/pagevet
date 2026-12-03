@@ -1,0 +1,82 @@
+{
+ "ai_overview_shown": 4,
+ "answer_engine_calls": 0,
+ "captured": 4,
+ "citations_listed": 4,
+ "google_searches": 4,
+ "grounded_answer_calls": 0,
+ "limits": [
+  "one look per topic: AI Overviews change between runs, so treat these as one sample, not a measurement",
+  "signed-in session with Google's own location; the server's signed-out run saw no AI Overview for brake rotors",
+  "running shoes captured about 08:48Z with the same method before the time was recorded"
+ ],
+ "references": 28,
+ "route": "browser pane, signed in with the dedicated Google test account (free route, Joe's choice B)",
+ "rows": [
+  {
+   "cited_domains": 4,
+   "domains": [
+    "amazon.com",
+    "bobistheoilguy.com",
+    "reddit.com",
+    "youtube.com"
+   ],
+   "file": "01-brake-rotors.json",
+   "query": "best front brake rotors",
+   "references": 6,
+   "topic": "Brake rotors"
+  },
+  {
+   "cited_domains": 3,
+   "domains": [
+    "reddit.com",
+    "rtings.com",
+    "runrepeat.com"
+   ],
+   "file": "02-running-shoes.json",
+   "query": "best running shoes",
+   "references": 3,
+   "topic": "Running shoes"
+  },
+  {
+   "cited_domains": 9,
+   "domains": [
+    "bigin.com",
+    "g2.com",
+    "hubspot.com",
+    "pcmag.com",
+    "reddit.com",
+    "salesforce.com",
+    "uschamber.com",
+    "youtube.com",
+    "zoho.com"
+   ],
+   "file": "03-small-business-crm-software.json",
+   "query": "best crm software for small business",
+   "references": 11,
+   "topic": "Small-business CRM software"
+  },
+  {
+   "cited_domains": 8,
+   "domains": [
+    "consumeraffairs.com",
+    "energysage.com",
+    "engadget.com",
+    "gogreensolar.com",
+    "homedepot.com",
+    "reddit.com",
+    "solarinfopath.com",
+    "solarreviews.com"
+   ],
+   "file": "04-home-solar.json",
+   "query": "home solar panels cost",
+   "references": 8,
+   "topic": "Home solar"
+  }
+ ],
+ "schema": "serpvet.ai_cited_sources/v1",
+ "status": "ok",
+ "topics": 4,
+ "unique_domains": 20,
+ "unique_urls": 28
+}

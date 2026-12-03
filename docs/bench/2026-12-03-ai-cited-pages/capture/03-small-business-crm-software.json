@@ -1,0 +1,108 @@
+{
+ "ai_overview": {
+  "citations": "listed",
+  "cited_domains": [
+   "bigin.com",
+   "g2.com",
+   "hubspot.com",
+   "pcmag.com",
+   "reddit.com",
+   "salesforce.com",
+   "uschamber.com",
+   "youtube.com",
+   "zoho.com"
+  ],
+  "references": [
+   {
+    "domain": "reddit.com",
+    "index": 0,
+    "title": "Reddit \u00b7 r/CRM",
+    "url": "https://www.reddit.com/r/CRM/comments/1e5141p/best_and_inexpensive_crm_for_small_business/"
+   },
+   {
+    "domain": "hubspot.com",
+    "index": 1,
+    "title": "HubSpot CRM",
+    "url": "https://www.hubspot.com/products/crm"
+   },
+   {
+    "domain": "zoho.com",
+    "index": 2,
+    "title": "Zoho CRM",
+    "url": "https://www.zoho.com/crm/small-business-crm-software/"
+   },
+   {
+    "domain": "bigin.com",
+    "index": 3,
+    "title": "Bigin",
+    "url": "https://www.bigin.com/best-small-business-crm.html"
+   },
+   {
+    "domain": "pcmag.com",
+    "index": 4,
+    "title": "PCMag",
+    "url": "https://www.pcmag.com/picks/the-best-small-business-crm-software"
+   },
+   {
+    "domain": "salesforce.com",
+    "index": 5,
+    "title": "Salesforce Starter",
+    "url": "https://www.salesforce.com/crm/crm-for-small-business/"
+   },
+   {
+    "domain": "g2.com",
+    "index": 6,
+    "title": "G2",
+    "url": "https://www.g2.com/categories/crm/small-business"
+   },
+   {
+    "domain": "uschamber.com",
+    "index": 7,
+    "title": "U.S. Chamber of Commerce",
+    "url": "https://www.uschamber.com/co/start/strategy/low-cost-crm-tools"
+   },
+   {
+    "domain": "youtube.com",
+    "index": 8,
+    "title": "I Tested 5 CRMs So You Don't Have To, Video, watch on YouTube",
+    "url": "https://www.youtube.com/shorts/6ehysnE57JY"
+   },
+   {
+    "domain": "youtube.com",
+    "index": 9,
+    "title": "Best CRM for Small Business 2026 | I Tested All 5 (Full Comparison), Video, watch on YouTube",
+    "url": "https://www.youtube.com/watch?v=GObnsNMNakQ"
+   },
+   {
+    "domain": "youtube.com",
+    "index": 10,
+    "title": "Best CRM for Small Business 2026 | TOP choices that still hold up!, Video, watch on YouTube",
+    "url": "https://www.youtube.com/watch?v=wkTtcnYWoAM"
+   }
+  ],
+  "shown": true,
+  "text_chars": null,
+  "text_sha256": null
+ },
+ "attempts": [
+  {
+   "provider": "browser_pane_signed_in",
+   "status": "ok"
+  }
+ ],
+ "captured_at": "2026-12-03T08:52:25.244Z",
+ "country": "us",
+ "coverage": "browser_parsed",
+ "device": "desktop",
+ "language": "en",
+ "location_note": "Google's own location for the browser; one cited page is a Pennsylvania guide",
+ "method": "AI Overview expanded with 'Show more', then the external links inside the overview block were read; shopping listings and organic results excluded; YouTube timestamp links folded into one video",
+ "provider": "browser_pane_signed_in",
+ "query": "best crm software for small business",
+ "raw_sha256": null,
+ "reason": null,
+ "schema": "serpvet.ai_cited_sources/v1",
+ "session": "signed_in (dedicated test account)",
+ "status": "ok",
+ "topic": "Small-business CRM software"
+}
