@@ -1,0 +1,2 @@
+scan_exit=0
+discover_exit=0

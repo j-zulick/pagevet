@@ -1,0 +1,12 @@
+# query: prompt injection detection
+https://arxiv.org/html/2503.11517v1
+https://developers.cloudflare.com/waf/detections/ai-security-for-apps/prompt-injection/
+https://prompt-injections.readthedocs.io/en/latest/detection/detection-overview.html
+https://github.com/tldrsec/prompt-injection-defenses
+https://github.com/topics/prompt-injection-detection
+# query: AI crawler robots.txt
+https://github.com/ai-robots-txt/ai.robots.txt
+https://robotstxtlab.net/
+https://robotstxtstudio.com/block-ai-crawlers
+https://www.xseek.io/docs/ai-robots-txt-guide
+https://developers.cloudflare.com/bots/additional-configurations/managed-robots-txt/
