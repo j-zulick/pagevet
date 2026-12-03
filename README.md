@@ -29,10 +29,10 @@ PageVet audits pages for it and reports which of twenty AI crawlers a page lets 
 
 The Python package requires Python 3.11 or later. [CLI CI](.github/workflows/ci.yml) tests Python 3.11 and 3.13. The published `v0.5.0` container builds and runs on [`python:3.15-slim`](https://github.com/j-zulick/pagevet/blob/v0.5.0/Dockerfile).
 
-With [uv](https://docs.astral.sh/uv/) installed, run the example shipped with PageVet 1.0.2:
+With [uv](https://docs.astral.sh/uv/) installed, run the example shipped with PageVet 1.0.3:
 
 ```bash
-git clone --branch v1.0.2 --depth 1 https://github.com/j-zulick/pagevet.git
+git clone --branch v1.0.3 --depth 1 https://github.com/j-zulick/pagevet.git
 cd pagevet
 uv sync --frozen
 uv run --frozen pagevet tests/fixtures/sample.html
@@ -40,7 +40,7 @@ uv run --frozen pagevet tests/fixtures/sample.html
 
 The scan runs offline after setup. The sample deliberately contains findings, so exit code **1** means it worked. Each finding shows its severity and where to look in the page. For a page you control, run `uv run pagevet-access https://example.com/pricing` with your URL to compare crawler access.
 
-To browse the study offline, download and open [explore.html from the release](https://github.com/j-zulick/pagevet/releases/download/v1.0.2/explore.html). The [usage guide](docs/USAGE.md) covers standalone installation, scanning options, reports and exit codes.
+To browse the study offline, download and open [explore.html from the release](https://github.com/j-zulick/pagevet/releases/download/v1.0.3/explore.html). The [usage guide](docs/USAGE.md) covers standalone installation, scanning options, reports and exit codes.
 
 ## What it checks
 PageVet reads each channel a page offers and rates what it finds by whether a reader can see it:

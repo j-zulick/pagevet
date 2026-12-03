@@ -1,0 +1,79 @@
+{
+ "schema": "serpvet.ai_cited_sources/v1",
+ "engine": "bing_ai_mode",
+ "query": "best crm software for small business",
+ "topic": "Small-business CRM",
+ "status": "ok",
+ "captured_at": "2026-12-03T12:31:19.598Z",
+ "provider": "browser_pane",
+ "page": "https://www.bing.com/copilotsearch?q=best+crm+software+for+small+business&FORM=CSSCOP",
+ "device": "desktop",
+ "language": "en",
+ "country": "us",
+ "location_note": "Bing's own location for the browser",
+ "coverage": "browser_parsed",
+ "method": "Bing AI Mode (bing.com/copilotsearch), one look: the sources listed with the answer plus the answer's inline citations, read from the page",
+ "answer_chars": 5500,
+ "citations": [
+  {
+   "index": 0,
+   "url": "https://www.forbes.com/advisor/business/software/best-crm-small-business/",
+   "title": "Forbes",
+   "inline_cited": true
+  },
+  {
+   "index": 1,
+   "url": "https://croclub.com/tools/best-crm-for-small-business/",
+   "title": "croclub.com",
+   "inline_cited": false
+  },
+  {
+   "index": 2,
+   "url": "https://www.capterra.com/small-business-crm-software/",
+   "title": "Capterra",
+   "inline_cited": false
+  },
+  {
+   "index": 3,
+   "url": "https://www.g2.com/categories/crm/small-business",
+   "title": "G2",
+   "inline_cited": false
+  },
+  {
+   "index": 4,
+   "url": "https://www.salesforce.com/crm/crm-for-small-business/best-crm/",
+   "title": "Salesforce",
+   "inline_cited": false
+  },
+  {
+   "index": 5,
+   "url": "https://www.softr.io/blog/best-crm-software-for-small-business",
+   "title": "www.softr.io",
+   "inline_cited": false
+  },
+  {
+   "index": 6,
+   "url": "https://www.saasworthy.com/blog/best-crm-software-for-small-business",
+   "title": "SaaSworthy",
+   "inline_cited": false
+  },
+  {
+   "index": 7,
+   "url": "https://www.pcmag.com/picks/the-best-small-business-crm-software",
+   "title": "PCMag",
+   "inline_cited": false
+  },
+  {
+   "index": 8,
+   "url": "https://www.youtube.com/watch?v=GGnSr7vzUDM",
+   "title": "YouTube",
+   "inline_cited": false
+  },
+  {
+   "index": 9,
+   "url": "https://www.forbes.com/advisor/business/software/best-crm-software/",
+   "title": "Forbes | 10 Best CRM Software Of 2026 – Forbes Advisor",
+   "inline_cited": true
+  }
+ ]
+}

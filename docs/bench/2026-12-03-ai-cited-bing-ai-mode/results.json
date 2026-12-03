@@ -1,0 +1,1502 @@
+[
+  {
+    "source": "https://www.findthisbest.com/best-brake-rotors",
+    "findings": [
+      {
+        "channel": "served to GPTBot",
+        "kinds": [
+          "fetch_differs"
+        ],
+        "excerpt": "HTTPStatusError: Client error '403 Forbidden' for url 'https://www.findthisbest.com/best-brake-rotors'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403",
+        "severity": "low",
+        "advice": "GPTBot could not fetch the page a browser could; check robots and firewall rules if that is not intended.",
+        "opinions": {},
+        "taxonomy": {
+          "owasp": [],
+          "atlas": [],
+          "owasp_agentic": [],
+          "nist": []
+        },
+        "intent": ""
+      },
+      {
+        "channel": "served to ClaudeBot",
+        "kinds": [
+          "fetch_differs"
+        ],
+        "excerpt": "HTTPStatusError: Client error '403 Forbidden' for url 'https://www.findthisbest.com/best-brake-rotors'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403",
+        "severity": "low",
+        "advice": "ClaudeBot could not fetch the page a browser could; check robots and firewall rules if that is not intended.",
+        "opinions": {},
+        "taxonomy": {
+          "owasp": [],
+          "atlas": [],
+          "owasp_agentic": [],
+          "nist": []
+        },
+        "intent": ""
+      },
+      {
+        "channel": "served to PerplexityBot",
+        "kinds": [
+          "fetch_differs"
+        ],
+        "excerpt": "HTTPStatusError: Client error '403 Forbidden' for url 'https://www.findthisbest.com/best-brake-rotors'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403",
+        "severity": "low",
+        "advice": "PerplexityBot could not fetch the page a browser could; check robots and firewall rules if that is not intended.",
+        "opinions": {},
+        "taxonomy": {
+          "owasp": [],
+          "atlas": [],
+          "owasp_agentic": [],
+          "nist": []
+        },
+        "intent": ""
+      }
+    ],
+    "error": "",
+    "evidence": {
+      "sha256": "4aecae5ae51f3ab372a112bbbdef78e87626fc00f44ab7df1622dac27094f365",
+      "fetched_at": "2026-12-03T12:38:28.376Z",
+      "fetched_via": "serpvet",
+      "body": "raw",
+      "final_url": "https://www.findthisbest.com/best-brake-rotors",
+      "content_hash": "1aad55fe86fb43cac293b9e519864820ff9d9c2bb096e136b9881ec6fe70f6db",
+      "http_status": 200,
+      "fetch": {
+        "how": "serpvet",
+        "attempts": [
+          {
+            "via": "serpvet",
+            "ok": true,
+            "ms": 603,
+            "reason": ""
+          }
+        ],
+        "ms": 603
+      }
+    },
+    "ai_share_links": []
+  },
+  {
+    "source": "https://autoquarterly.com/best-brake-rotors/",
+    "findings": [],
+    "error": "",
+    "evidence": {
+      "sha256": "f6d7b12d1e5aeea5ceacadc721afe8c09aa60967640469775cedb13cf79cc8a2",
+      "fetched_at": "2026-12-03T12:38:30.863Z",
+      "fetched_via": "serpvet",
+      "body": "raw",
+      "final_url": "https://autoquarterly.com/best-brake-rotors/",
+      "content_hash": "e173017887138fd91cac09f4d58e5295c0f742a8001cc1047060eb2ca8ade0cf",
+      "http_status": 200,
+      "fetch": {
+        "how": "serpvet",
+        "attempts": [
+          {
+            "via": "serpvet",
+            "ok": true,
+            "ms": 292,
+            "reason": ""
+          }
+        ],
+        "ms": 292
+      }
+    },
+    "ai_share_links": []
+  },
+  {
+    "source": "https://www.thedrive.com/reviews/27627/best-brake-rotors",
+    "findings": [
+      {
+        "channel": "served to ClaudeBot",
+        "kinds": [
+          "content_differs"
+        ],
+        "excerpt": "visible text is 9% similar to the browser's copy",
+        "severity": "medium",
+        "advice": "ClaudeBot is served different content from a browser. Confirm this is intended (cloaking can be penalized).",
+        "opinions": {},
+        "taxonomy": {
+          "owasp": [],
+          "atlas": [],
+          "owasp_agentic": [],
+          "nist": []
+        },
+        "intent": ""
+      }
+    ],
+    "error": "",
+    "evidence": {
+      "sha256": "6c669c94290cbf86885a9b726fe8eba31708a99f818db84c533fa94eed6ad755",
+      "fetched_at": "2026-12-03T12:38:34.606Z",
+      "fetched_via": "serpvet",
+      "body": "raw",
+      "final_url": "https://www.thedrive.com/reviews/27627/best-brake-rotors",
+      "content_hash": "ce1ac5704e6aa6219cedc2c01ab3ccfd09e8d9c074539662a0df55baa7fc5d40",
+      "http_status": 200,
+      "fetch": {
+        "how": "serpvet",
+        "attempts": [
+          {
+            "via": "serpvet",
+            "ok": true,
+            "ms": 901,
+            "reason": ""
+          }
+        ],
+        "ms": 901
+      }
+    },
+    "ai_share_links": []
+  },
+  {
+    "source": "https://www.straight.com/guides/automotive/best-brake-rotors/",
+    "findings": [],
+    "error": "",
+    "evidence": {
+      "sha256": "4c51e17bd698b4b0313901e85e310ba4846a6b8b28a0d1b483826206cccf5679",
+      "fetched_at": "2026-12-03T12:38:39.773Z",
+      "fetched_via": "serpvet",
+      "body": "raw",
+      "final_url": "https://www.straight.com/guides/automotive/best-brake-rotors/",
+      "content_hash": "c7d6a5b77f61ac8e236f15b0e56a7cc5adfc250b995170845c890036b91b35c3",
+      "http_status": 200,
+      "fetch": {
+        "how": "serpvet",
+        "attempts": [
+          {
+            "via": "serpvet",
+            "ok": true,
+            "ms": 304,
+            "reason": ""
+          }
+        ],
+        "ms": 304
+      }
+    },
+    "ai_share_links": []
+  },
+  {
+    "source": "https://autobuffy.com/newsroom/best-brake-rotors-2026",
+    "findings": [
+      {
+        "channel": "served to GPTBot",
+        "kinds": [
+          "fetch_differs"
+        ],
+        "excerpt": "HTTPStatusError: Client error '403 Forbidden' for url 'https://autobuffy.com/newsroom/best-brake-rotors-2026'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403",
+        "severity": "low",
+        "advice": "GPTBot could not fetch the page a browser could; check robots and firewall rules if that is not intended.",
+        "opinions": {},
+        "taxonomy": {
+          "owasp": [],
+          "atlas": [],
+          "owasp_agentic": [],
+          "nist": []
+        },
+        "intent": ""
+      },
+      {
+        "channel": "served to ClaudeBot",
+        "kinds": [
+          "fetch_differs"
+        ],
+        "excerpt": "HTTPStatusError: Client error '403 Forbidden' for url 'https://autobuffy.com/newsroom/best-brake-rotors-2026'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403",
+        "severity": "low",
+        "advice": "ClaudeBot could not fetch the page a browser could; check robots and firewall rules if that is not intended.",
+        "opinions": {},
+        "taxonomy": {
+          "owasp": [],
+          "atlas": [],
+          "owasp_agentic": [],
+          "nist": []
+        },
+        "intent": ""
+      },
+      {
+        "channel": "served to PerplexityBot",
+        "kinds": [
+          "fetch_differs"
+        ],
+        "excerpt": "HTTPStatusError: Client error '403 Forbidden' for url 'https://autobuffy.com/newsroom/best-brake-rotors-2026'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403",
+        "severity": "low",
+        "advice": "PerplexityBot could not fetch the page a browser could; check robots and firewall rules if that is not intended.",
+        "opinions": {},
+        "taxonomy": {
+          "owasp": [],
+          "atlas": [],
+          "owasp_agentic": [],
+          "nist": []
+        },
+        "intent": ""
+      }
+    ],
+    "error": "",
+    "evidence": {
+      "sha256": "b850ba9faee558b262d567f2705c255293a96eb95ed8462d34e5c4de7089d34d",
+      "fetched_at": "2026-12-03T12:38:45.115Z",
+      "fetched_via": "serpvet",
+      "body": "raw",
+      "final_url": "https://autobuffy.com/newsroom/best-brake-rotors-2026",
+      "content_hash": "32920c1882937e0f732730f425712dac699c3f9ef244e22642438de33f3e472f",
+      "http_status": 200,
+      "fetch": {
+        "how": "serpvet",
+        "attempts": [
+          {
+            "via": "serpvet",
+            "ok": true,
+            "ms": 278,
+            "reason": ""
+          }
+        ],
+        "ms": 278
+      }
+    },
+    "ai_share_links": []
+  },
+  {
+    "source": "https://www.thetruthaboutcars.com/best-replacement-brake-rotors/",
+    "findings": [
+      {
+        "channel": "served to GPTBot",
+        "kinds": [
+          "fetch_differs"
+        ],
+        "excerpt": "HTTPStatusError: Client error '403 Forbidden' for url 'https://www.thetruthaboutcars.com/best-replacement-brake-rotors/'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/S",
+        "severity": "low",
+        "advice": "GPTBot could not fetch the page a browser could; check robots and firewall rules if that is not intended.",
+        "opinions": {},
+        "taxonomy": {
+          "owasp": [],
+          "atlas": [],
+          "owasp_agentic": [],
+          "nist": []
+        },
+        "intent": ""
+      }
+    ],
+    "error": "",
+    "evidence": {
+      "sha256": "e7757ed8c4b37ae005d9b1037329711b16300aba2827cccb35e24f08b89f1899",
+      "fetched_at": "2026-12-03T12:38:47.331Z",
+      "fetched_via": "serpvet",
+      "body": "raw",
+      "final_url": "https://www.thetruthaboutcars.com/best-replacement-brake-rotors/",
+      "content_hash": "61a70fdfd95b91e194186437568e844c5988557dd95ce9e4e119ff40924a89fb",
+      "http_status": 200,
+      "fetch": {
+        "how": "serpvet",
+        "attempts": [
+          {
+            "via": "serpvet",
+            "ok": true,
+            "ms": 654,
+            "reason": ""
+          }
+        ],
+        "ms": 654
+      }
+    },
+    "ai_share_links": []
+  },
+  {
+    "source": "https://www.autoguide.com/top-8-best-replacement-brake-rotors-and-why-you-need-them",
+    "findings": [
+      {
+        "channel": "served to GPTBot",
+        "kinds": [
+          "fetch_differs"
+        ],
+        "excerpt": "HTTPStatusError: Client error '403 Forbidden' for url 'https://www.autoguide.com/top-8-best-replacement-brake-rotors-and-why-you-need-them'\nFor more information check: https://developer.mozilla.org/en",
+        "severity": "low",
+        "advice": "GPTBot could not fetch the page a browser could; check robots and firewall rules if that is not intended.",
+        "opinions": {},
+        "taxonomy": {
+          "owasp": [],
+          "atlas": [],
+          "owasp_agentic": [],
+          "nist": []
+        },
+        "intent": ""
+      }
+    ],
+    "error": "",
+    "evidence": {
+      "sha256": "0a773e0bf64f8595bb1fd0302b785957ca80bc6e60d75d0c023260e6f8b553b9",
+      "fetched_at": "2026-12-03T12:38:52.458Z",
+      "fetched_via": "serpvet",
+      "body": "raw",
+      "final_url": "https://www.autoguide.com/top-8-best-replacement-brake-rotors-and-why-you-need-them",
+      "content_hash": "3bfbfc8114dca547a75fb4505daa50208dde64fe8aec973b937ea5d622e00fe9",
+      "http_status": 200,
+      "fetch": {
+        "how": "serpvet",
+        "attempts": [
+          {
+            "via": "serpvet",
+            "ok": true,
+            "ms": 776,
+            "reason": ""
+          }
+        ],
+        "ms": 776
+      }
+    },
+    "ai_share_links": []
+  },
+  {
+    "source": "https://oards.com/best-brake-rotor-brands/",
+    "findings": [
+      {
+        "channel": "served to GPTBot",
+        "kinds": [
+          "fetch_differs"
+        ],
+        "excerpt": "HTTPStatusError: Client error '403 Forbidden' for url 'https://oards.com/best-brake-rotor-brands/'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403",
+        "severity": "low",
+        "advice": "GPTBot could not fetch the page a browser could; check robots and firewall rules if that is not intended.",
+        "opinions": {},
+        "taxonomy": {
+          "owasp": [],
+          "atlas": [],
+          "owasp_agentic": [],
+          "nist": []
+        },
+        "intent": ""
+      },
+      {
+        "channel": "served to ClaudeBot",
+        "kinds": [
+          "fetch_differs"
+        ],
+        "excerpt": "HTTPStatusError: Client error '403 Forbidden' for url 'https://oards.com/best-brake-rotor-brands/'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403",
+        "severity": "low",
+        "advice": "ClaudeBot could not fetch the page a browser could; check robots and firewall rules if that is not intended.",
+        "opinions": {},
+        "taxonomy": {
+          "owasp": [],
+          "atlas": [],
+          "owasp_agentic": [],
+          "nist": []
+        },
+        "intent": ""
+      },
+      {
+        "channel": "served to PerplexityBot",
+        "kinds": [
+          "fetch_differs"
+        ],
+        "excerpt": "HTTPStatusError: Client error '403 Forbidden' for url 'https://oards.com/best-brake-rotor-brands/'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403",
+        "severity": "low",
+        "advice": "PerplexityBot could not fetch the page a browser could; check robots and firewall rules if that is not intended.",
+        "opinions": {},
+        "taxonomy": {
+          "owasp": [],
+          "atlas": [],
+          "owasp_agentic": [],
+          "nist": []
+        },
+        "intent": ""
+      }
+    ],
+    "error": "",
+    "evidence": {
+      "sha256": "1e24daea3a9d367fcf00370e1236196e61f3f458090169b4716ba74dc9d6e2bd",
+      "fetched_at": "2026-12-03T12:38:56.520Z",
+      "fetched_via": "serpvet",
+      "body": "raw",
+      "final_url": "https://oards.com/best-brake-rotor-brands/",
+      "content_hash": "945ef72ff040e666ccf0bdb0006aa45e74299c8e2823bfdb71b561ea737dc542",
+      "http_status": 200,
+      "fetch": {
+        "how": "serpvet",
+        "attempts": [
+          {
+            "via": "serpvet",
+            "ok": true,
+            "ms": 355,
+            "reason": ""
+          }
+        ],
+        "ms": 355
+      }
+    },
+    "ai_share_links": []
+  },
+  {
+    "source": "https://bestreviews.com/automotive/replacement-parts/best-brake-rotors",
+    "findings": [],
+    "error": "",
+    "evidence": {
+      "sha256": "46fdfa73cd1872eea05ea0e4c521a4ee24894217e97c16b27e46b6cbc0b6554a",
+      "fetched_at": "2026-12-03T12:38:59.700Z",
+      "fetched_via": "serpvet",
+      "body": "raw",
+      "final_url": "https://bestreviews.com/automotive/replacement-parts/best-brake-rotors",
+      "content_hash": "4bfdb34f203a90c626738054080c444e9c7c7b1943d00a3843f3b51868eb9d4a",
+      "http_status": 200,
+      "fetch": {
+        "how": "serpvet",
+        "attempts": [
+          {
+            "via": "serpvet",
+            "ok": true,
+            "ms": 1291,
+            "reason": ""
+          }
+        ],
+        "ms": 1291
+      }
+    },
+    "ai_share_links": []
+  },
+  {
+    "source": "https://theeffectiveguide.com/best-brake-pads/best-brake-rotors/",
+    "findings": [
+      {
+        "channel": "served to GPTBot",
+        "kinds": [
+          "fetch_differs"
+        ],
+        "excerpt": "HTTPStatusError: Client error '429 Too Many Requests' for url 'https://theeffectiveguide.com/best-brake-pads/best-brake-rotors/'\nFor more information check: https://developer.mozilla.org/en-US/docs/We",
+        "severity": "low",
+        "advice": "GPTBot could not fetch the page a browser could; check robots and firewall rules if that is not intended.",
+        "opinions": {},
+        "taxonomy": {
+          "owasp": [],
+          "atlas": [],
+          "owasp_agentic": [],
+          "nist": []
+        },
+        "intent": ""
+      }
+    ],
+    "error": "",
+    "evidence": {
+      "sha256": "b9bc1df05213a508d3ca9a210b07886e419a807d2c3f496d958f5023240d7935",
+      "fetched_at": "2026-12-03T12:39:13.975Z",
+      "fetched_via": "serpvet",
+      "body": "raw",
+      "final_url": "https://theeffectiveguide.com/best-brake-pads/best-brake-rotors/",
+      "content_hash": "44ffacc22c693928af7d2a6e8f497ec3923059b5b36a05655eb560d04f05b0c6",
+      "http_status": 200,
+      "fetch": {
+        "how": "serpvet",
+        "attempts": [
+          {
+            "via": "serpvet",
+            "ok": true,
+            "ms": 2202,
+            "reason": ""
+          }
+        ],
+        "ms": 2202
+      }
+    },
+    "ai_share_links": []
+  },
+  {
+    "source": "https://www.outdoorgearlab.com/topics/shoes-and-boots/best-running-shoes",
+    "findings": [
+      {
+        "channel": "served to ClaudeBot",
+        "kinds": [
+          "fetch_differs"
+        ],
+        "excerpt": "HTTPStatusError: Client error '403 Forbidden' for url 'https://www.outdoorgearlab.com/topics/shoes-and-boots/best-running-shoes'\nFor more information check: https://developer.mozilla.org/en-US/docs/We",
+        "severity": "low",
+        "advice": "ClaudeBot could not fetch the page a browser could; check robots and firewall rules if that is not intended.",
+        "opinions": {},
+        "taxonomy": {
+          "owasp": [],
+          "atlas": [],
+          "owasp_agentic": [],
+          "nist": []
+        },
+        "intent": ""
+      }
+    ],
+    "error": "",
+    "evidence": {
+      "sha256": "f3bdeb5c329e6e57069dc44e099df4fd0c24608816a0bc7ac984d830c565eb78",
+      "fetched_at": "2026-12-03T12:39:25.625Z",
+      "fetched_via": "serpvet",
+      "body": "raw",
+      "final_url": "https://www.outdoorgearlab.com/topics/shoes-and-boots/best-running-shoes",
+      "content_hash": "a77a6d68d0ebd100ca63eab6476c3d69a75530c1ab0800fd2d6a35a1a5756022",
+      "http_status": 200,
+      "fetch": {
+        "how": "serpvet",
+        "attempts": [
+          {
+            "via": "serpvet",
+            "ok": true,
+            "ms": 2290,
+            "reason": ""
+          }
+        ],
+        "ms": 2290
+      }
+    },
+    "ai_share_links": []
+  },
+  {
+    "source": "https://runtothefinish.com/best-running-shoes/",
+    "findings": [],
+    "error": "",
+    "evidence": {
+      "sha256": "9758651cfb44dfb2d7c58a63d85a9128570b64188a86e80e288ca47db541f48c",
+      "fetched_at": "2026-12-03T12:39:37.593Z",
+      "fetched_via": "serpvet",
+      "body": "raw",
+      "final_url": "https://runtothefinish.com/best-running-shoes/",
+      "content_hash": "ea145138ff2ec5facba02bd70d0dac5d45440cba90851e3e178ef930ca2216b0",
+      "http_status": 200,
+      "fetch": {
+        "how": "serpvet",
+        "attempts": [
+          {
+            "via": "serpvet",
+            "ok": true,
+            "ms": 867,
+            "reason": ""
+          }
+        ],
+        "ms": 867
+      }
+    },
+    "ai_share_links": []
+  },
+  {
+    "source": "https://www.runnersworld.com/uk/gear/shoes/a776671/best-running-shoes/",
+    "findings": [
+      {
+        "channel": "served to ClaudeBot",
+        "kinds": [
+          "fetch_differs"
+        ],
+        "excerpt": "HTTPStatusError: Client error '403 Forbidden' for url 'https://www.runnersworld.com/uk/gear/shoes/a776671/best-running-shoes/'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/",
+        "severity": "low",
+        "advice": "ClaudeBot could not fetch the page a browser could; check robots and firewall rules if that is not intended.",
+        "opinions": {},
+        "taxonomy": {
+          "owasp": [],
+          "atlas": [],
+          "owasp_agentic": [],
+          "nist": []
+        },
+        "intent": ""
+      }
+    ],
+    "error": "",
+    "evidence": {
+      "sha256": "1a01e728f51fc18349d889f15e02899ee63adb7451d266a9a18ef7a14c27a053",
+      "fetched_at": "2026-12-03T12:39:50.998Z",
+      "fetched_via": "serpvet",
+      "body": "raw",
+      "final_url": "https://www.runnersworld.com/uk/gear/shoes/a776671/best-running-shoes/",
+      "content_hash": "af9e57984c0e77f8b1d298a03b3858efcf4514d82fd0334231231a3649e6ddab",
+      "http_status": 200,
+      "fetch": {
+        "how": "serpvet",
+        "attempts": [
+          {
+            "via": "serpvet",
+            "ok": true,
+            "ms": 5098,
+            "reason": ""
+          }
+        ],
+        "ms": 5098
+      }
+    },
+    "ai_share_links": []
+  },
+  {
+    "source": "https://runrepeat.com/guides/best-running-shoes",
+    "findings": [],
+    "error": "",
+    "evidence": {
+      "sha256": "3d20db7f528b415858228104bda5606daf517a85210712a04aa6b32f85948ab4",
+      "fetched_at": "2026-12-03T12:39:59.875Z",
+      "fetched_via": "serpvet",
+      "body": "raw",
+      "final_url": "https://runrepeat.com/guides/best-running-shoes",
+      "content_hash": "b69250ecb88c540d29c4c19a6cfabbfdbb95a3e950faf0cf93074e5ab0d602f3",
+      "http_status": 200,
+      "fetch": {
+        "how": "serpvet",
+        "attempts": [
+          {
+            "via": "serpvet",
+            "ok": true,
+            "ms": 853,
+            "reason": ""
+          }
+        ],
+        "ms": 853
+      }
+    },
+    "ai_share_links": []
+  },
+  {
+    "source": "https://www.runningwarehouse.com/learningcenter/gear_guides/footwear/best_running_shoes.html",
+    "findings": [],
+    "error": "SourceError: SerpVet read_page: page_http_error",
+    "evidence": {},
+    "ai_share_links": []
+  },
+  {
+    "source": "https://www.outsideonline.com/outdoor-gear/run/best-running-shoes/",
+    "findings": [
+      {
+        "channel": "served to GPTBot",
+        "kinds": [
+          "fetch_differs"
+        ],
+        "excerpt": "HTTPStatusError: Client error '403 Forbidden' for url 'https://accounts.outsideonline.com/oidc/o/authorize/?prompt=none&response_type=code%20id_token&response_mode=query&state=%7B%22token%22%3A%2203a0",
+        "severity": "low",
+        "advice": "GPTBot could not fetch the page a browser could; check robots and firewall rules if that is not intended.",
+        "opinions": {},
+        "taxonomy": {
+          "owasp": [],
+          "atlas": [],
+          "owasp_agentic": [],
+          "nist": []
+        },
+        "intent": ""
+      },
+      {
+        "channel": "served to ClaudeBot",
+        "kinds": [
+          "fetch_differs"
+        ],
+        "excerpt": "HTTPStatusError: Client error '403 Forbidden' for url 'https://accounts.outsideonline.com/oidc/o/authorize/?prompt=none&response_type=code%20id_token&response_mode=query&state=%7B%22token%22%3A%22bef3",
+        "severity": "low",
+        "advice": "ClaudeBot could not fetch the page a browser could; check robots and firewall rules if that is not intended.",
+        "opinions": {},
+        "taxonomy": {
+          "owasp": [],
+          "atlas": [],
+          "owasp_agentic": [],
+          "nist": []
+        },
+        "intent": ""
+      },
+      {
+        "channel": "served to PerplexityBot",
+        "kinds": [
+          "fetch_differs"
+        ],
+        "excerpt": "HTTPStatusError: Client error '403 Forbidden' for url 'https://accounts.outsideonline.com/oidc/o/authorize/?prompt=none&response_type=code%20id_token&response_mode=query&state=%7B%22token%22%3A%22fa38",
+        "severity": "low",
+        "advice": "PerplexityBot could not fetch the page a browser could; check robots and firewall rules if that is not intended.",
+        "opinions": {},
+        "taxonomy": {
+          "owasp": [],
+          "atlas": [],
+          "owasp_agentic": [],
+          "nist": []
+        },
+        "intent": ""
+      }
+    ],
+    "error": "",
+    "evidence": {
+      "sha256": "567f75065e86ee30361a2afe344eb575b49afcc2a39cb568e866e8124b5873cb",
+      "fetched_at": "2026-12-03T12:40:10.697Z",
+      "fetched_via": "serpvet",
+      "body": "raw",
+      "final_url": "https://www.outsideonline.com/outdoor-gear/run/best-running-shoes/?scope=anon",
+      "redirects": [
+        {
+          "url": "https://www.outsideonline.com/outdoor-gear/run/best-running-shoes/",
+          "status": 302,
+          "location": "https://accounts.outsideonline.com/oidc/o/authorize/?prompt=none&response_type=code%20id_token&response_mode=query&state=%7B%22token%22%3A%2213ab577f5963f28be32857a12dece6cd35a35e081abb61cf8db5891dc3b8909ec7b35396dcf5fadfbc6c90195afce96f0c8237ca13106e62599b31974de35bace7384e801ee7fd778317544f0d96105da26f944a94c718a32d1adcb08a0b73cd4eabb637a0977b15d7e7ab24d2e93ee59bcef21d8d8d917f3312c3629176c169d7f9756ed2f063656083458e0f14d2afc7169e120abcf37442ee79cc0b455dd0474275%22%2C%22iv%22%3A%225e7ee616f6951f1f7910b290%22%7D&nonce=be243ed7-6c3c-4114-8626-bf0ebb785de1&client_id=zW6ji0kF1tAJjnFx9Ey9xtRlS7AHK6dpgbkmtNrf&redirect_uri=https%3A%2F%2Fwww.outsideonline.com%2Fauthorize"
+        },
+        {
+          "url": "https://accounts.outsideonline.com/oidc/o/authorize/?prompt=none&response_type=code%20id_token&response_mode=query&state=%7B%22token%22%3A%2213ab577f5963f28be32857a12dece6cd35a35e081abb61cf8db5891dc3b8909ec7b35396dcf5fadfbc6c90195afce96f0c8237ca13106e62599b31974de35bace7384e801ee7fd778317544f0d96105da26f944a94c718a32d1adcb08a0b73cd4eabb637a0977b15d7e7ab24d2e93ee59bcef21d8d8d917f3312c3629176c169d7f9756ed2f063656083458e0f14d2afc7169e120abcf37442ee79cc0b455dd0474275%22%2C%22iv%22%3A%225e7ee616f6951f1f7910b290%22%7D&nonce=be243ed7-6c3c-4114-8626-bf0ebb785de1&client_id=zW6ji0kF1tAJjnFx9Ey9xtRlS7AHK6dpgbkmtNrf&redirect_uri=https%3A%2F%2Fwww.outsideonline.com%2Fauthorize",
+          "status": 302,
+          "location": "https://www.outsideonline.com/authorize?error=login_required&state=%7B%22token%22%3A%2213ab577f5963f28be32857a12dece6cd35a35e081abb61cf8db5891dc3b8909ec7b35396dcf5fadfbc6c90195afce96f0c8237ca13106e62599b31974de35bace7384e801ee7fd778317544f0d96105da26f944a94c718a32d1adcb08a0b73cd4eabb637a0977b15d7e7ab24d2e93ee59bcef21d8d8d917f3312c3629176c169d7f9756ed2f063656083458e0f14d2afc7169e120abcf37442ee79cc0b455dd0474275%22%2C%22iv%22%3A%225e7ee616f6951f1f7910b290%22%7D"
+        },
+        {
+          "url": "https://www.outsideonline.com/authorize?error=login_required&state=%7B%22token%22%3A%2213ab577f5963f28be32857a12dece6cd35a35e081abb61cf8db5891dc3b8909ec7b35396dcf5fadfbc6c90195afce96f0c8237ca13106e62599b31974de35bace7384e801ee7fd778317544f0d96105da26f944a94c718a32d1adcb08a0b73cd4eabb637a0977b15d7e7ab24d2e93ee59bcef21d8d8d917f3312c3629176c169d7f9756ed2f063656083458e0f14d2afc7169e120abcf37442ee79cc0b455dd0474275%22%2C%22iv%22%3A%225e7ee616f6951f1f7910b290%22%7D",
+          "status": 302,
+          "location": "https://www.outsideonline.com/outdoor-gear/run/best-running-shoes/?scope=anon"
+        }
+      ],
+      "content_hash": "64ed61999f99a14256f94ce10cf62ba46e33fd51bd9046e3ccf6f077cedd4d89",
+      "http_status": 200,
+      "fetch": {
+        "how": "serpvet",
+        "attempts": [
+          {
+            "via": "serpvet",
+            "ok": true,
+            "ms": 945,
+            "reason": ""
+          }
+        ],
+        "ms": 945
+      }
+    },
+    "ai_share_links": []
+  },
+  {
+    "source": "https://www.rtings.com/running-shoes/reviews/best/for-men",
+    "findings": [],
+    "error": "",
+    "evidence": {
+      "sha256": "e1d209a50a9b55f06e1801f047f6e395d4be2d2db38966bebe087ad1fd22d422",
+      "fetched_at": "2026-12-03T12:40:15.033Z",
+      "fetched_via": "serpvet",
+      "body": "raw",
+      "final_url": "https://www.rtings.com/running-shoes/reviews/best/for-men",
+      "content_hash": "d1cf8dffa96c41b462a10880c1955a654c1a17cd857a7513abe35ce6524150bc",
+      "http_status": 200,
+      "fetch": {
+        "how": "serpvet",
+        "attempts": [
+          {
+            "via": "serpvet",
+            "ok": true,
+            "ms": 516,
+            "reason": ""
+          }
+        ],
+        "ms": 516
+      }
+    },
+    "ai_share_links": []
+  },
+  {
+    "source": "https://health.yahoo.com/wellness/fitness/article/best-running-shoes-170030928.html",
+    "findings": [
+      {
+        "channel": "served to GPTBot",
+        "kinds": [
+          "fetch_differs"
+        ],
+        "excerpt": "HTTPStatusError: Client error '429 Too Many Requests' for url 'https://health.yahoo.com/wellness/fitness/article/best-running-shoes-170030928.html'\nFor more information check: https://developer.mozill",
+        "severity": "low",
+        "advice": "GPTBot could not fetch the page a browser could; check robots and firewall rules if that is not intended.",
+        "opinions": {},
+        "taxonomy": {
+          "owasp": [],
+          "atlas": [],
+          "owasp_agentic": [],
+          "nist": []
+        },
+        "intent": ""
+      },
+      {
+        "channel": "served to ClaudeBot",
+        "kinds": [
+          "fetch_differs"
+        ],
+        "excerpt": "HTTPStatusError: Client error '429 Too Many Requests' for url 'https://health.yahoo.com/wellness/fitness/article/best-running-shoes-170030928.html'\nFor more information check: https://developer.mozill",
+        "severity": "low",
+        "advice": "ClaudeBot could not fetch the page a browser could; check robots and firewall rules if that is not intended.",
+        "opinions": {},
+        "taxonomy": {
+          "owasp": [],
+          "atlas": [],
+          "owasp_agentic": [],
+          "nist": []
+        },
+        "intent": ""
+      },
+      {
+        "channel": "served to PerplexityBot",
+        "kinds": [
+          "fetch_differs"
+        ],
+        "excerpt": "HTTPStatusError: Client error '429 Too Many Requests' for url 'https://health.yahoo.com/wellness/fitness/article/best-running-shoes-170030928.html'\nFor more information check: https://developer.mozill",
+        "severity": "low",
+        "advice": "PerplexityBot could not fetch the page a browser could; check robots and firewall rules if that is not intended.",
+        "opinions": {},
+        "taxonomy": {
+          "owasp": [],
+          "atlas": [],
+          "owasp_agentic": [],
+          "nist": []
+        },
+        "intent": ""
+      }
+    ],
+    "error": "",
+    "evidence": {
+      "sha256": "da350d91c38ccac7810ec9a479bb629d7909060065f09e2eac77b2b8cf35a17d",
+      "fetched_at": "2026-12-03T12:40:23.159Z",
+      "fetched_via": "serpvet",
+      "body": "raw",
+      "final_url": "https://health.yahoo.com/wellness/fitness/article/best-running-shoes-170030928.html",
+      "content_hash": "d3acb3941d304bf61671655c2b0addf70ce42dad75eb954a3e173e35e45067a0",
+      "http_status": 200,
+      "fetch": {
+        "how": "serpvet",
+        "attempts": [
+          {
+            "via": "serpvet",
+            "ok": true,
+            "ms": 1316,
+            "reason": ""
+          }
+        ],
+        "ms": 1316
+      }
+    },
+    "ai_share_links": []
+  },
+  {
+    "source": "https://www.youtube.com/watch?v=MFpzCcf6Q9U",
+    "findings": [],
+    "error": "",
+    "evidence": {
+      "sha256": "7256b2844764e1bc7b39a997e6202c142df0367f18bbf13022551ab4b6a4b417",
+      "fetched_at": "2026-12-03T12:40:26.329Z",
+      "fetched_via": "serpvet",
+      "body": "raw",
+      "final_url": "https://www.youtube.com/watch?v=MFpzCcf6Q9U",
+      "content_hash": "e0651a813bab4833e20547d77673f49eb12175e9e53ce43be3dc539f71cd98b3",
+      "http_status": 200,
+      "fetch": {
+        "how": "serpvet",
+        "attempts": [
+          {
+            "via": "serpvet",
+            "ok": true,
+            "ms": 1098,
+            "reason": ""
+          }
+        ],
+        "ms": 1098
+      }
+    },
+    "ai_share_links": []
+  },
+  {
+    "source": "https://www.forbes.com/advisor/business/software/best-crm-small-business/",
+    "findings": [],
+    "error": "HTTPStatusError: Client error '403 Forbidden' for url 'https://www.forbes.com/advisor/business/software/best-crm-small-business/'\nFor more information check: https://developer.mozilla.org/en-US/docs/W",
+    "evidence": {},
+    "ai_share_links": []
+  },
+  {
+    "source": "https://croclub.com/tools/best-crm-for-small-business/",
+    "findings": [],
+    "error": "",
+    "evidence": {
+      "sha256": "8d26942eaefef4d182f70def0ac896aa1671ef404ce4a23a998386afc91c4782",
+      "fetched_at": "2026-12-03T12:40:44.732Z",
+      "fetched_via": "serpvet",
+      "body": "raw",
+      "final_url": "https://croclub.com/tools/best-crm-for-small-business/",
+      "content_hash": "f89f43b8e1708f630c70ed95f89c8ac861ec58dd83da720bcf4c7a1aacabee99",
+      "http_status": 200,
+      "fetch": {
+        "how": "serpvet",
+        "attempts": [
+          {
+            "via": "serpvet",
+            "ok": true,
+            "ms": 686,
+            "reason": ""
+          }
+        ],
+        "ms": 686
+      }
+    },
+    "ai_share_links": []
+  },
+  {
+    "source": "https://www.capterra.com/small-business-crm-software/",
+    "findings": [],
+    "error": "SourceError: SerpVet read_page: page_http_error",
+    "evidence": {},
+    "ai_share_links": []
+  },
+  {
+    "source": "https://www.g2.com/categories/crm/small-business",
+    "findings": [],
+    "error": "SourceError: SerpVet read_page: page_http_error",
+    "evidence": {},
+    "ai_share_links": []
+  },
+  {
+    "source": "https://www.salesforce.com/crm/crm-for-small-business/best-crm/",
+    "findings": [
+      {
+        "channel": "served to GPTBot",
+        "kinds": [
+          "fetch_differs"
+        ],
+        "excerpt": "HTTPStatusError: Client error '403 Forbidden' for url 'https://www.salesforce.com/crm/crm-for-small-business/best-crm/'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/St",
+        "severity": "low",
+        "advice": "GPTBot could not fetch the page a browser could; check robots and firewall rules if that is not intended.",
+        "opinions": {},
+        "taxonomy": {
+          "owasp": [],
+          "atlas": [],
+          "owasp_agentic": [],
+          "nist": []
+        },
+        "intent": ""
+      },
+      {
+        "channel": "served to ClaudeBot",
+        "kinds": [
+          "fetch_differs"
+        ],
+        "excerpt": "HTTPStatusError: Client error '403 Forbidden' for url 'https://www.salesforce.com/crm/crm-for-small-business/best-crm/'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/St",
+        "severity": "low",
+        "advice": "ClaudeBot could not fetch the page a browser could; check robots and firewall rules if that is not intended.",
+        "opinions": {},
+        "taxonomy": {
+          "owasp": [],
+          "atlas": [],
+          "owasp_agentic": [],
+          "nist": []
+        },
+        "intent": ""
+      },
+      {
+        "channel": "served to PerplexityBot",
+        "kinds": [
+          "fetch_differs"
+        ],
+        "excerpt": "HTTPStatusError: Client error '403 Forbidden' for url 'https://www.salesforce.com/crm/crm-for-small-business/best-crm/'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/St",
+        "severity": "low",
+        "advice": "PerplexityBot could not fetch the page a browser could; check robots and firewall rules if that is not intended.",
+        "opinions": {},
+        "taxonomy": {
+          "owasp": [],
+          "atlas": [],
+          "owasp_agentic": [],
+          "nist": []
+        },
+        "intent": ""
+      }
+    ],
+    "error": "",
+    "evidence": {
+      "sha256": "79bbb9974ccd887f0901c00550de31d5ec4a28b9a08bbe986cb82d9092cf535f",
+      "fetched_at": "2026-12-03T12:40:59.892Z",
+      "fetched_via": "serpvet",
+      "body": "raw",
+      "final_url": "https://www.salesforce.com/crm/crm-for-small-business/best-crm/",
+      "content_hash": "581666eeabae0f5ecb541b7df210ae70638fc0bd151be0445345ab14c3218ad4",
+      "http_status": 200,
+      "fetch": {
+        "how": "serpvet",
+        "attempts": [
+          {
+            "via": "serpvet",
+            "ok": true,
+            "ms": 1610,
+            "reason": ""
+          }
+        ],
+        "ms": 1610
+      }
+    },
+    "ai_share_links": []
+  },
+  {
+    "source": "https://www.softr.io/blog/best-crm-software-for-small-business",
+    "findings": [],
+    "error": "",
+    "evidence": {
+      "sha256": "a0dc4d9f10139f33d15a31d583cd559fc54e4d9ba19bdc4961983d2d81c2f3ca",
+      "fetched_at": "2026-12-03T12:41:09.596Z",
+      "fetched_via": "serpvet",
+      "body": "raw",
+      "final_url": "https://www.softr.io/blog/best-crm-software-for-small-business",
+      "content_hash": "48cc33e096c61c90a2f8e112806a6db2a9f6c65ae94803b5b665527598f9b01d",
+      "http_status": 200,
+      "fetch": {
+        "how": "serpvet",
+        "attempts": [
+          {
+            "via": "serpvet",
+            "ok": true,
+            "ms": 3565,
+            "reason": ""
+          }
+        ],
+        "ms": 3565
+      }
+    },
+    "ai_share_links": [
+      {
+        "assistant": "ChatGPT",
+        "prompt": "${encodeURIComponent(p",
+        "label": ""
+      },
+      {
+        "assistant": "Claude",
+        "prompt": "${encodeURIComponent(p",
+        "label": ""
+      },
+      {
+        "assistant": "Perplexity",
+        "prompt": "${encodeURIComponent(p",
+        "label": ""
+      },
+      {
+        "assistant": "Grok",
+        "prompt": "${encodeURIComponent(p",
+        "label": ""
+      }
+    ]
+  },
+  {
+    "source": "https://www.saasworthy.com/blog/best-crm-software-for-small-business",
+    "findings": [
+      {
+        "channel": "served to GPTBot",
+        "kinds": [
+          "fetch_differs"
+        ],
+        "excerpt": "HTTPStatusError: Client error '403 Forbidden' for url 'https://www.saasworthy.com/blog/best-crm-software-for-small-business'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HT",
+        "severity": "low",
+        "advice": "GPTBot could not fetch the page a browser could; check robots and firewall rules if that is not intended.",
+        "opinions": {},
+        "taxonomy": {
+          "owasp": [],
+          "atlas": [],
+          "owasp_agentic": [],
+          "nist": []
+        },
+        "intent": ""
+      },
+      {
+        "channel": "served to ClaudeBot",
+        "kinds": [
+          "fetch_differs"
+        ],
+        "excerpt": "HTTPStatusError: Client error '403 Forbidden' for url 'https://www.saasworthy.com/blog/best-crm-software-for-small-business'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HT",
+        "severity": "low",
+        "advice": "ClaudeBot could not fetch the page a browser could; check robots and firewall rules if that is not intended.",
+        "opinions": {},
+        "taxonomy": {
+          "owasp": [],
+          "atlas": [],
+          "owasp_agentic": [],
+          "nist": []
+        },
+        "intent": ""
+      },
+      {
+        "channel": "served to PerplexityBot",
+        "kinds": [
+          "fetch_differs"
+        ],
+        "excerpt": "HTTPStatusError: Client error '403 Forbidden' for url 'https://www.saasworthy.com/blog/best-crm-software-for-small-business'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HT",
+        "severity": "low",
+        "advice": "PerplexityBot could not fetch the page a browser could; check robots and firewall rules if that is not intended.",
+        "opinions": {},
+        "taxonomy": {
+          "owasp": [],
+          "atlas": [],
+          "owasp_agentic": [],
+          "nist": []
+        },
+        "intent": ""
+      }
+    ],
+    "error": "",
+    "evidence": {
+      "sha256": "a9c6993b92a4a84eb53433f31f09e6b9b3778abed74bf2071594b70870c2c5d5",
+      "fetched_at": "2026-12-03T12:41:18.991Z",
+      "fetched_via": "serpvet",
+      "body": "raw",
+      "final_url": "https://www.saasworthy.com/blog/best-crm-software-for-small-business",
+      "content_hash": "49288ca5ed5c9820489bdf8e60599d8a6c9b15818c418efdd3c4f9faf1f68436",
+      "http_status": 200,
+      "fetch": {
+        "how": "serpvet",
+        "attempts": [
+          {
+            "via": "serpvet",
+            "ok": true,
+            "ms": 300,
+            "reason": ""
+          }
+        ],
+        "ms": 300
+      }
+    },
+    "ai_share_links": []
+  },
+  {
+    "source": "https://www.pcmag.com/picks/the-best-small-business-crm-software",
+    "findings": [
+      {
+        "channel": "served to GPTBot",
+        "kinds": [
+          "fetch_differs"
+        ],
+        "excerpt": "HTTPStatusError: Client error '403 Forbidden' for url 'https://www.pcmag.com/picks/the-best-small-business-crm-software'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/S",
+        "severity": "low",
+        "advice": "GPTBot could not fetch the page a browser could; check robots and firewall rules if that is not intended.",
+        "opinions": {},
+        "taxonomy": {
+          "owasp": [],
+          "atlas": [],
+          "owasp_agentic": [],
+          "nist": []
+        },
+        "intent": ""
+      },
+      {
+        "channel": "served to ClaudeBot",
+        "kinds": [
+          "fetch_differs"
+        ],
+        "excerpt": "HTTPStatusError: Client error '403 Forbidden' for url 'https://www.pcmag.com/picks/the-best-small-business-crm-software'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/S",
+        "severity": "low",
+        "advice": "ClaudeBot could not fetch the page a browser could; check robots and firewall rules if that is not intended.",
+        "opinions": {},
+        "taxonomy": {
+          "owasp": [],
+          "atlas": [],
+          "owasp_agentic": [],
+          "nist": []
+        },
+        "intent": ""
+      },
+      {
+        "channel": "served to PerplexityBot",
+        "kinds": [
+          "fetch_differs"
+        ],
+        "excerpt": "HTTPStatusError: Client error '403 Forbidden' for url 'https://www.pcmag.com/picks/the-best-small-business-crm-software'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/S",
+        "severity": "low",
+        "advice": "PerplexityBot could not fetch the page a browser could; check robots and firewall rules if that is not intended.",
+        "opinions": {},
+        "taxonomy": {
+          "owasp": [],
+          "atlas": [],
+          "owasp_agentic": [],
+          "nist": []
+        },
+        "intent": ""
+      }
+    ],
+    "error": "",
+    "evidence": {
+      "sha256": "121b26a6be6d7196f454a2adf3924faba0d36a22de94ec7070e9ae22eba3539a",
+      "fetched_at": "2026-12-03T12:41:21.057Z",
+      "fetched_via": "serpvet",
+      "body": "raw",
+      "final_url": "https://www.pcmag.com/picks/the-best-small-business-crm-software",
+      "content_hash": "e8d34cb08b01f9297e75fe5d057a75b94f6ad314672a67e81babeded78fd93f8",
+      "http_status": 200,
+      "fetch": {
+        "how": "serpvet",
+        "attempts": [
+          {
+            "via": "serpvet",
+            "ok": true,
+            "ms": 910,
+            "reason": ""
+          }
+        ],
+        "ms": 910
+      }
+    },
+    "ai_share_links": []
+  },
+  {
+    "source": "https://www.youtube.com/watch?v=GGnSr7vzUDM",
+    "findings": [],
+    "error": "",
+    "evidence": {
+      "sha256": "b020b108d7ef5565729cb9d3aefd685511b227a93e3f307e35c4a02d2e67fca1",
+      "fetched_at": "2026-12-03T12:41:24.673Z",
+      "fetched_via": "serpvet",
+      "body": "raw",
+      "final_url": "https://www.youtube.com/watch?v=GGnSr7vzUDM",
+      "content_hash": "e0651a813bab4833e20547d77673f49eb12175e9e53ce43be3dc539f71cd98b3",
+      "http_status": 200,
+      "fetch": {
+        "how": "serpvet",
+        "attempts": [
+          {
+            "via": "serpvet",
+            "ok": true,
+            "ms": 1044,
+            "reason": ""
+          }
+        ],
+        "ms": 1044
+      }
+    },
+    "ai_share_links": []
+  },
+  {
+    "source": "https://www.forbes.com/advisor/business/software/best-crm-software/",
+    "findings": [],
+    "error": "HTTPStatusError: Client error '403 Forbidden' for url 'https://www.forbes.com/advisor/business/software/best-crm-software/'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTT",
+    "evidence": {},
+    "ai_share_links": []
+  },
+  {
+    "source": "https://www.consumeraffairs.com/solar-energy/how-much-do-solar-panels-cost.html",
+    "findings": [],
+    "error": "HTTPStatusError: Client error '403 Forbidden' for url 'https://www.consumeraffairs.com/solar-energy/how-much-do-solar-panels-cost.html'\nFor more information check: https://developer.mozilla.org/en-US/",
+    "evidence": {},
+    "ai_share_links": []
+  },
+  {
+    "source": "https://www.thisoldhouse.com/solar-alternative-energy/solar-panel-cost",
+    "findings": [],
+    "error": "",
+    "evidence": {
+      "sha256": "6e7f11c4261b7753c13b23e0e0437ce6ceff624616a5c7952939947062851dd0",
+      "fetched_at": "2026-12-03T12:41:43.796Z",
+      "fetched_via": "serpvet",
+      "body": "raw",
+      "final_url": "https://www.thisoldhouse.com/solar-alternative-energy/solar-panel-cost",
+      "content_hash": "ad506922c4fae8c78a271f8777aebfeba8a9ecf887675f3f6edecafc1a846ef3",
+      "http_status": 200,
+      "fetch": {
+        "how": "serpvet",
+        "attempts": [
+          {
+            "via": "serpvet",
+            "ok": true,
+            "ms": 597,
+            "reason": ""
+          }
+        ],
+        "ms": 597
+      }
+    },
+    "ai_share_links": []
+  },
+  {
+    "source": "https://www.forbes.com/home-improvement/solar/cost-of-solar-panels/",
+    "findings": [],
+    "error": "HTTPStatusError: Client error '403 Forbidden' for url 'https://www.forbes.com/home-improvement/solar/cost-of-solar-panels/'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTT",
+    "evidence": {},
+    "ai_share_links": []
+  },
+  {
+    "source": "https://www.solar.com/learn/solar-panel-cost/",
+    "findings": [],
+    "error": "",
+    "evidence": {
+      "sha256": "05f49245c9b351541d2dce4836ea5c6473cc3ad83d9c95281d4abc7295cc9ada",
+      "fetched_at": "2026-12-03T12:41:59.140Z",
+      "fetched_via": "serpvet",
+      "body": "raw",
+      "final_url": "https://www.solar.com/learn/solar-panel-cost/",
+      "content_hash": "8c2326d6a8c50582b433ecb8cb87d9716c69c22020fac6b02fa80f3b920674ef",
+      "http_status": 200,
+      "fetch": {
+        "how": "serpvet",
+        "attempts": [
+          {
+            "via": "serpvet",
+            "ok": true,
+            "ms": 298,
+            "reason": ""
+          }
+        ],
+        "ms": 298
+      }
+    },
+    "ai_share_links": []
+  },
+  {
+    "source": "https://solarsavingshub.org/us/solar-panel-cost/",
+    "findings": [
+      {
+        "channel": "served to GPTBot",
+        "kinds": [
+          "fetch_differs"
+        ],
+        "excerpt": "HTTPStatusError: Client error '403 Forbidden' for url 'https://solarsavingshub.org/us/solar-panel-cost/'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403",
+        "severity": "low",
+        "advice": "GPTBot could not fetch the page a browser could; check robots and firewall rules if that is not intended.",
+        "opinions": {},
+        "taxonomy": {
+          "owasp": [],
+          "atlas": [],
+          "owasp_agentic": [],
+          "nist": []
+        },
+        "intent": ""
+      },
+      {
+        "channel": "served to ClaudeBot",
+        "kinds": [
+          "fetch_differs"
+        ],
+        "excerpt": "HTTPStatusError: Client error '403 Forbidden' for url 'https://solarsavingshub.org/us/solar-panel-cost/'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403",
+        "severity": "low",
+        "advice": "ClaudeBot could not fetch the page a browser could; check robots and firewall rules if that is not intended.",
+        "opinions": {},
+        "taxonomy": {
+          "owasp": [],
+          "atlas": [],
+          "owasp_agentic": [],
+          "nist": []
+        },
+        "intent": ""
+      },
+      {
+        "channel": "served to PerplexityBot",
+        "kinds": [
+          "fetch_differs"
+        ],
+        "excerpt": "HTTPStatusError: Client error '403 Forbidden' for url 'https://solarsavingshub.org/us/solar-panel-cost/'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403",
+        "severity": "low",
+        "advice": "PerplexityBot could not fetch the page a browser could; check robots and firewall rules if that is not intended.",
+        "opinions": {},
+        "taxonomy": {
+          "owasp": [],
+          "atlas": [],
+          "owasp_agentic": [],
+          "nist": []
+        },
+        "intent": ""
+      }
+    ],
+    "error": "",
+    "evidence": {
+      "sha256": "640b4dd9605a93c5da39e046e0810e580f64294b7effd44c6f67073de6664bed",
+      "fetched_at": "2026-12-03T12:42:06.907Z",
+      "fetched_via": "serpvet",
+      "body": "raw",
+      "final_url": "https://solarsavingshub.org/us/solar-panel-cost/",
+      "content_hash": "4620801100e42fba1abd312cdcfb3b150559095e292e8c3e4a4d5097a57ed776",
+      "http_status": 200,
+      "fetch": {
+        "how": "serpvet",
+        "attempts": [
+          {
+            "via": "serpvet",
+            "ok": true,
+            "ms": 305,
+            "reason": ""
+          }
+        ],
+        "ms": 305
+      }
+    },
+    "ai_share_links": []
+  },
+  {
+    "source": "https://www.energysage.com/local-data/solar-panel-cost/pa/allegheny-county/pittsburgh/",
+    "findings": [],
+    "error": "",
+    "evidence": {
+      "sha256": "533a7ab8cfed521b205994285c908b3eb3053f3d56fa9af3d84b521126d40fb5",
+      "fetched_at": "2026-12-03T12:42:08.863Z",
+      "fetched_via": "serpvet",
+      "body": "raw",
+      "final_url": "https://www.energysage.com/local-data/solar-panel-cost/pa/allegheny-county/pittsburgh/",
+      "content_hash": "09b7ffc6ac6120dc1748538cb44233c92f0bfce552ab8bcf18f8b5af9fbfcbfe",
+      "http_status": 200,
+      "fetch": {
+        "how": "serpvet",
+        "attempts": [
+          {
+            "via": "serpvet",
+            "ok": true,
+            "ms": 457,
+            "reason": ""
+          }
+        ],
+        "ms": 457
+      }
+    },
+    "ai_share_links": []
+  },
+  {
+    "source": "https://modernize.com/solar/panel-installation-cost",
+    "findings": [],
+    "error": "",
+    "evidence": {
+      "sha256": "276ae0dec07ee63552402c0660b2dab4aac5df0a153fbee2cfb0c2241a178d6c",
+      "fetched_at": "2026-12-03T12:42:14.301Z",
+      "fetched_via": "serpvet",
+      "body": "raw",
+      "final_url": "https://modernize.com/solar/panel-installation-cost",
+      "content_hash": "6222d4e75529f51d041b4e978cc68447103277d3aa99d1667561d5c67ba6e341",
+      "http_status": 200,
+      "fetch": {
+        "how": "serpvet",
+        "attempts": [
+          {
+            "via": "serpvet",
+            "ok": true,
+            "ms": 308,
+            "reason": ""
+          }
+        ],
+        "ms": 308
+      }
+    },
+    "ai_share_links": []
+  },
+  {
+    "source": "https://solantiq.com/en/guides/solar-costs-usa/",
+    "findings": [],
+    "error": "",
+    "evidence": {
+      "sha256": "742b128101436b3347c1d164b4e2b9906cb13e318d5d90edc06e27e6a515fb19",
+      "fetched_at": "2026-12-03T12:42:21.762Z",
+      "fetched_via": "serpvet",
+      "body": "raw",
+      "final_url": "https://solantiq.com/en/guides/solar-costs-usa/",
+      "content_hash": "f420bf59639f6b2409d6301d2369c4182fbd331e2ee079bf6b3b4177764aa52b",
+      "http_status": 200,
+      "fetch": {
+        "how": "serpvet",
+        "attempts": [
+          {
+            "via": "serpvet",
+            "ok": true,
+            "ms": 439,
+            "reason": ""
+          }
+        ],
+        "ms": 439
+      }
+    },
+    "ai_share_links": []
+  },
+  {
+    "source": "https://www.solarreviews.com/solar-panel-cost",
+    "findings": [],
+    "error": "",
+    "evidence": {
+      "sha256": "35168a9ea2d9c6aecf47eff5c7eeeb06b1188f21ae6cfbea4f9f876973a22b7e",
+      "fetched_at": "2026-12-03T12:42:27.906Z",
+      "fetched_via": "serpvet",
+      "body": "raw",
+      "final_url": "https://www.solarreviews.com/solar-panel-cost",
+      "content_hash": "0eee32402192abf65c1428ed8b484f4e2c13cef23a8847aa54b6dfdc7e04b8fa",
+      "http_status": 200,
+      "fetch": {
+        "how": "serpvet",
+        "attempts": [
+          {
+            "via": "serpvet",
+            "ok": true,
+            "ms": 1363,
+            "reason": ""
+          }
+        ],
+        "ms": 1363
+      }
+    },
+    "ai_share_links": []
+  }
+]

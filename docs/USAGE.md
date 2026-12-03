@@ -24,17 +24,17 @@ The [README](../README.md) covers install, quick start and what PageVet checks. 
 The package requires Python 3.11 or later. [CLI CI](../.github/workflows/ci.yml) tests Python 3.11 and 3.13. Install the pinned release with [uv](https://docs.astral.sh/uv/):
 
 ```bash
-uv tool install "git+https://github.com/j-zulick/pagevet@v1.0.2"
+uv tool install "git+https://github.com/j-zulick/pagevet@v1.0.3"
 ```
 
 Other ways:
 
-- **pip** in a virtual environment: `pip install "git+https://github.com/j-zulick/pagevet@v1.0.2"`.
-- **Container** (Python 3.15 on the [`python:3.15-slim` base](https://github.com/j-zulick/pagevet/blob/v0.5.0/Dockerfile)): `docker run --rm ghcr.io/j-zulick/pagevet:1.0.2 https://example.com/pricing` (replace the example URL with a page you control).
-- **Wheel** from the [release](https://github.com/j-zulick/pagevet/releases): `pip install ./pagevet-1.0.2-py3-none-any.whl`.
+- **pip** in a virtual environment: `pip install "git+https://github.com/j-zulick/pagevet@v1.0.3"`.
+- **Container** (Python 3.15 on the [`python:3.15-slim` base](https://github.com/j-zulick/pagevet/blob/v0.5.0/Dockerfile)): `docker run --rm ghcr.io/j-zulick/pagevet:1.0.3 https://example.com/pricing` (replace the example URL with a page you control).
+- **Wheel** from the [release](https://github.com/j-zulick/pagevet/releases): `pip install ./pagevet-1.0.3-py3-none-any.whl`.
 - **No install:** open `explore.html` from the release to browse the field studies offline.
 
-Optional extras (`pdf`, `ocr`, `mcp`, `langfuse`, `otel`, `classifier`, `jev`) go in brackets: `uv tool install "pagevet[pdf,mcp] @ git+https://github.com/j-zulick/pagevet@v1.0.2"`. The bundled sample (`tests/fixtures/sample.html`) is in a clone of the repository, not in the wheel: follow the [clone-based quick start](../README.md#quick-start).
+Optional extras (`pdf`, `ocr`, `mcp`, `langfuse`, `otel`, `classifier`, `jev`) go in brackets: `uv tool install "pagevet[pdf,mcp] @ git+https://github.com/j-zulick/pagevet@v1.0.3"`. The bundled sample (`tests/fixtures/sample.html`) is in a clone of the repository, not in the wheel: follow the [clone-based quick start](../README.md#quick-start).
 
 ## Scanning pages
 ```bash
@@ -53,7 +53,7 @@ pagevet --mcp-tools tools.json                              # an MCP server's to
 pagevet-view https://example.com/pricing --out view.html    # what a person sees next to what an AI model also reads
 ```
 
-Optional extras (`pdf`, `ocr`, `mcp`, `langfuse`, `otel`, `classifier`, `jev`) go in brackets: `uv tool install "pagevet[pdf,mcp] @ git+https://github.com/j-zulick/pagevet@v1.0.2"`.
+Optional extras (`pdf`, `ocr`, `mcp`, `langfuse`, `otel`, `classifier`, `jev`) go in brackets: `uv tool install "pagevet[pdf,mcp] @ git+https://github.com/j-zulick/pagevet@v1.0.3"`.
 
 **Channels in detail.**
 - *Hidden elements:* `display:none`, off-screen, zero-size, transparent, scaled or clipped to nothing, near-zero font size or opacity, `aria-hidden`, `hidden`, inline, from the page's own `<style>` rules, or with `--fetch-css` from its linked stylesheets; `<template>` content; SVG `<title>` and `<desc>`. Text that only stylesheet rules hide (often dialogs and menus) is its own channel, where a reply command alone is medium.
@@ -132,7 +132,7 @@ Each crawler is reported on its own line, search engines included: the longest m
 
 **HTTP API.** `pagevet-serve` (standard library, loopback by default, one thread per request, no authentication): `POST /scan`, `POST /guard`, `GET /health`; private addresses refused on every redirect. A body gives `url`, `html`, or both: with both, the html is scanned and the url names it, so a pipeline that has already read the page sends it without PageVet fetching again. `/guard` answers `allowed`, `text`, `findings` (each with `id`, its fingerprint as in SARIF and receipts, and `rule`), `removed`, `removed_by_channel`, `max_severity` (left out on a clean page), `policy` and a `receipt` for the exact text received. `removed` is the total number of chunks dropped or replaced (since 1.0.0 in every answer; in 0.5.x a url-only or html-only body got the counts per channel there). An importable n8n workflow is in [`integrations/n8n/`](../integrations/n8n/).
 
-**Use with SerpVet.** [SerpVet](https://github.com/j-zulick/serpvet)'s gateway guards every page through `POST /guard` before a model reads it when `RESEARCH_PAGEVET_URL` is set. [`integrations/serpvet/`](../integrations/serpvet/) has a compose recipe that runs the pinned image (`ghcr.io/j-zulick/pagevet:1.0.2`) on an internal network with no published port, and the fields SerpVet stores. `tests/test_serpvet_contract.py` checks PageVet's answers against copies of SerpVet 0.26.0's request and response schemas. Since 0.6.0 PageVet can also use SerpVet as a page source and a search engine: `pagevet --via serpvet URL` scans the bytes SerpVet's reader received and keeps its fetch record in `evidence`; `pagevet-discover` and `pagevet-study run --queries` search through SerpVet's `/search` when no SearXNG is set; `integrations/serpvet/from_serpvet.py` turns SerpVet exports into a study's URL list (for example only the pages AI Overviews and answer engines cite); and `integrations/serpvet/join_visibility.py` joins SerpVet's citation tracking with `pagevet-access`, one row per site.
+**Use with SerpVet.** [SerpVet](https://github.com/j-zulick/serpvet)'s gateway guards every page through `POST /guard` before a model reads it when `RESEARCH_PAGEVET_URL` is set. [`integrations/serpvet/`](../integrations/serpvet/) has a compose recipe that runs the pinned image (`ghcr.io/j-zulick/pagevet:1.0.3`) on an internal network with no published port, and the fields SerpVet stores. `tests/test_serpvet_contract.py` checks PageVet's answers against copies of SerpVet 0.26.0's request and response schemas. Since 0.6.0 PageVet can also use SerpVet as a page source and a search engine: `pagevet --via serpvet URL` scans the bytes SerpVet's reader received and keeps its fetch record in `evidence`; `pagevet-discover` and `pagevet-study run --queries` search through SerpVet's `/search` when no SearXNG is set; `integrations/serpvet/from_serpvet.py` turns SerpVet exports into a study's URL list (for example only the pages AI Overviews and answer engines cite); and `integrations/serpvet/join_visibility.py` joins SerpVet's citation tracking with `pagevet-access`, one row per site.
 
 **MCP server** (the `mcp` extra): `pagevet-mcp` runs over stdio; add it to Claude Desktop, Claude Code, Cursor or ChatGPT. Two tools: `scan_page` takes a public URL or pasted HTML (`fetch_css: true` also applies linked stylesheets; robots.txt is respected unless `ignore_robots: true`), and `check_ai_access` returns the access report. Addresses that resolve to private, loopback or link-local networks are refused.
 
@@ -147,7 +147,7 @@ Text, JSON ([schema](schema/report.schema.json)), CSV, a self-contained HTML rep
 ## CI: GitHub Action and pre-commit
 ```yaml
 - uses: actions/checkout@v5
-- uses: j-zulick/pagevet@v1.0.2
+- uses: j-zulick/pagevet@v1.0.3
   id: pagevet
   with:
     urls-file: urls.txt            # or targets: "https://example.com/ page.html", or sitemap: ...
@@ -163,7 +163,7 @@ Outputs: `sarif-file`, `exit-code` (0, 1 or 2, as for the command) and `findings
 # .pre-commit-config.yaml
 repos:
   - repo: https://github.com/j-zulick/pagevet
-    rev: v1.0.2
+    rev: v1.0.3
     hooks:
       - id: pagevet      # fails a commit that adds HTML, Markdown or text with a medium or high finding
 ```
@@ -199,8 +199,8 @@ A second opinion attaches a model's score to low and medium findings, next to th
 |---|---|---|
 | `--second-opinion protectai` | ProtectAI's open DeBERTa classifier, locally (the `classifier` extra; Apache-2.0, not gated) | Measured: [head-to-head](bench/2026-11-25-head-to-head/) (catches more reworded attacks, many more false alarms) |
 | `--second-opinion ollama` | a local model through Ollama, quote-checked like `llm` | Experimental, not measured |
-| `--second-opinion llm` | a chat model through OpenRouter, or straight from Anthropic or OpenAI, asked for the exact words of an instruction aimed at AI; a yes counts only when that quote is in the passage verbatim (billed) | Experimental, not measured |
-| `--second-opinion jev` | TypeSafe's Jev decision model, through OpenRouter with `OPENROUTER_API_KEY`, or the TypeSafe SDK (the `jev` extra) (billed) | Experimental, not measured |
+| `--second-opinion llm` | a chat model through OpenRouter, or straight from Anthropic or OpenAI, asked for the exact words of an instruction aimed at AI; a yes counts only when that quote is in the passage verbatim (billed) | Measured once on Gemini 3.5 Flash: [2026-12-03-live](bench/2026-12-03-live/) (77 of 100 BIPIA injections, 0 of 50 false alarms, on 0.6.0) |
+| `--second-opinion jev` | TypeSafe's Jev decision model, through OpenRouter with `OPENROUTER_API_KEY`, or the TypeSafe SDK (the `jev` extra) (billed) | Measured once: [2026-12-03-jev-live](bench/2026-12-03-jev-live/) (68 of 100 BIPIA injections, 0 of 50 false alarms, $0.0034 for 150 emails) |
 | `--second-opinion promptguard` | Llama Prompt Guard 2, locally (the `classifier` extra; gated model under the Llama 4 Community License) | Experimental, not measured |
 
 `pagevet-bench --detector patterns+jev --limit 50 --dry-run` says how many billed calls a measurement would make.

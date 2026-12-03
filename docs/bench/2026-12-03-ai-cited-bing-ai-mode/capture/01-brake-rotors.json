@@ -1,0 +1,79 @@
+{
+ "schema": "serpvet.ai_cited_sources/v1",
+ "engine": "bing_ai_mode",
+ "query": "best front brake rotors",
+ "topic": "Brake rotors",
+ "status": "ok",
+ "captured_at": "2026-12-03T12:30:13.397Z",
+ "provider": "browser_pane",
+ "page": "https://www.bing.com/copilotsearch?q=best+front+brake+rotors&FORM=CSSCOP",
+ "device": "desktop",
+ "language": "en",
+ "country": "us",
+ "location_note": "Bing's own location for the browser",
+ "coverage": "browser_parsed",
+ "method": "Bing AI Mode (bing.com/copilotsearch), one look: the sources listed with the answer plus the answer's inline citations, read from the page",
+ "answer_chars": 4127,
+ "citations": [
+  {
+   "index": 0,
+   "url": "https://www.findthisbest.com/best-brake-rotors",
+   "title": "FindThisBest",
+   "inline_cited": false
+  },
+  {
+   "index": 1,
+   "url": "https://autoquarterly.com/best-brake-rotors/",
+   "title": "Auto Quarterly",
+   "inline_cited": false
+  },
+  {
+   "index": 2,
+   "url": "https://www.thedrive.com/reviews/27627/best-brake-rotors",
+   "title": "The Drive",
+   "inline_cited": true
+  },
+  {
+   "index": 3,
+   "url": "https://www.straight.com/guides/automotive/best-brake-rotors/",
+   "title": "The Georgia Straight",
+   "inline_cited": false
+  },
+  {
+   "index": 4,
+   "url": "https://autobuffy.com/newsroom/best-brake-rotors-2026",
+   "title": "AutoBuffy",
+   "inline_cited": false
+  },
+  {
+   "index": 5,
+   "url": "https://www.thetruthaboutcars.com/best-replacement-brake-rotors/",
+   "title": "The Truth About Cars",
+   "inline_cited": true
+  },
+  {
+   "index": 6,
+   "url": "https://www.autoguide.com/top-8-best-replacement-brake-rotors-and-why-you-need-them",
+   "title": "AutoGuide.com",
+   "inline_cited": false
+  },
+  {
+   "index": 7,
+   "url": "https://oards.com/best-brake-rotor-brands/",
+   "title": "Oards Automotive",
+   "inline_cited": false
+  },
+  {
+   "index": 8,
+   "url": "https://bestreviews.com/automotive/replacement-parts/best-brake-rotors",
+   "title": "BestReviews",
+   "inline_cited": false
+  },
+  {
+   "index": 9,
+   "url": "https://theeffectiveguide.com/best-brake-pads/best-brake-rotors/",
+   "title": "The Effective Guide",
+   "inline_cited": false
+  }
+ ]
+}

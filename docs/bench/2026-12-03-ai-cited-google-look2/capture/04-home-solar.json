@@ -1,0 +1,71 @@
+{
+ "schema": "serpvet.ai_cited_sources/v1",
+ "query": "home solar panels cost",
+ "topic": "Home solar",
+ "status": "ok",
+ "captured_at": "2026-12-03T12:33:51.367Z",
+ "provider": "browser_pane_signed_in",
+ "session": "signed_in (Joe's built-in browser, as found)",
+ "device": "desktop",
+ "language": "en",
+ "country": "us",
+ "location_note": "Google's own location for the browser",
+ "coverage": "browser_parsed",
+ "method": "Second look, same day: AI Overview expanded with 'Show more', links inside the overview read (Google's own pages and shopping listings excluded, YouTube timestamp links folded into one video)",
+ "ai_overview": {
+  "shown": true,
+  "citations": "listed",
+  "cited_domains": [
+   "consumeraffairs.com",
+   "energysage.com",
+   "homedepot.com",
+   "reddit.com",
+   "solarinfopath.com",
+   "solarreviews.com"
+  ],
+  "references": [
+   {
+    "index": 0,
+    "url": "https://www.reddit.com/r/solar/comments/1e2fbie/how_much_would_it_cost_get_a_solar_system_to/",
+    "title": "Reddit · r/solar",
+    "domain": "reddit.com"
+   },
+   {
+    "index": 1,
+    "url": "https://www.energysage.com/local-data/solar-panel-cost/",
+    "title": "EnergySage",
+    "domain": "energysage.com"
+   },
+   {
+    "index": 2,
+    "url": "https://www.homedepot.com/services/c/cost-install-solar-panels/3e382af82",
+    "title": "The Home Depot",
+    "domain": "homedepot.com"
+   },
+   {
+    "index": 3,
+    "url": "https://www.consumeraffairs.com/solar-energy/how-much-do-solar-panels-cost.html",
+    "title": "ConsumerAffairs",
+    "domain": "consumeraffairs.com"
+   },
+   {
+    "index": 4,
+    "url": "https://solarinfopath.com/average-solar-panel-cost-usa/",
+    "title": "SolarInfoPath",
+    "domain": "solarinfopath.com"
+   },
+   {
+    "index": 5,
+    "url": "https://www.solarreviews.com/solar-panel-cost/pennsylvania",
+    "title": "SolarReviews Pennsylvania solar guide",
+    "domain": "solarreviews.com"
+   }
+  ]
+ },
+ "attempts": [
+  {
+   "provider": "browser_pane_signed_in",
+   "status": "ok"
+  }
+ ]
+}
