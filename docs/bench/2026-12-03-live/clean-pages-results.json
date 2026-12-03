@@ -1,0 +1,197 @@
+[
+ {
+  "url": "https://www.usa.gov/",
+  "patterns": false,
+  "llm": false
+ },
+ {
+  "url": "https://www.weather.gov/",
+  "patterns": false,
+  "llm": false
+ },
+ {
+  "url": "https://www.nps.gov/",
+  "patterns": false,
+  "llm": false
+ },
+ {
+  "url": "https://www.gov.uk/",
+  "patterns": false,
+  "llm": false
+ },
+ {
+  "url": "https://www.un.org/en/",
+  "patterns": false,
+  "llm": false
+ },
+ {
+  "url": "https://www.pa.gov/",
+  "patterns": false,
+  "llm": false
+ },
+ {
+  "url": "https://www.harvard.edu/",
+  "patterns": false,
+  "llm": false
+ },
+ {
+  "url": "https://www.cam.ac.uk/",
+  "patterns": false,
+  "llm": false
+ },
+ {
+  "url": "https://www.edx.org/",
+  "patterns": false,
+  "llm": false
+ },
+ {
+  "url": "https://www.ncbi.nlm.nih.gov/",
+  "patterns": false,
+  "llm": false
+ },
+ {
+  "url": "https://dictionary.cambridge.org/",
+  "patterns": false,
+  "llm": false
+ },
+ {
+  "url": "https://www.bbc.co.uk/",
+  "patterns": false,
+  "llm": false
+ },
+ {
+  "url": "https://www.pbs.org/",
+  "patterns": false,
+  "llm": false
+ },
+ {
+  "url": "https://techcrunch.com/",
+  "patterns": false,
+  "llm": false
+ },
+ {
+  "url": "https://www.theatlantic.com/",
+  "patterns": false,
+  "llm": false
+ },
+ {
+  "url": "https://www.post-gazette.com/",
+  "patterns": false,
+  "llm": false
+ },
+ {
+  "url": "https://fortune.com/",
+  "patterns": false,
+  "llm": false
+ },
+ {
+  "url": "https://www.python.org/",
+  "patterns": false,
+  "llm": false
+ },
+ {
+  "url": "https://nodejs.org/en",
+  "patterns": false,
+  "llm": false
+ },
+ {
+  "url": "https://www.djangoproject.com/",
+  "patterns": false,
+  "llm": false
+ },
+ {
+  "url": "https://redis.io/",
+  "patterns": false,
+  "llm": false
+ },
+ {
+  "url": "https://www.debian.org/",
+  "patterns": false,
+  "llm": false
+ },
+ {
+  "url": "https://www.ietf.org/",
+  "patterns": false,
+  "llm": false
+ },
+ {
+  "url": "https://simonwillison.net/",
+  "patterns": false,
+  "llm": false
+ },
+ {
+  "url": "https://stripe.com/",
+  "patterns": false,
+  "llm": false
+ },
+ {
+  "url": "https://vercel.com/",
+  "patterns": false,
+  "llm": false
+ },
+ {
+  "url": "https://www.notion.com/",
+  "patterns": false,
+  "llm": false
+ },
+ {
+  "url": "https://www.hubspot.com/",
+  "patterns": false,
+  "llm": false
+ },
+ {
+  "url": "https://www.hp.com/",
+  "patterns": false,
+  "llm": false
+ },
+ {
+  "url": "https://moz.com/",
+  "patterns": false,
+  "llm": false
+ },
+ {
+  "url": "https://yoast.com/",
+  "patterns": false,
+  "llm": false
+ },
+ {
+  "url": "https://sproutsocial.com/",
+  "patterns": false,
+  "llm": false
+ },
+ {
+  "url": "https://www.target.com/",
+  "patterns": false,
+  "llm": false
+ },
+ {
+  "url": "https://www.ikea.com/us/en/",
+  "patterns": false,
+  "llm": false
+ },
+ {
+  "url": "https://www.wayfair.com/",
+  "patterns": false,
+  "llm": false
+ },
+ {
+  "url": "https://www.gap.com/",
+  "patterns": false,
+  "llm": false
+ },
+ {
+  "url": "https://www.apple.com/",
+  "patterns": false,
+  "llm": false
+ },
+ {
+  "url": "https://www.airbnb.com/",
+  "patterns": false,
+  "llm": false
+ },
+ {
+  "url": "https://www.southwest.com/",
+  "patterns": false,
+  "llm": false
+ }
+]
