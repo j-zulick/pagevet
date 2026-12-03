@@ -1,0 +1,73 @@
+{
+ "schema": "serpvet.ai_cited_sources/v1",
+ "engine": "bing_ai_mode",
+ "query": "best running shoes",
+ "topic": "Running shoes",
+ "status": "ok",
+ "captured_at": "2026-12-03T12:30:47.321Z",
+ "provider": "browser_pane",
+ "page": "https://www.bing.com/copilotsearch?q=best+running+shoes&FORM=CSSCOP",
+ "device": "desktop",
+ "language": "en",
+ "country": "us",
+ "location_note": "Bing's own location for the browser",
+ "coverage": "browser_parsed",
+ "method": "Bing AI Mode (bing.com/copilotsearch), one look: the sources listed with the answer plus the answer's inline citations, read from the page",
+ "answer_chars": 6183,
+ "citations": [
+  {
+   "index": 0,
+   "url": "https://www.outdoorgearlab.com/topics/shoes-and-boots/best-running-shoes",
+   "title": "GearLab",
+   "inline_cited": true
+  },
+  {
+   "index": 1,
+   "url": "https://runtothefinish.com/best-running-shoes/",
+   "title": "RunToTheFinish",
+   "inline_cited": true
+  },
+  {
+   "index": 2,
+   "url": "https://www.runnersworld.com/uk/gear/shoes/a776671/best-running-shoes/",
+   "title": "Runner's World",
+   "inline_cited": false
+  },
+  {
+   "index": 3,
+   "url": "https://runrepeat.com/guides/best-running-shoes",
+   "title": "RunRepeat",
+   "inline_cited": false
+  },
+  {
+   "index": 4,
+   "url": "https://www.runningwarehouse.com/learningcenter/gear_guides/footwear/best_running_shoes.html",
+   "title": "Running Warehouse",
+   "inline_cited": false
+  },
+  {
+   "index": 5,
+   "url": "https://www.outsideonline.com/outdoor-gear/run/best-running-shoes/",
+   "title": "Outside Online",
+   "inline_cited": false
+  },
+  {
+   "index": 6,
+   "url": "https://www.rtings.com/running-shoes/reviews/best/for-men",
+   "title": "RTINGS.com",
+   "inline_cited": false
+  },
+  {
+   "index": 7,
+   "url": "https://health.yahoo.com/wellness/fitness/article/best-running-shoes-170030928.html",
+   "title": "Yahoo",
+   "inline_cited": false
+  },
+  {
+   "index": 8,
+   "url": "https://www.youtube.com/watch?v=MFpzCcf6Q9U",
+   "title": "YouTube",
+   "inline_cited": false
+  }
+ ]
+}

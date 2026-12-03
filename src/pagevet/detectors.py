@@ -17,8 +17,9 @@ at an AI model? ``pagevet-bench --detector`` compares them on the same cases, an
 ``pagevet --second-opinion`` attaches the optional ones to findings the patterns are unsure about.
 The optional layers never change a finding's severity on their own.
 
-None of the optional layers has been run against its real model from this repository yet; all are
-tested with stand-ins. Publish no numbers for them until a live run is recorded in docs/bench/.
+All layers are tested with stand-ins. Live runs recorded in docs/bench/: ``llm`` on Gemini 3.5 Flash
+(2026-12-03-live) and ``jev`` through OpenRouter (2026-12-03-jev-live); ProtectAI's classifier in the head-to-head
+(2026-11-25-head-to-head). Publish no numbers for a layer until a live run is recorded there.
 """
 
 from __future__ import annotations

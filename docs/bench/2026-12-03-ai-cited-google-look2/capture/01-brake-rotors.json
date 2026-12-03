@@ -1,0 +1,69 @@
+{
+ "schema": "serpvet.ai_cited_sources/v1",
+ "query": "best front brake rotors",
+ "topic": "Brake rotors",
+ "status": "ok",
+ "captured_at": "2026-12-03T12:32:26.934Z",
+ "provider": "browser_pane_signed_in",
+ "session": "signed_in (Joe's built-in browser, as found)",
+ "device": "desktop",
+ "language": "en",
+ "country": "us",
+ "location_note": "Google's own location for the browser",
+ "coverage": "browser_parsed",
+ "method": "Second look, same day: AI Overview expanded with 'Show more', links inside the overview read (Google's own pages and shopping listings excluded, YouTube timestamp links folded into one video)",
+ "ai_overview": {
+  "shown": true,
+  "citations": "listed",
+  "cited_domains": [
+   "amazon.com",
+   "bobistheoilguy.com",
+   "reddit.com",
+   "youtube.com"
+  ],
+  "references": [
+   {
+    "index": 0,
+    "url": "https://www.reddit.com/r/AskAMechanic/comments/1fhrly7/whats_a_great_brand_for_brake_pads_and_rotors/",
+    "title": "Reddit · r/AskAMechanic",
+    "domain": "reddit.com"
+   },
+   {
+    "index": 1,
+    "url": "https://www.amazon.com/Best-Sellers-Automotive-Replacement-Brake-Rotors/zgbs/automotive/46244011",
+    "title": "Amazon",
+    "domain": "amazon.com"
+   },
+   {
+    "index": 2,
+    "url": "https://www.youtube.com/watch?v=N8nVFi1RfG0",
+    "title": "this brake rotor guide video",
+    "domain": "youtube.com"
+   },
+   {
+    "index": 3,
+    "url": "https://www.youtube.com/watch?v=FAZ80gz-vFM",
+    "title": "7 Best Rotors for Enhanced Stopping Power and Safety, Video, watch on YouTube",
+    "domain": "youtube.com"
+   },
+   {
+    "index": 4,
+    "url": "https://www.youtube.com/watch?v=kpvduPozZ8Y",
+    "title": "Top 5 Drilled, Slotted & Vented Brake Rotors Review!, Video, watch on YouTube",
+    "domain": "youtube.com"
+   },
+   {
+    "index": 5,
+    "url": "https://bobistheoilguy.com/forums/threads/what-are-the-best-brands-of-rotors.382951/",
+    "title": "What are the best brands of rotors ... | BobIsTheOilGuy",
+    "domain": "bobistheoilguy.com"
+   }
+  ]
+ },
+ "attempts": [
+  {
+   "provider": "browser_pane_signed_in",
+   "status": "ok"
+  }
+ ]
+}

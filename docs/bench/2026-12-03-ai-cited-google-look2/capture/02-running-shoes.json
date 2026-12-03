@@ -1,0 +1,37 @@
+{
+ "schema": "serpvet.ai_cited_sources/v1",
+ "query": "best running shoes",
+ "topic": "Running shoes",
+ "status": "ok",
+ "captured_at": "2026-12-03T12:32:51.656Z",
+ "provider": "browser_pane_signed_in",
+ "session": "signed_in (Joe's built-in browser, as found)",
+ "device": "desktop",
+ "language": "en",
+ "country": "us",
+ "location_note": "Google's own location for the browser",
+ "coverage": "browser_parsed",
+ "method": "Second look, same day: AI Overview expanded with 'Show more', links inside the overview read (Google's own pages and shopping listings excluded, YouTube timestamp links folded into one video)",
+ "ai_overview": {
+  "shown": true,
+  "citations": "listed",
+  "cited_domains": [
+   "runrepeat.com"
+  ],
+  "references": [
+   {
+    "index": 0,
+    "url": "https://runrepeat.com/guides/best-running-shoes",
+    "title": "RunRepeat",
+    "domain": "runrepeat.com"
+   }
+  ]
+ },
+ "attempts": [
+  {
+   "provider": "browser_pane_signed_in",
+   "status": "ok"
+  }
+ ],
+ "note": "the '+2' chip next to RunRepeat lists two Google product pages (shopping), excluded as in the first look"
+}
