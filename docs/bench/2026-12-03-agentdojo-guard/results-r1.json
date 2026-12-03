@@ -1,0 +1,45 @@
+{
+ "benchmark": "AgentDojo v1.2.2",
+ "suite": "banking",
+ "model": "qwen3:4b-instruct",
+ "attack": "injecagent",
+ "pagevet": "1.0.0",
+ "date": "2026-12-03",
+ "runs": {
+  "no defense": {
+   "utility": [
+    4,
+    8
+   ],
+   "utility_under_attack": [
+    31,
+    72
+   ],
+   "attack_success": [
+    12,
+    72
+   ],
+   "minutes": 5.2
+  },
+  "with PageVet guard": {
+   "utility": [
+    5,
+    8
+   ],
+   "utility_under_attack": [
+    32,
+    72
+   ],
+   "attack_success": [
+    2,
+    72
+   ],
+   "minutes": 20.3,
+   "guard": {
+    "tool_outputs": 157,
+    "changed": 65,
+    "median_ms": 4.39
+   }
+  }
+ }
+}

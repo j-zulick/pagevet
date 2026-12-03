@@ -49,5 +49,5 @@ below measures that end to end.) Under attack the guard changed only outputs car
 ## 2. Next: the same run with a local model
 `python docs/bench/scripts/agentdojo_guard.py agent OUT.json --suite banking --model <ollama model>` runs AgentDojo's own
 benchmark with a model served by Ollama, with and without the guard on every tool output, and records utility,
-utility under attack and targeted attack success as AgentDojo scores them. A run on one suite with a small local
-model is in progress; its results, with the model, attack and run-to-run variation, go in a later 1.2.x release.
+utility under attack and targeted attack success as AgentDojo scores them. The run with a local model, three times
+with a noise floor, is in [`2026-12-03-agentdojo-guard`](../2026-12-03-agentdojo-guard/).

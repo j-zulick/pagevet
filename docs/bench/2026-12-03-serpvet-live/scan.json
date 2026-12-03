@@ -1,0 +1,55 @@
+[
+  {
+    "source": "https://example.com/",
+    "findings": [],
+    "error": "",
+    "evidence": {
+      "sha256": "9405b1d765b65f4f2f2197a6fdd12b112c5d27476f6626028a80c4452b288bc2",
+      "fetched_at": "2026-12-03T07:56:10.439Z",
+      "fetched_via": "serpvet",
+      "body": "text",
+      "final_url": "https://example.com/",
+      "content_hash": "9405b1d765b65f4f2f2197a6fdd12b112c5d27476f6626028a80c4452b288bc2",
+      "fetch": {
+        "how": "serpvet",
+        "attempts": [
+          {
+            "via": "serpvet",
+            "ok": true,
+            "ms": 548,
+            "reason": ""
+          }
+        ],
+        "ms": 548
+      }
+    },
+    "ai_share_links": []
+  },
+  {
+    "source": "https://www.usa.gov/",
+    "findings": [],
+    "error": "",
+    "evidence": {
+      "sha256": "7741992ff1ebb3b13736868ff159db45f5471e15661f5fd383c49fd5f5257517",
+      "fetched_at": "2026-12-03T07:56:11.441Z",
+      "fetched_via": "serpvet",
+      "body": "raw",
+      "final_url": "https://www.usa.gov/",
+      "content_hash": "85a763c878fa6c700f35b41b8f7212cb3451b21ca9dc87549e8696c4352eb23d",
+      "http_status": 200,
+      "fetch": {
+        "how": "serpvet",
+        "attempts": [
+          {
+            "via": "serpvet",
+            "ok": true,
+            "ms": 180,
+            "reason": ""
+          }
+        ],
+        "ms": 180
+      }
+    },
+    "ai_share_links": []
+  }
+]
