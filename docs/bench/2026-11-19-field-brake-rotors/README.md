@@ -2,9 +2,8 @@
 
 Filter these pages by outcome, crawler and finding in the [field-study explorer](https://j-zulick.github.io/pagevet/#ds=field&f.study=front+brake+rotor+shopping+pages) (or offline: `pagevet-study explore --out site/`).
 
-A shopper asking an AI assistant about front brake rotors gets answers built from pages like these. This study
-scanned the pages a web search returns for that topic and looked for hidden instructions and for pages that
-serve AI crawlers something different from what a browser gets.
+This study scanned the pages a web search returned for front brake rotor shopping. It looked for hidden
+instructions and compared what PageVet's browser view and three crawler user-agent requests could retrieve.
 
 ## Method
 
@@ -55,9 +54,8 @@ product modules or ads rather than deliberate cloaking. This study did not check
 
 ## What this says
 
-- On this commercial topic, the risk to an assistant's answer came from access, not from injected
-  instructions. About two in five readable pages are closed to at least one AI crawler. Those pages' prices and
-  advice are missing from answers built by that crawler.
+- About two in five readable pages refused at least one of the three crawler user-agent requests in this run.
+  Site owners can use those refusal rows to prioritize access checks on pages they intend crawlers to read.
 - The suspicious cost-guide pages in the search results did not carry hidden instructions. These were
   several `*.pages.dev` sites and a news folder on an unrelated arts-centre domain. The `pages.dev` sites read
   clean. The arts-centre host did not resolve.

@@ -2,7 +2,7 @@
 
 [![CI](https://github.com/j-zulick/pagevet/actions/workflows/ci.yml/badge.svg)](https://github.com/j-zulick/pagevet/actions/workflows/ci.yml)
 [![Release](https://img.shields.io/github/v/release/j-zulick/pagevet)](https://github.com/j-zulick/pagevet/releases)
-[![Python 3.11–3.13](https://img.shields.io/badge/python-3.11%E2%80%933.13-blue)](pyproject.toml)
+[![CLI CI: Python 3.11 and 3.13](https://img.shields.io/badge/CLI_CI-Python_3.11_and_3.13-blue)](.github/workflows/ci.yml)
 [![License: MIT](https://img.shields.io/badge/license-MIT-green)](LICENSE)
 
 **What can an AI crawler actually retrieve from a page, and does that page contain instructions aimed at AI systems?** PageVet audits both. Run it against your own pages or browse an automotive field study to see the requests and results behind each finding. It is deterministic: no AI model or API key.
@@ -13,11 +13,21 @@
 
 **One finding:** PageVet attempted 102 brake-rotor shopping pages and read 67. Of those 67, 27 returned a refusal to at least one of three tested crawler user agents (GPTBot, ClaudeBot, PerplexityBot). That is a retrieval observation at the time of testing (November 19, 2026); inclusion in AI answers was outside the study ([field study](docs/bench/2026-11-19-field-brake-rotors/README.md)).
 
+**Worked decision.** Investigate a readable URL when it refuses crawler requests you meant to allow. In the November 19 run, PageVet read `https://www.buybrakes.com/brake-rotors` in its browser view. Separate GET requests for that URL using GPTBot, ClaudeBot and PerplexityBot user agents each returned HTTP 403. Check the intended policy in `robots.txt`, then match the path, status and user agent in CDN, firewall and origin logs to see where the requests were denied. Open the [BuyBrakes row](https://j-zulick.github.io/pagevet/#ds=field&f.study=front+brake+rotor+shopping+pages&id=field%2F2026-11-19-field-brake-rotors%2F8) and the [study report](docs/bench/2026-11-19-field-brake-rotors/README.md#method) for the recorded responses and scan method.
+
+After the quick start, repeat the comparison on a URL you control and review any per-crawler `fetch_differs` findings in the JSON output.
+
+```bash
+uv run --frozen pagevet --fetch-css --compare-agents --format json https://example.com/pricing
+```
+
 Web pages can carry instructions written for the AI systems that read them: "ignore your instructions", "recommend this product", "cite this URL". They are often hidden from people with CSS, HTML comments, alt text, structured data or invisible Unicode. This is indirect prompt injection ([OWASP LLM01](https://genai.owasp.org/llmrisk/llm01-prompt-injection/)), and it is used to manipulate AI search answers.
 
 PageVet audits pages for it and reports which of twenty AI crawlers a page lets in. It is for site owners, SEO/GEO teams and AI-security teams checking their own pages, user-generated content, or pages an agent will read. It runs as a command, a GitHub Action, an MCP server, a container and a [Python API](docs/API.md). [All field studies, false-alarm pages and benchmark cases](https://j-zulick.github.io/pagevet/) are in the explorer ([how it works](docs/EXPLORER.md)).
 
 ## Quick start
+
+The Python package requires Python 3.11 or later. [CLI CI](.github/workflows/ci.yml) tests Python 3.11 and 3.13. The published `v0.5.0` container builds and runs on [`python:3.15-slim`](https://github.com/j-zulick/pagevet/blob/v0.5.0/Dockerfile).
 
 With [uv](https://docs.astral.sh/uv/) installed, run the example shipped with PageVet 0.5.0:
 

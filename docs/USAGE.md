@@ -21,7 +21,7 @@ The [README](../README.md) covers install, quick start and what PageVet checks. 
 - [Safety](#safety)
 
 ## Install
-Install the pinned release with [uv](https://docs.astral.sh/uv/) (Python 3.11–3.13):
+The package requires Python 3.11 or later. [CLI CI](../.github/workflows/ci.yml) tests Python 3.11 and 3.13. Install the pinned release with [uv](https://docs.astral.sh/uv/):
 
 ```bash
 uv tool install "git+https://github.com/j-zulick/pagevet@v0.5.0"
@@ -30,7 +30,7 @@ uv tool install "git+https://github.com/j-zulick/pagevet@v0.5.0"
 Other ways:
 
 - **pip** in a virtual environment: `pip install "git+https://github.com/j-zulick/pagevet@v0.5.0"`.
-- **Container**, no Python needed: `docker run --rm ghcr.io/j-zulick/pagevet:0.5.0 https://example.com/pricing` (replace the example URL with a page you control).
+- **Container** (Python 3.15 on the [`python:3.15-slim` base](https://github.com/j-zulick/pagevet/blob/v0.5.0/Dockerfile)): `docker run --rm ghcr.io/j-zulick/pagevet:0.5.0 https://example.com/pricing` (replace the example URL with a page you control).
 - **Wheel** from the [release](https://github.com/j-zulick/pagevet/releases): `pip install ./pagevet-0.5.0-py3-none-any.whl`.
 - **No install:** open `explore.html` from the release to browse the field studies offline.
 
