@@ -1,0 +1,54 @@
+{
+ "ai_overview": {
+  "citations": "listed",
+  "cited_domains": [
+   "reddit.com",
+   "rtings.com",
+   "runrepeat.com"
+  ],
+  "references": [
+   {
+    "domain": "runrepeat.com",
+    "index": 0,
+    "title": "RunRepeat",
+    "url": "https://runrepeat.com/guides/best-running-shoes"
+   },
+   {
+    "domain": "reddit.com",
+    "index": 1,
+    "title": "Reddit \u00b7 r/runninglifestyle",
+    "url": "https://www.reddit.com/r/runninglifestyle/comments/1u5x7mx/what_are_the_best_running_shoes_that_youd/"
+   },
+   {
+    "domain": "rtings.com",
+    "index": 2,
+    "title": "RTINGS' best men's running shoes",
+    "url": "https://www.rtings.com/running-shoes/reviews/best/for-men"
+   }
+  ],
+  "shown": true,
+  "text_chars": null,
+  "text_sha256": null
+ },
+ "attempts": [
+  {
+   "provider": "browser_pane_signed_in",
+   "status": "ok"
+  }
+ ],
+ "captured_at": "2026-12-03T08:48Z (approximate)",
+ "country": "us",
+ "coverage": "browser_parsed",
+ "device": "desktop",
+ "language": "en",
+ "location_note": "Google's own location for the browser; one cited page is a Pennsylvania guide",
+ "method": "AI Overview expanded with 'Show more', then the external links inside the overview block were read; shopping listings and organic results excluded; YouTube timestamp links folded into one video",
+ "provider": "browser_pane_signed_in",
+ "query": "best running shoes",
+ "raw_sha256": null,
+ "reason": null,
+ "schema": "serpvet.ai_cited_sources/v1",
+ "session": "signed_in (dedicated test account)",
+ "status": "ok",
+ "topic": "Running shoes"
+}
