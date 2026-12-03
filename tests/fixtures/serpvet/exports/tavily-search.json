@@ -1,0 +1,4 @@
+{"query": "electric kettle temperature control", "answer": null, "images": [], "follow_up_questions": null,
+ "results": [{"title": "A", "url": "https://steamco.example/temp", "content": "", "score": 0.9, "raw_content": null},
+             {"title": "B", "url": "https://potline.example/temp", "content": "", "score": 0.8, "raw_content": null}],
+ "serpvet": {"search_status": "ok", "engines": ["google"], "notes": []}}

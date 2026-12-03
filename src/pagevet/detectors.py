@@ -270,7 +270,10 @@ LLM_URLS = {
     "openrouter": "https://openrouter.ai/api/v1/chat/completions",
     "anthropic": "https://api.anthropic.com/v1/messages",
     "openai": "https://api.openai.com/v1/chat/completions",
+    "google": "https://generativelanguage.googleapis.com/v1beta/openai/chat/completions",
 }
+LLM_ROUTES = ("openrouter", "anthropic", "openai", "google")
+_ROUTE_KEYS = {"openrouter": "OPENROUTER_API_KEY", "anthropic": "ANTHROPIC_API_KEY", "openai": "OPENAI_API_KEY", "google": "GOOGLE_API_KEY"}
 
 
 def llm_route(model: str, env: dict | None = None) -> tuple[str, str]:
@@ -278,18 +281,32 @@ def llm_route(model: str, env: dict | None = None) -> tuple[str, str]:
 
     OpenRouter when OPENROUTER_API_KEY is set (the model id is sent as given). Otherwise the maker's own API, chosen
     by the maker part of ``maker/model``: ``anthropic/...`` with ANTHROPIC_API_KEY, ``openai/...`` with
-    OPENAI_API_KEY; the part after the slash is sent as that API's model id.
+    OPENAI_API_KEY, ``google/...`` with GOOGLE_API_KEY (Google's OpenAI-compatible Gemini endpoint); the part after the
+    slash is sent as that API's model id.
+
+    ``PAGEVET_LLM_ROUTE`` (openrouter, anthropic, openai or google) picks the API outright, so an OPENROUTER_API_KEY
+    that happens to be set in the shell can't send the call somewhere else. Its key must be set.
     """
     env = os.environ if env is None else env
+    maker, _, name = model.partition("/")
+    forced = env.get("PAGEVET_LLM_ROUTE", "").strip().lower()
+    if forced:
+        if forced not in LLM_ROUTES:
+            raise RuntimeError(f"PAGEVET_LLM_ROUTE must be one of {', '.join(LLM_ROUTES)}, not {forced!r}")
+        if not env.get(_ROUTE_KEYS[forced]):
+            raise RuntimeError(f"PAGEVET_LLM_ROUTE={forced} needs {_ROUTE_KEYS[forced]}")
+        if forced == "openrouter":
+            return "openrouter", model
+        if maker != forced or not name:
+            raise RuntimeError(f"PAGEVET_LLM_ROUTE={forced} needs a {forced}/... model, not {model!r}")
+        return forced, name
     if env.get("OPENROUTER_API_KEY"):
         return "openrouter", model
-    maker, _, name = model.partition("/")
-    if maker == "anthropic" and name and env.get("ANTHROPIC_API_KEY"):
-        return "anthropic", name
-    if maker == "openai" and name and env.get("OPENAI_API_KEY"):
-        return "openai", name
+    for route in ("anthropic", "openai", "google"):
+        if maker == route and name and env.get(_ROUTE_KEYS[route]):
+            return route, name
     raise RuntimeError("the llm detector needs OPENROUTER_API_KEY, or ANTHROPIC_API_KEY for an anthropic/... model, "
-                       "or OPENAI_API_KEY for an openai/... model")
+                       "OPENAI_API_KEY for an openai/... model or GOOGLE_API_KEY for a google/... model")
 
 
 def llm_request(body: dict, env: dict | None = None) -> tuple[str, dict, dict, str]:
@@ -303,6 +320,10 @@ def llm_request(body: dict, env: dict | None = None) -> tuple[str, dict, dict, s
                    "messages": body["messages"]}
         headers = {"x-api-key": env["ANTHROPIC_API_KEY"], "anthropic-version": "2023-06-01"}
         return LLM_URLS[route], headers, payload, route
+    if route == "google":  # Gemini's OpenAI-compatible endpoint takes max_tokens
+        payload = {"model": model, "max_tokens": body.get("max_tokens", 400), "temperature": body.get("temperature", 0),
+                   "messages": body["messages"]}
+        return LLM_URLS[route], {"Authorization": f"Bearer {env['GOOGLE_API_KEY']}"}, payload, route
     payload = {"model": model, "max_completion_tokens": body.get("max_tokens", 400), "temperature": body.get("temperature", 0),
                "messages": body["messages"]}
     return LLM_URLS[route], {"Authorization": f"Bearer {env['OPENAI_API_KEY']}"}, payload, route

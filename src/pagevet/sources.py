@@ -1,6 +1,7 @@
-"""Where pages come from: plain HTTP, a Firecrawl service, or a crawlee-server crawl.
+"""Where pages come from: plain HTTP, a Firecrawl service, a SerpVet gateway, or a crawlee-server crawl.
 
     pagevet --via firecrawl https://example.com/      # rendered HTML, gets past simple bot blocks
+    pagevet --via serpvet https://example.com/        # the bytes SerpVet's reader received, with its fetch record
     pagevet --crawl https://example.com/ --max-pages 25
 
 Plain HTTP is the default and needs nothing. The other two use services you run yourself, set by
@@ -8,6 +9,7 @@ environment variables (never command-line arguments, so tokens stay out of shell
 
     PAGEVET_FIRECRAWL_URL, PAGEVET_FIRECRAWL_KEY     a Firecrawl instance (API v1: POST /v1/scrape)
     PAGEVET_CRAWL_URL, PAGEVET_CRAWL_TOKEN           a crawlee-server instance (POST /v1/crawl)
+    PAGEVET_SERPVET_URL, PAGEVET_SERPVET_TOKEN       a SerpVet gateway (POST /v1/call, tool read_page)
 
 A crawl asks crawlee-server to capture each page, then reads the stored raw body, so every scanned
 page carries the capture id, SHA-256 and fetch time that crawlee-server recorded for it.
@@ -70,6 +72,61 @@ def firecrawl_fetcher(post: Post = _post) -> Callable[[str], str]:
         if not out.get("success", True) or not isinstance(html, str):
             raise SourceError("Firecrawl returned no rawHtml for this page")
         return html
+
+    return fetch
+
+
+# --- SerpVet: the page as SerpVet's reader received it -------------------------------------------------------------
+#
+# SerpVet's read_page with include_raw returns the exact response bytes (plain HTTP reads, up to 2 MB) next to its own
+# record of the read: final URL, redirects, fetch time, content hash. PageVet scans those bytes, so a SerpVet research
+# job and a PageVet report can point at the same capture. When SerpVet returns no bytes (a rendered read, or a page
+# over 2 MB), PageVet scans SerpVet's extracted text instead and says so in the evidence ("body": "text"): hidden
+# HTML (CSS-hidden text, comments, attributes) is not in that text, so those channels can't be checked.
+
+SERPVET_TEXT_MAX = 2 * 1024 * 1024    # read_page's own start_char ceiling
+SERPVET_PAGE_CHARS = 12000            # read_page's max_chars ceiling
+
+
+def serpvet_fetcher(post: Post = _post) -> Callable[[str], FetchResult]:
+    """Return ``fetch(url) -> FetchResult`` that reads a page through SerpVet's ``read_page`` tool."""
+    import base64
+    import hashlib
+    import time
+
+    base, token = _env("PAGEVET_SERPVET_URL"), _env("PAGEVET_SERPVET_TOKEN")
+    headers = {"authorization": f"Bearer {token}", "content-type": "application/json"}
+
+    def call(args: dict) -> dict:
+        out = post(f"{base}/v1/call", headers, {"tool": "read_page", "arguments": args})
+        if not isinstance(out, dict) or out.get("error") or out.get("status") != "ok":
+            status = out.get("status", "no answer") if isinstance(out, dict) else "no answer"
+            raise SourceError(f"SerpVet read_page: {status}")
+        return out
+
+    def fetch(url: str) -> FetchResult:
+        started = time.monotonic()
+        first = call({"url": _http_url(url), "include_raw": True, "max_chars": SERPVET_PAGE_CHARS})
+        raw = first.get("raw") or {}
+        if raw.get("body_base64"):
+            body, kind = base64.b64decode(raw["body_base64"]).decode("utf-8", "replace"), "raw"
+        else:  # no bytes: page through the extracted text instead
+            parts, out = [first.get("text") or ""], first
+            while out.get("next_char") and sum(map(len, parts)) < SERPVET_TEXT_MAX:
+                out = call({"url": _http_url(url), "start_char": out["next_char"], "max_chars": SERPVET_PAGE_CHARS})
+                parts.append(out.get("text") or "")
+            body, kind = "".join(parts), "text"
+        ms = round((time.monotonic() - started) * 1000)
+        evidence = {"sha256": hashlib.sha256(body.encode("utf-8", "replace")).hexdigest(),
+                    "fetched_at": first.get("fetched_at", ""), "fetched_via": "serpvet", "body": kind,
+                    "final_url": first.get("final_url") or url}
+        for key in ("redirects", "content_hash"):
+            if first.get(key):
+                evidence[key] = first[key]
+        if raw.get("http_status"):
+            evidence["http_status"] = raw["http_status"]
+        return FetchResult(url, body, "serpvet", [{"via": "serpvet", "ok": True, "ms": ms, "reason": ""}],
+                           evidence, ms)
 
     return fetch
 
@@ -192,7 +249,7 @@ class FetchResult:
 
     url: str
     body: str
-    how: str                                   # http | firecrawl | crawlee
+    how: str                                   # http | firecrawl | crawlee | serpvet
     attempts: list[dict] = field(default_factory=list)   # {"via", "ok", "ms", "reason"} per step tried or skipped
     evidence: dict = field(default_factory=dict)          # crawlee-server's capture id, SHA-256 and time, when it was used
     ms: int = 0

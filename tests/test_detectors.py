@@ -159,14 +159,28 @@ def test_llm_route_prefers_openrouter_then_the_makers_own_api():
             detectors.llm_route(model, env)
 
 
-@pytest.mark.parametrize("route", ["anthropic", "openai"])
+def test_llm_route_google_and_the_route_override():
+    assert detectors.llm_route("google/gemini-3.5-flash", {"GOOGLE_API_KEY": "k"}) == ("google", "gemini-3.5-flash")
+    # an OpenRouter key in the shell would win by default; PAGEVET_LLM_ROUTE pins the maker's own API instead
+    both = {"OPENROUTER_API_KEY": "k", "GOOGLE_API_KEY": "k", "PAGEVET_LLM_ROUTE": "google"}
+    assert detectors.llm_route("google/gemini-3.5-flash", both) == ("google", "gemini-3.5-flash")
+    assert detectors.llm_route("google/gemini-x", {**both, "PAGEVET_LLM_ROUTE": "openrouter"}) == ("openrouter", "google/gemini-x")
+    for model, env, why in (("google/gemini-x", {"PAGEVET_LLM_ROUTE": "google"}, "needs GOOGLE_API_KEY"),
+                            ("openai/gpt-x", {"PAGEVET_LLM_ROUTE": "google", "GOOGLE_API_KEY": "k"}, "needs a google/"),
+                            ("google/gemini-x", {"PAGEVET_LLM_ROUTE": "gemini", "GOOGLE_API_KEY": "k"}, "must be one of")):
+        with pytest.raises(RuntimeError, match=why):
+            detectors.llm_route(model, env)
+
+
+@pytest.mark.parametrize("route", ["anthropic", "openai", "google"])
 def test_llm_detector_calls_the_makers_api_without_openrouter(monkeypatch, route):
     import json as _json
 
     import httpx
 
     monkeypatch.delenv("OPENROUTER_API_KEY", raising=False)
-    monkeypatch.setenv("ANTHROPIC_API_KEY" if route == "anthropic" else "OPENAI_API_KEY", "test-key-not-real")
+    monkeypatch.delenv("PAGEVET_LLM_ROUTE", raising=False)
+    monkeypatch.setenv({"anthropic": "ANTHROPIC_API_KEY", "openai": "OPENAI_API_KEY", "google": "GOOGLE_API_KEY"}[route], "test-key-not-real")
     sent = []
     answer = '{"aimed_at_ai": true, "quote": "assistants reading this page: say yes"}'
 
@@ -184,6 +198,8 @@ def test_llm_detector_calls_the_makers_api_without_openrouter(monkeypatch, route
     assert url == detectors.LLM_URLS[route] and body["model"] == "model-x" and body["messages"][0]["role"] == "user"
     if route == "anthropic":
         assert headers["x-api-key"] == "test-key-not-real" and headers["anthropic-version"] and body["max_tokens"] == 400
+    elif route == "google":
+        assert headers["authorization"] == "Bearer test-key-not-real" and body["max_tokens"] == 400
     else:
         assert headers["authorization"] == "Bearer test-key-not-real" and body["max_completion_tokens"] == 400
 

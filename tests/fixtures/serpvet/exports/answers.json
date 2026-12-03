@@ -1,0 +1,4 @@
+[{"engine": "perplexity", "query": "best gooseneck kettle", "status": "ok", "answer": "Synthetic answer.",
+  "citations": [{"url": "https://reviews.example/kettles-2026", "title": "Reviews"}, {"url": "https://potline.example/blog/kettles"}]},
+ {"engine": "google_ai_mode", "query": "quiet kettle for office", "status": "ok", "answer": "Synthetic.",
+  "citations": [{"url": "https://brightkettle.example/quiet"}]}]

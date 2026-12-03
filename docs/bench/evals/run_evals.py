@@ -47,9 +47,13 @@ def available_models(env: dict | None = None) -> dict[str, str]:
     has = lambda mod: importlib.util.find_spec(mod) is not None  # noqa: E731
     out = {}
     model = env.get("PAGEVET_LLM_MODEL", "")
-    if model and (env.get("OPENROUTER_API_KEY") or (model.startswith("anthropic/") and env.get("ANTHROPIC_API_KEY"))
-                  or (model.startswith("openai/") and env.get("OPENAI_API_KEY"))):
-        out["llm"] = "PAGEVET_LLM_MODEL with OPENROUTER_API_KEY, or the maker's ANTHROPIC_API_KEY / OPENAI_API_KEY (billed)"
+    if model:
+        from pagevet.detectors import llm_route
+        try:
+            llm_route(model, env)
+            out["llm"] = "PAGEVET_LLM_MODEL with OPENROUTER_API_KEY, or the maker's ANTHROPIC_API_KEY / OPENAI_API_KEY / GOOGLE_API_KEY (billed)"
+        except RuntimeError:
+            pass
     if env.get("OPENROUTER_API_KEY") or env.get("TYPESAFE_API_KEY"):
         out["jev"] = "OPENROUTER_API_KEY or TYPESAFE_API_KEY (billed)"
     if env.get("HF_TOKEN") and has("transformers"):

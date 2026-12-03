@@ -1,0 +1,7 @@
+{"query": "best gooseneck kettle", "device": "desktop", "captured_at": "2026-12-01T14:00:00Z", "source": "synthetic",
+ "organic": [{"position": 1, "url": "https://steamco.example/gooseneck", "title": "Gooseneck kettles"},
+             {"position": 2, "url": "https://brightkettle.example/gooseneck", "title": "Bright gooseneck"}],
+ "ai_overview": {"references": [{"url": "https://reviews.example/kettles-2026", "domain": "reviews.example"},
+                                {"url": "https://brightkettle.example/gooseneck", "domain": "brightkettle.example"}],
+                 "cited_domains": ["reviews.example", "brightkettle.example"], "text": "Synthetic overview."},
+ "people_also_ask": [{"question": "Is a gooseneck kettle worth it?", "source_url": "https://forum.example/t/123", "source_domain": "forum.example"}]}

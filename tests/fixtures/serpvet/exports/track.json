@@ -1,0 +1,7 @@
+{"name": "kettles", "target_domain": "brightkettle.example", "last": {"run_at": "2026-12-01T14:00:00Z", "queries": [
+  {"query": "best gooseneck kettle", "serp": {"status": "ok", "ai_overview_cited_domains": ["reviews.example", "brightkettle.example"]},
+   "answers": {"perplexity": {"status": "ok", "cited_domains": ["reviews.example", "potline.example"]},
+               "chatgpt": {"status": "ok", "cited_domains": ["www.brightkettle.example"]}}},
+  {"query": "quiet kettle for office", "serp": {"status": "ok", "ai_overview_cited_domains": []},
+   "answers": {"perplexity": {"status": "ok", "cited_domains": ["brightkettle.example"]}, "gemini": {"status": "failed"}}},
+  {"query": "electric kettle temperature control", "serp": {"status": "ok", "ai_overview_cited_domains": ["steamco.example"]}, "answers": {}}]}}
