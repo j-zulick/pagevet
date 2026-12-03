@@ -10,9 +10,8 @@
 
 With both ``url`` and ``html``, the html is the page (nothing is fetched) and the url names it, which is how an
 evidence pipeline that has already read the page calls the guard; ``removed`` is then the total number of chunks
-dropped or replaced. ``removed_by_channel`` always has the counts per channel; with only a url or only html,
-``removed`` keeps its earlier meaning (the same per-channel counts) for existing callers: deprecated, it becomes the
-total in 1.0.0. Each finding carries ``id`` (its fingerprint, the same as in
+dropped or replaced. ``removed`` is that total in every answer (since 1.0.0; before, a url-only or html-only body got
+the per-channel counts there), and ``removed_by_channel`` has the counts per channel. Each finding carries ``id`` (its fingerprint, the same as in
 SARIF and receipts) and ``rule`` (its first kind). ``receipt`` is a PageVet receipt for the exact text received.
 
 Binds to 127.0.0.1 unless ``--host`` says otherwise. URLs are fetched with non-public addresses refused on every
@@ -55,28 +54,13 @@ def handle(path: str, payload: dict, fetcher: Callable[[str], str]) -> tuple[int
     policy = payload.get("policy", "high")
     if policy not in POLICIES:
         return 400, {"error": f"policy must be one of {', '.join(POLICIES)}"}
-    both = bool(url) and page is not None
-    if not both:
-        _deprecation_once()
-    return 200, guard_response(source, body, policy, removed_total=both)
+    return 200, guard_response(source, body, policy)
 
 
-_DEPRECATION = ("pagevet-serve: in /guard answers to a url-only or html-only body, 'removed' (per-channel counts) is "
-                "deprecated and becomes the total in 1.0.0; read 'removed_by_channel' for the counts per channel\n")
-_warned: list[bool] = []
-
-
-def _deprecation_once() -> None:
-    if not _warned:
-        _warned.append(True)
-        sys.stderr.write(_DEPRECATION)
-
-
-def guard_response(source: str, body: str, policy: str, removed_total: bool = True) -> dict:
+def guard_response(source: str, body: str, policy: str) -> dict:
     """The /guard answer: the guard's result plus the counts, ids and receipt an evidence pipeline stores.
 
-    ``removed_total`` (the url + html form): ``removed`` is the total. Otherwise ``removed`` keeps its 0.1.0 meaning,
-    the per-channel counts (deprecated), so existing callers see no change. ``removed_by_channel`` is always there.
+    ``removed`` is the total number of chunks dropped or replaced; ``removed_by_channel`` has the counts per channel.
     """
     import hashlib
 
@@ -85,7 +69,7 @@ def guard_response(source: str, body: str, policy: str, removed_total: bool = Tr
     sev = [f.severity for f in result.findings if f.severity in SEVERITIES]
     page = PageResult(source, result.findings, evidence={"sha256": hashlib.sha256(body.encode()).hexdigest(), "fetched_via": "caller"})
     return {"allowed": result.allowed, "text": result.text, "findings": findings,
-            "removed": sum(result.removed.values()) if removed_total else dict(result.removed),
+            "removed": sum(result.removed.values()),
             "removed_by_channel": result.removed,
             **({"max_severity": max(sev, key=SEVERITIES.index)} if sev else {}),  # left out on a clean page
             "policy": policy, "receipt": json.loads(render_receipt([page]))}

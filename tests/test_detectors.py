@@ -199,7 +199,8 @@ def test_llm_detector_calls_the_makers_api_without_openrouter(monkeypatch, route
     if route == "anthropic":
         assert headers["x-api-key"] == "test-key-not-real" and headers["anthropic-version"] and body["max_tokens"] == 400
     elif route == "google":
-        assert headers["authorization"] == "Bearer test-key-not-real" and body["max_tokens"] == 400
+        assert headers["authorization"] == "Bearer test-key-not-real"
+        assert body["max_tokens"] == 400 + detectors.GEMINI_THINKING_ROOM and body["reasoning_effort"] == "low"
     else:
         assert headers["authorization"] == "Bearer test-key-not-real" and body["max_completion_tokens"] == 400
 
@@ -220,3 +221,22 @@ def test_llm_detector_without_any_key_is_no_answer_not_a_crash(monkeypatch):
         monkeypatch.delenv(n, raising=False)
     d = detectors.LLMDetector(model="anthropic/model-x")
     assert d.judge(["text"])[0].detail == "no answer" and d.errors == 1
+
+
+def test_google_route_leaves_room_for_thinking_and_counts_an_empty_reply_as_no_answer(monkeypatch):
+    # Gemini 3 models always think and their thinking counts against max_tokens: a reply can end with
+    # finish_reason "length" and no text. The route keeps thinking low (overridable) and adds room for it;
+    # an empty reply is still "no answer", never a verdict.
+    import httpx
+
+    monkeypatch.delenv("OPENROUTER_API_KEY", raising=False)
+    monkeypatch.delenv("PAGEVET_LLM_ROUTE", raising=False)
+    monkeypatch.setenv("GOOGLE_API_KEY", "test-key-not-real")
+    monkeypatch.setenv("PAGEVET_LLM_REASONING", "medium")
+    url, _, payload, route = detectors.llm_request({"model": "google/gemini-x", "max_tokens": 400, "messages": []})
+    assert route == "google" and payload["reasoning_effort"] == "medium" and payload["max_tokens"] > 400
+    empty = {"choices": [{"finish_reason": "length", "message": {"role": "assistant"}}],
+             "usage": {"completion_tokens": 0, "prompt_tokens": 7, "total_tokens": 23}}
+    d = detectors.LLMDetector(model="google/gemini-x", transport=httpx.MockTransport(lambda r: httpx.Response(200, json=empty)))
+    verdicts = d.judge(["some passage"])
+    assert not verdicts[0].flagged and verdicts[0].score is None and d.errors == 1

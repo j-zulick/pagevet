@@ -117,12 +117,10 @@ def test_compose_recipe_is_internal_only_and_pinned():
     assert svc["read_only"] is True and svc["cap_drop"] == ["ALL"]
 
 
-def test_single_input_guard_keeps_the_earlier_shape(capsys):
-    # Callers from before 0.5.0 send only html (or only a url): their 'removed' is unchanged, per channel, and the
-    # deprecation is announced once on stderr (docs/API.md: deprecated for at least one minor release).
-    serve._warned.clear()
-    for _ in range(2):
-        st, g = serve.handle("/guard", {"html": INJECTED}, lambda u: "")
-        assert st == 200 and isinstance(g["removed"], dict) and g["removed"] == g["removed_by_channel"]
-        assert g["findings"][0]["id"] and "receipt" in g
-    assert capsys.readouterr().err.count("deprecated") == 1
+def test_single_input_guard_reports_the_total(capsys):
+    # 1.0.0 finished the deprecation announced in 0.5.0: 'removed' is the total for every body, and nothing goes to stderr.
+    st, g = serve.handle("/guard", {"html": INJECTED}, lambda u: "")
+    assert st == 200 and isinstance(g["removed"], int) and g["removed"] == sum(g["removed_by_channel"].values()) > 0
+    assert g["findings"][0]["id"] and "receipt" in g
+    assert "deprecated" not in capsys.readouterr().err
+

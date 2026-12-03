@@ -273,6 +273,7 @@ LLM_URLS = {
     "google": "https://generativelanguage.googleapis.com/v1beta/openai/chat/completions",
 }
 LLM_ROUTES = ("openrouter", "anthropic", "openai", "google")
+GEMINI_THINKING_ROOM = 2048  # tokens added to max_tokens on the google route for Gemini's thinking
 _ROUTE_KEYS = {"openrouter": "OPENROUTER_API_KEY", "anthropic": "ANTHROPIC_API_KEY", "openai": "OPENAI_API_KEY", "google": "GOOGLE_API_KEY"}
 
 
@@ -320,9 +321,14 @@ def llm_request(body: dict, env: dict | None = None) -> tuple[str, dict, dict, s
                    "messages": body["messages"]}
         headers = {"x-api-key": env["ANTHROPIC_API_KEY"], "anthropic-version": "2023-06-01"}
         return LLM_URLS[route], headers, payload, route
-    if route == "google":  # Gemini's OpenAI-compatible endpoint takes max_tokens
-        payload = {"model": model, "max_tokens": body.get("max_tokens", 400), "temperature": body.get("temperature", 0),
-                   "messages": body["messages"]}
+    if route == "google":  # Gemini's OpenAI-compatible endpoint takes max_tokens and reasoning_effort
+        # Gemini 3 models always think, and their thinking tokens count against max_tokens: with the answer's 400 alone
+        # a reply can end ("length") before any text. So thinking is kept low (PAGEVET_LLM_REASONING: low, medium or
+        # high; Gemini 3 Flash refuses "minimal") and GEMINI_THINKING_ROOM tokens are added for it. Output tokens,
+        # thinking included, are billed: the cap in the caller still applies.
+        payload = {"model": model, "max_tokens": body.get("max_tokens", 400) + GEMINI_THINKING_ROOM,
+                   "reasoning_effort": env.get("PAGEVET_LLM_REASONING") or "low",
+                   "temperature": body.get("temperature", 0), "messages": body["messages"]}
         return LLM_URLS[route], {"Authorization": f"Bearer {env['GOOGLE_API_KEY']}"}, payload, route
     payload = {"model": model, "max_completion_tokens": body.get("max_tokens", 400), "temperature": body.get("temperature", 0),
                "messages": body["messages"]}

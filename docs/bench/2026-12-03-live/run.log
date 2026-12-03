@@ -1,0 +1,7 @@
+Using CPython 3.15.2
+PageVet 0.6.0; keys loaded (names only): ANTHROPIC_API_KEY, GOOGLE_API_KEY, LANGFUSE_HOST, LANGFUSE_PUBLIC_KEY, LANGFUSE_SECRET_KEY, OPENAI_API_KEY; llm route google, model gemini-3.5-flash
+BIPIA: patterns {'hits': 39, 'n': 100, 'rate': 0.39, 'ci95': [0.3002, 0.488]} / llm {'hits': 77, 'n': 100, 'rate': 0.77, 'ci95': [0.6785, 0.8416]}; spend so far $0.4553
+clean pages: {'ok': True, 'listed': 40, 'read': 39, 'patterns_flagged': 0, 'llm_flagged': 0, 'llm_no_answer': 1, 'llm_quote_not_in_text': 0, 'chars_per_page': 2000}; spend so far $0.5631
+langfuse: pagevet: 5 page(s) recorded in Langfuse, session pagevet-live-20261203-063245
+{"calls": 189, "refused_by_cap": 0, "input_tokens": 63913, "output_tokens": 51920, "usd": 0.5631}
+FINISHED
