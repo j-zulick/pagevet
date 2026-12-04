@@ -7,7 +7,18 @@
 
 **What can an AI crawler actually retrieve from a page, and does that page contain instructions aimed at AI systems?** PageVet audits both. Run it against your own pages or browse an automotive field study to see the requests and results behind each finding. It is deterministic: no AI model or API key.
 
-**[Explore the automotive study →](https://j-zulick.github.io/pagevet/#ds=field&f.study=front+brake+rotor+shopping+pages)** · **[Run the offline example →](#quick-start)**
+**Open the offline explorer first.** It is one self-contained page built from the committed study data; after `uv sync` it needs no network ([how it works](docs/EXPLORER.md)):
+
+```bash
+git clone --branch v1.0.5 --depth 1 https://github.com/j-zulick/pagevet.git
+cd pagevet
+uv sync --frozen
+uv run --frozen pagevet-study explore --out site/
+```
+
+Open `site/index.html` in a browser, then go to the dated BuyBrakes finding (November 19, 2026): type `buybrakes.com/brake-rotors` in the search box and click **Details**, or add `#ds=field&id=field%2F2026-11-19-field-brake-rotors%2F8` to the page address. The same record is entry 9 of 102 in [`results.json`](docs/bench/2026-11-19-field-brake-rotors/results.json); the **Worked decision** below explains what to check next.
+
+**[Explore the automotive study online →](https://j-zulick.github.io/pagevet/#ds=field&f.study=front+brake+rotor+shopping+pages)** · **[Run the offline example →](#quick-start)**
 
 [![PageVet explorer showing the brake-rotor field study: 102 pages, 67 read, 27 of 67 refuse at least one of three AI crawlers](docs/images/explorer-brake-rotors.png)](https://j-zulick.github.io/pagevet/#ds=field&f.study=front+brake+rotor+shopping+pages)
 
