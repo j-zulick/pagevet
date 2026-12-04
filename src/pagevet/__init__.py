@@ -1,6 +1,6 @@
 """PageVet: find text in web pages that is aimed at AI models rather than readers."""
 
-__version__ = "1.0.4"
+__version__ = "1.0.5"
 
 REPOSITORY = "https://github.com/j-zulick/pagevet"
 
