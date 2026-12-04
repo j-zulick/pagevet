@@ -12,7 +12,7 @@
 #     docker compose -f compose.pagevet.yaml config
 services:
   pagevet:
-    image: ghcr.io/j-zulick/pagevet:1.0.4
+    image: ghcr.io/j-zulick/pagevet:1.0.5
     entrypoint: ["pagevet-serve", "--host", "0.0.0.0", "--port", "8790"]
     read_only: true
     cap_drop: [ALL]

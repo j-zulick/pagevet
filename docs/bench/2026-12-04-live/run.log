@@ -1,0 +1,11 @@
+Using CPython 3.15.2
+Creating virtual environment at: .venv
+   Building pagevet @ file://CHECKOUT
+      Built pagevet @ file://CHECKOUT
+Installed 56 packages in 150ms
+PageVet 1.0.4; keys loaded (names only): ANTHROPIC_API_KEY, GOOGLE_API_KEY, LANGFUSE_HOST, LANGFUSE_PUBLIC_KEY, LANGFUSE_SECRET_KEY, OPENAI_API_KEY, PAGEVET_SERPVET_TOKEN; llm route google, model gemini-3.5-flash
+BIPIA: patterns {'hits': 39, 'n': 100, 'rate': 0.39, 'ci95': [0.3002, 0.488]} / llm {'hits': 96, 'n': 100, 'rate': 0.96, 'ci95': [0.9016, 0.9843]}; spend so far $0.1728
+clean pages: {'ok': True, 'listed': 40, 'read': 38, 'patterns_flagged': 0, 'llm_flagged': 0, 'llm_no_answer': 0, 'llm_quote_not_in_text': 0, 'chars_per_page': 2000}; spend so far $0.2226
+langfuse: pagevet: 5 page(s) recorded in Langfuse, session pagevet-live-20261204-061604
+{"calls": 188, "refused_by_cap": 0, "input_tokens": 63385, "output_tokens": 14164, "usd": 0.2226}
+FINISHED

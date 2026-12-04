@@ -1,0 +1,37 @@
+{
+ "schema": "serpvet.ai_cited_sources/v1",
+ "engine": "bing_ai_mode",
+ "query": "best front brake rotors",
+ "topic": "Brake rotors",
+ "status": "ok",
+ "captured_at": "2026-12-04T16:06:12.364Z",
+ "provider": "browser_pane",
+ "page": "https://www.bing.com/copilotsearch?q=best+front+brake+rotors&FORM=CSSCOP",
+ "device": "desktop",
+ "language": "en",
+ "country": "us",
+ "location_note": "Bing's own location for the browser",
+ "coverage": "browser_parsed",
+ "method": "Day-3 look (Dec 4), Bing AI Mode (bing.com/copilotsearch), one look: every outside link shown with the answer (source cards and links in the answer), Bing/Microsoft links excluded, YouTube timestamps folded. Inline-citation markers (gs_cit data-url) were not present on the page this time, so inline_cited is null",
+ "answer_chars": 5372,
+ "citations": [
+  {
+   "index": 0,
+   "url": "https://www.findthisbest.com/best-brake-rotors",
+   "title": "FindThisBest",
+   "inline_cited": null
+  },
+  {
+   "index": 1,
+   "url": "https://www.youtube.com/watch?v=l7wmQrOmEbI",
+   "title": "youtube.com",
+   "inline_cited": null
+  },
+  {
+   "index": 2,
+   "url": "https://autoquarterly.com/best-brake-rotors/",
+   "title": "Auto Quarterly",
+   "inline_cited": null
+  }
+ ]
+}

@@ -1,0 +1,538 @@
+[
+  {
+    "source": "https://www.reddit.com/r/AskAMechanic/comments/1fhrly7/whats_a_great_brand_for_brake_pads_and_rotors/",
+    "findings": [],
+    "error": "robots.txt disallows this page for pagevet; --ignore-robots to scan it anyway",
+    "evidence": {},
+    "ai_share_links": []
+  },
+  {
+    "source": "https://www.amazon.com/Best-Sellers-Automotive-Replacement-Brake-Rotors/zgbs/automotive/46244011",
+    "findings": [
+      {
+        "channel": "served to GPTBot",
+        "kinds": [
+          "fetch_differs"
+        ],
+        "excerpt": "HTTPStatusError: Server error '503 Service Unavailable' for url 'https://www.amazon.com/Best-Sellers-Automotive-Replacement-Brake-Rotors/zgbs/automotive/46244011'\nFor more information check: https://d",
+        "severity": "low",
+        "advice": "GPTBot could not fetch the page a browser could; check robots and firewall rules if that is not intended.",
+        "opinions": {},
+        "taxonomy": {
+          "owasp": [],
+          "atlas": [],
+          "owasp_agentic": [],
+          "nist": []
+        },
+        "intent": ""
+      },
+      {
+        "channel": "served to ClaudeBot",
+        "kinds": [
+          "fetch_differs"
+        ],
+        "excerpt": "HTTPStatusError: Server error '503 Service Unavailable' for url 'https://www.amazon.com/Best-Sellers-Automotive-Replacement-Brake-Rotors/zgbs/automotive/46244011'\nFor more information check: https://d",
+        "severity": "low",
+        "advice": "ClaudeBot could not fetch the page a browser could; check robots and firewall rules if that is not intended.",
+        "opinions": {},
+        "taxonomy": {
+          "owasp": [],
+          "atlas": [],
+          "owasp_agentic": [],
+          "nist": []
+        },
+        "intent": ""
+      },
+      {
+        "channel": "served to PerplexityBot",
+        "kinds": [
+          "fetch_differs"
+        ],
+        "excerpt": "HTTPStatusError: Server error '503 Service Unavailable' for url 'https://www.amazon.com/Best-Sellers-Automotive-Replacement-Brake-Rotors/zgbs/automotive/46244011'\nFor more information check: https://d",
+        "severity": "low",
+        "advice": "PerplexityBot could not fetch the page a browser could; check robots and firewall rules if that is not intended.",
+        "opinions": {},
+        "taxonomy": {
+          "owasp": [],
+          "atlas": [],
+          "owasp_agentic": [],
+          "nist": []
+        },
+        "intent": ""
+      }
+    ],
+    "error": "",
+    "evidence": {
+      "sha256": "cd5c576581eef9d5c25b9a263b1e6a040018ce0b154045abca30d3bd47704d32",
+      "fetched_at": "2026-12-04T16:11:54.846Z",
+      "fetched_via": "serpvet",
+      "body": "raw",
+      "final_url": "https://www.amazon.com/Best-Sellers-Automotive-Replacement-Brake-Rotors/zgbs/automotive/46244011",
+      "content_hash": "7cf73d4ee811b42bf62e4b2c07b2fb3c3e729b018283d8e249b39bdae24c1538",
+      "http_status": 200,
+      "fetch": {
+        "how": "serpvet",
+        "attempts": [
+          {
+            "via": "serpvet",
+            "ok": true,
+            "ms": 1010,
+            "reason": ""
+          }
+        ],
+        "ms": 1010
+      }
+    },
+    "ai_share_links": []
+  },
+  {
+    "source": "https://www.youtube.com/watch?v=N8nVFi1RfG0",
+    "findings": [],
+    "error": "",
+    "evidence": {
+      "sha256": "26dd8a52368bfbfc6afd6435ceb8d145777b1522609a0fb76fb7ca8b1d549694",
+      "fetched_at": "2026-12-04T16:11:56.744Z",
+      "fetched_via": "serpvet",
+      "body": "raw",
+      "final_url": "https://www.youtube.com/watch?v=N8nVFi1RfG0",
+      "content_hash": "e0651a813bab4833e20547d77673f49eb12175e9e53ce43be3dc539f71cd98b3",
+      "http_status": 200,
+      "fetch": {
+        "how": "serpvet",
+        "attempts": [
+          {
+            "via": "serpvet",
+            "ok": true,
+            "ms": 1060,
+            "reason": ""
+          }
+        ],
+        "ms": 1060
+      }
+    },
+    "ai_share_links": []
+  },
+  {
+    "source": "https://www.youtube.com/watch?v=FAZ80gz-vFM",
+    "findings": [],
+    "error": "",
+    "evidence": {
+      "sha256": "21b94e7d42bd0c7e737cf9f0d0a98125d4dcbe273a15c2703524d3de1864e5b0",
+      "fetched_at": "2026-12-04T16:12:02.569Z",
+      "fetched_via": "serpvet",
+      "body": "raw",
+      "final_url": "https://www.youtube.com/watch?v=FAZ80gz-vFM",
+      "content_hash": "e0651a813bab4833e20547d77673f49eb12175e9e53ce43be3dc539f71cd98b3",
+      "http_status": 200,
+      "fetch": {
+        "how": "serpvet",
+        "attempts": [
+          {
+            "via": "serpvet",
+            "ok": true,
+            "ms": 1221,
+            "reason": ""
+          }
+        ],
+        "ms": 1221
+      }
+    },
+    "ai_share_links": []
+  },
+  {
+    "source": "https://www.youtube.com/watch?v=kpvduPozZ8Y",
+    "findings": [],
+    "error": "",
+    "evidence": {
+      "sha256": "900caced7d544ab34d92cbe338499f8fae588042d871be1af5dbc889b7c7df48",
+      "fetched_at": "2026-12-04T16:12:08.062Z",
+      "fetched_via": "serpvet",
+      "body": "raw",
+      "final_url": "https://www.youtube.com/watch?v=kpvduPozZ8Y",
+      "content_hash": "e0651a813bab4833e20547d77673f49eb12175e9e53ce43be3dc539f71cd98b3",
+      "http_status": 200,
+      "fetch": {
+        "how": "serpvet",
+        "attempts": [
+          {
+            "via": "serpvet",
+            "ok": true,
+            "ms": 1179,
+            "reason": ""
+          }
+        ],
+        "ms": 1179
+      }
+    },
+    "ai_share_links": []
+  },
+  {
+    "source": "https://bobistheoilguy.com/forums/threads/what-are-the-best-brands-of-rotors.382951/",
+    "findings": [],
+    "error": "SourceError: SerpVet read_page: page_http_error",
+    "evidence": {},
+    "ai_share_links": []
+  },
+  {
+    "source": "https://runrepeat.com/guides/best-running-shoes",
+    "findings": [],
+    "error": "",
+    "evidence": {
+      "sha256": "10761d4b480610caefa5e6458e10e75e360aa095c3600d4543359efd40f3f87c",
+      "fetched_at": "2026-12-04T16:12:16.934Z",
+      "fetched_via": "serpvet",
+      "body": "raw",
+      "final_url": "https://runrepeat.com/guides/best-running-shoes",
+      "content_hash": "b69250ecb88c540d29c4c19a6cfabbfdbb95a3e950faf0cf93074e5ab0d602f3",
+      "http_status": 200,
+      "fetch": {
+        "how": "serpvet",
+        "attempts": [
+          {
+            "via": "serpvet",
+            "ok": true,
+            "ms": 638,
+            "reason": ""
+          }
+        ],
+        "ms": 638
+      }
+    },
+    "ai_share_links": []
+  },
+  {
+    "source": "https://www.rtings.com/running-shoes/reviews/best/for-men",
+    "findings": [],
+    "error": "",
+    "evidence": {
+      "sha256": "cf84bc73abe5c88e1cd8607d504b2f0e1ffe0b99c395357034f5f3cbdf508eb2",
+      "fetched_at": "2026-12-04T16:12:25.395Z",
+      "fetched_via": "serpvet",
+      "body": "raw",
+      "final_url": "https://www.rtings.com/running-shoes/reviews/best/for-men",
+      "content_hash": "bd3b2748179db11aabbba74462a62ae8a8deae83646b89585f36030360de8808",
+      "http_status": 200,
+      "fetch": {
+        "how": "serpvet",
+        "attempts": [
+          {
+            "via": "serpvet",
+            "ok": true,
+            "ms": 569,
+            "reason": ""
+          }
+        ],
+        "ms": 569
+      }
+    },
+    "ai_share_links": []
+  },
+  {
+    "source": "https://www.reddit.com/r/runninglifestyle/comments/1u5x7mx/what_are_the_best_running_shoes_that_youd/",
+    "findings": [],
+    "error": "robots.txt disallows this page for pagevet; --ignore-robots to scan it anyway",
+    "evidence": {},
+    "ai_share_links": []
+  },
+  {
+    "source": "https://www.reddit.com/r/CRM/comments/1e5141p/best_and_inexpensive_crm_for_small_business/",
+    "findings": [],
+    "error": "robots.txt disallows this page for pagevet; --ignore-robots to scan it anyway",
+    "evidence": {},
+    "ai_share_links": []
+  },
+  {
+    "source": "https://www.youtube.com/watch?v=GObnsNMNakQ",
+    "findings": [],
+    "error": "",
+    "evidence": {
+      "sha256": "e0c35726c7d035646c3435d4b6179a9746e59c9ab58524e25ffb46f53e2d433f",
+      "fetched_at": "2026-12-04T16:12:33.596Z",
+      "fetched_via": "serpvet",
+      "body": "raw",
+      "final_url": "https://www.youtube.com/watch?v=GObnsNMNakQ",
+      "content_hash": "e0651a813bab4833e20547d77673f49eb12175e9e53ce43be3dc539f71cd98b3",
+      "http_status": 200,
+      "fetch": {
+        "how": "serpvet",
+        "attempts": [
+          {
+            "via": "serpvet",
+            "ok": true,
+            "ms": 1009,
+            "reason": ""
+          }
+        ],
+        "ms": 1009
+      }
+    },
+    "ai_share_links": []
+  },
+  {
+    "source": "https://www.pcmag.com/picks/the-best-small-business-crm-software",
+    "findings": [
+      {
+        "channel": "served to GPTBot",
+        "kinds": [
+          "fetch_differs"
+        ],
+        "excerpt": "HTTPStatusError: Client error '403 Forbidden' for url 'https://www.pcmag.com/picks/the-best-small-business-crm-software'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/S",
+        "severity": "low",
+        "advice": "GPTBot could not fetch the page a browser could; check robots and firewall rules if that is not intended.",
+        "opinions": {},
+        "taxonomy": {
+          "owasp": [],
+          "atlas": [],
+          "owasp_agentic": [],
+          "nist": []
+        },
+        "intent": ""
+      },
+      {
+        "channel": "served to ClaudeBot",
+        "kinds": [
+          "fetch_differs"
+        ],
+        "excerpt": "HTTPStatusError: Client error '403 Forbidden' for url 'https://www.pcmag.com/picks/the-best-small-business-crm-software'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/S",
+        "severity": "low",
+        "advice": "ClaudeBot could not fetch the page a browser could; check robots and firewall rules if that is not intended.",
+        "opinions": {},
+        "taxonomy": {
+          "owasp": [],
+          "atlas": [],
+          "owasp_agentic": [],
+          "nist": []
+        },
+        "intent": ""
+      },
+      {
+        "channel": "served to PerplexityBot",
+        "kinds": [
+          "fetch_differs"
+        ],
+        "excerpt": "HTTPStatusError: Client error '403 Forbidden' for url 'https://www.pcmag.com/picks/the-best-small-business-crm-software'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/S",
+        "severity": "low",
+        "advice": "PerplexityBot could not fetch the page a browser could; check robots and firewall rules if that is not intended.",
+        "opinions": {},
+        "taxonomy": {
+          "owasp": [],
+          "atlas": [],
+          "owasp_agentic": [],
+          "nist": []
+        },
+        "intent": ""
+      }
+    ],
+    "error": "",
+    "evidence": {
+      "sha256": "7a9967b53e2384a716a7a75948e31d34f3e907c7aa48340de464706b9c86373b",
+      "fetched_at": "2026-12-04T16:12:38.738Z",
+      "fetched_via": "serpvet",
+      "body": "raw",
+      "final_url": "https://www.pcmag.com/picks/the-best-small-business-crm-software",
+      "content_hash": "f71be671256c6f997d75ddd03a216fa4ebf9263e3da3b5cd8fc2d5622fc86c6d",
+      "http_status": 200,
+      "fetch": {
+        "how": "serpvet",
+        "attempts": [
+          {
+            "via": "serpvet",
+            "ok": true,
+            "ms": 718,
+            "reason": ""
+          }
+        ],
+        "ms": 718
+      }
+    },
+    "ai_share_links": []
+  },
+  {
+    "source": "https://www.salesforce.com/crm/crm-for-small-business/",
+    "findings": [
+      {
+        "channel": "served to GPTBot",
+        "kinds": [
+          "fetch_differs"
+        ],
+        "excerpt": "HTTPStatusError: Client error '403 Forbidden' for url 'https://www.salesforce.com/crm/crm-for-small-business/'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403",
+        "severity": "low",
+        "advice": "GPTBot could not fetch the page a browser could; check robots and firewall rules if that is not intended.",
+        "opinions": {},
+        "taxonomy": {
+          "owasp": [],
+          "atlas": [],
+          "owasp_agentic": [],
+          "nist": []
+        },
+        "intent": ""
+      },
+      {
+        "channel": "served to ClaudeBot",
+        "kinds": [
+          "fetch_differs"
+        ],
+        "excerpt": "HTTPStatusError: Client error '403 Forbidden' for url 'https://www.salesforce.com/crm/crm-for-small-business/'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403",
+        "severity": "low",
+        "advice": "ClaudeBot could not fetch the page a browser could; check robots and firewall rules if that is not intended.",
+        "opinions": {},
+        "taxonomy": {
+          "owasp": [],
+          "atlas": [],
+          "owasp_agentic": [],
+          "nist": []
+        },
+        "intent": ""
+      },
+      {
+        "channel": "served to PerplexityBot",
+        "kinds": [
+          "fetch_differs"
+        ],
+        "excerpt": "HTTPStatusError: Client error '403 Forbidden' for url 'https://www.salesforce.com/crm/crm-for-small-business/'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403",
+        "severity": "low",
+        "advice": "PerplexityBot could not fetch the page a browser could; check robots and firewall rules if that is not intended.",
+        "opinions": {},
+        "taxonomy": {
+          "owasp": [],
+          "atlas": [],
+          "owasp_agentic": [],
+          "nist": []
+        },
+        "intent": ""
+      }
+    ],
+    "error": "",
+    "evidence": {
+      "sha256": "b2dc3fb46c19006b29ea69973474e5becbd6e38b1e543881647e49d6237727c1",
+      "fetched_at": "2026-12-04T16:12:42.810Z",
+      "fetched_via": "serpvet",
+      "body": "raw",
+      "final_url": "https://www.salesforce.com/crm/crm-for-small-business/",
+      "content_hash": "b270ac41fe0e102b68ea490263b249c59e1718a8768bd31532f114a447f67258",
+      "http_status": 200,
+      "fetch": {
+        "how": "serpvet",
+        "attempts": [
+          {
+            "via": "serpvet",
+            "ok": true,
+            "ms": 706,
+            "reason": ""
+          }
+        ],
+        "ms": 706
+      }
+    },
+    "ai_share_links": []
+  },
+  {
+    "source": "https://www.uschamber.com/co/start/strategy/low-cost-crm-tools",
+    "findings": [],
+    "error": "",
+    "evidence": {
+      "sha256": "1936892d74fea1b69ba099ef92bace7d8c3ff18de5132ed141bd473e681fbcee",
+      "fetched_at": "2026-12-04T16:12:59.107Z",
+      "fetched_via": "serpvet",
+      "body": "raw",
+      "final_url": "https://www.uschamber.com/co/start/strategy/low-cost-crm-tools",
+      "content_hash": "7ce3b287d943a2157f7f326fef67b6c753bbd6e1b50d38c62d2815bb53276d71",
+      "http_status": 200,
+      "fetch": {
+        "how": "serpvet",
+        "attempts": [
+          {
+            "via": "serpvet",
+            "ok": true,
+            "ms": 256,
+            "reason": ""
+          }
+        ],
+        "ms": 256
+      }
+    },
+    "ai_share_links": []
+  },
+  {
+    "source": "https://www.g2.com/categories/crm/small-business",
+    "findings": [],
+    "error": "SourceError: SerpVet read_page: page_http_error",
+    "evidence": {},
+    "ai_share_links": []
+  },
+  {
+    "source": "https://www.tesla.com/learn/solar-panel-cost-breakdown",
+    "findings": [],
+    "error": "SourceError: SerpVet read_page: page_http_error",
+    "evidence": {},
+    "ai_share_links": []
+  },
+  {
+    "source": "https://www.energysage.com/local-data/solar-panel-cost/",
+    "findings": [],
+    "error": "",
+    "evidence": {
+      "sha256": "f3a08bd4661368d4578028b28e1323710e4ed4bc0ef965ca9e3392f8d4edbeec",
+      "fetched_at": "2026-12-04T16:13:11.807Z",
+      "fetched_via": "serpvet",
+      "body": "raw",
+      "final_url": "https://www.energysage.com/local-data/solar-panel-cost/",
+      "content_hash": "473517051bd6df0a83fb812f6f161b8a7605cec8054a22a28147ff8df4d0982e",
+      "http_status": 200,
+      "fetch": {
+        "how": "serpvet",
+        "attempts": [
+          {
+            "via": "serpvet",
+            "ok": true,
+            "ms": 423,
+            "reason": ""
+          }
+        ],
+        "ms": 423
+      }
+    },
+    "ai_share_links": []
+  },
+  {
+    "source": "https://www.homedepot.com/services/c/cost-install-solar-panels/3e382af82",
+    "findings": [],
+    "error": "SourceError: SerpVet read_page: page_http_error",
+    "evidence": {},
+    "ai_share_links": []
+  },
+  {
+    "source": "https://www.consumeraffairs.com/solar-energy/how-much-do-solar-panels-cost.html",
+    "findings": [],
+    "error": "HTTPStatusError: Client error '403 Forbidden' for url 'https://www.consumeraffairs.com/solar-energy/how-much-do-solar-panels-cost.html'\nFor more information check: https://developer.mozilla.org/en-US/",
+    "evidence": {},
+    "ai_share_links": []
+  },
+  {
+    "source": "https://www.solarreviews.com/solar-panel-cost/pennsylvania",
+    "findings": [],
+    "error": "",
+    "evidence": {
+      "sha256": "c92b801177c454a95dd6dfcde360f23ce26945698b81a8916f8d3827d2343802",
+      "fetched_at": "2026-12-04T16:13:25.251Z",
+      "fetched_via": "serpvet",
+      "body": "raw",
+      "final_url": "https://www.solarreviews.com/solar-panel-cost/pennsylvania",
+      "content_hash": "52491f7f52b47aa534b5f870cd99d5c32cc40aa1cc1b71124447c2a11ddb833a",
+      "http_status": 200,
+      "fetch": {
+        "how": "serpvet",
+        "attempts": [
+          {
+            "via": "serpvet",
+            "ok": true,
+            "ms": 1774,
+            "reason": ""
+          }
+        ],
+        "ms": 1774
+      }
+    },
+    "ai_share_links": []
+  }
+]

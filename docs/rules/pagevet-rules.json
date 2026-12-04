@@ -1,6 +1,6 @@
 {
  "schema": "pagevet-rules-1",
- "pagevet_version": "1.0.4",
+ "pagevet_version": "1.0.5",
  "license": "MIT",
  "instruction_patterns": {
   "override": {

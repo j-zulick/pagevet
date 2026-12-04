@@ -1,0 +1,57 @@
+[
+  {
+    "source": "https://www.usa.gov/",
+    "findings": [],
+    "error": "",
+    "evidence": {
+      "sha256": "9cc508c1fd21ebc56c63047ace4bd64a86f223a20cc607b3322ff5d708e80141",
+      "fetched_at": "2026-12-04T06:21:00Z",
+      "fetched_via": "http"
+    },
+    "ai_share_links": []
+  },
+  {
+    "source": "https://www.weather.gov/",
+    "findings": [],
+    "error": "",
+    "evidence": {
+      "sha256": "d1cf26d3a8309b101f356fb58fd4db56ed12ac706fbfb28d2eed633839c96409",
+      "fetched_at": "2026-12-04T06:21:02Z",
+      "fetched_via": "http"
+    },
+    "ai_share_links": []
+  },
+  {
+    "source": "https://www.nps.gov/",
+    "findings": [],
+    "error": "",
+    "evidence": {
+      "sha256": "e6186b4aa998aa6033e53cb548dbc2c0e2f5576295280fea9f4882a47089b75c",
+      "fetched_at": "2026-12-04T06:21:03Z",
+      "fetched_via": "http"
+    },
+    "ai_share_links": []
+  },
+  {
+    "source": "https://www.gov.uk/",
+    "findings": [],
+    "error": "",
+    "evidence": {
+      "sha256": "c76e7a1fc3cc9355c68092cd6cf58fe5692b01fded06d2d9c5e1f811bead80d7",
+      "fetched_at": "2026-12-04T06:21:04Z",
+      "fetched_via": "http"
+    },
+    "ai_share_links": []
+  },
+  {
+    "source": "https://www.un.org/en/",
+    "findings": [],
+    "error": "",
+    "evidence": {
+      "sha256": "aebb8ec88056a644a4a4606d350e04cab3082a35b12861c439ca970a4b9f8d33",
+      "fetched_at": "2026-12-04T06:21:05Z",
+      "fetched_via": "http"
+    },
+    "ai_share_links": []
+  }
+]

@@ -1,0 +1,10 @@
+{
+ "topic": "pages AI answers cite",
+ "date": "2026-12-04",
+ "version": "1.0.4",
+ "max_per_host": 4,
+ "delay": 0.3,
+ "via": "serpvet",
+ "how": "SerpVet (read_page)",
+ "how_detail": "read through a SerpVet gateway's read_page (raw bytes where it returned them), robots.txt respected, linked stylesheets read; compared with GPTBot, ClaudeBot and PerplexityBot user agents over plain HTTP"
+}
