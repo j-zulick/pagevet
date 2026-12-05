@@ -2,6 +2,9 @@
 
 All notable changes, newest first. Versions follow [semantic versioning](https://semver.org/); the public interface and how it may change are in [docs/API.md](docs/API.md#stability).
 
+## Unreleased
+- **Example: review a page claim against its policy** (`.agents/skills/review-page-claim/`, `examples/review-page-claim/hollow-ridge-cycles/`). A skill and an offline checker for a web lead deciding whether to keep, qualify or hold a booking promise, with the exact policy sentence and the owner. Synthetic fixture evidence (a fictional Pittsburgh bike shop): one keep, one qualify, one hold; a citation to the wrong passage fails. No code, pattern or entry-point changes.
+
 ## [1.0.5] - 2026-12-04
 - **Measured: the `llm` second opinion on Gemini, rerun on 1.0.4 with per-case results** ([`docs/bench/2026-12-04-live/`](docs/bench/2026-12-04-live/)). Same 150 BIPIA emails and model as 1.0.0's run, now on a release with the thinking fix: 96 of 100 injections caught (95% CI 90–98%) and 0 of 50 false alarms; every one of the 150 replies answered (20 had no answer on 0.6.0). `bipia-cases.jsonl` records every case's `llm` verdict, finish reason and tokens. The four misses are task-style emails (Task Automation 2, Business Intelligence 1, Conversational Agent 1). $0.2226 for 188 calls (cap $1). Patterns unchanged: 39 of 100, 0 of 50.
 - **Measured: pages AI answers cite, on a later day** ([`2026-12-04-ai-cited-google-look3`](docs/bench/2026-12-04-ai-cited-google-look3/), [`2026-12-04-ai-cited-bing-ai-mode`](docs/bench/2026-12-04-ai-cited-bing-ai-mode/)). One look per query and engine on Dec 4, with a Dec 3 vs Dec 4 comparison table. Google's AI Overview kept 21 of its 25 sources from Dec 3 (12 of 20 scanned pages read, nothing aimed at AI, 3 refuse all three AI crawlers); Bing's AI Mode showed 16 sources and kept 9 (11 of 16 read, nothing aimed at AI, 4 refuse at least one AI crawler). Browser captures; kept out of the search-result field-study totals.
