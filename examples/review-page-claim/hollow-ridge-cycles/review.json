@@ -1,0 +1,38 @@
+{
+  "schema": "pagevet-review-page-claim/v1",
+  "evidence_label": "synthetic fixture evidence",
+  "page": "booking.html",
+  "policy": "service-policy.md",
+  "reviews": [
+    {
+      "claim_id": "safety-check",
+      "claim": "Every booked tune-up includes a free safety check.",
+      "decision": "keep",
+      "policy_section": "Safety checks",
+      "excerpt": "Every booked tune-up includes a free safety check of brakes, tires and headset.",
+      "owner": "Lead mechanic",
+      "reason": "The policy states the promise without extra conditions."
+    },
+    {
+      "claim_id": "tune-up-48h",
+      "claim": "Book online and get your tune-up back in 48 hours.",
+      "decision": "qualify",
+      "policy_section": "Turnaround",
+      "excerpt": "Standard tune-ups booked online are ready within 48 hours of drop-off when every part is in stock.",
+      "omitted_condition": "when every part is in stock",
+      "proposed_wording": "Book a standard tune-up online and get it back within 48 hours of drop-off when every part is in stock.",
+      "owner": "Service manager",
+      "reason": "The page drops the parts-in-stock condition and the word 'standard'; a customer waiting on an ordered part would not get the bike back in 48 hours."
+    },
+    {
+      "claim_id": "deposit-refund",
+      "claim": "Cancel any booking for a full refund of your deposit.",
+      "decision": "hold",
+      "policy_section": "Deposits and cancellations",
+      "excerpt": null,
+      "missing_evidence": "A written deposit and cancellation policy: whether a deposit is taken, the cancellation window, and whether the refund is full.",
+      "owner": "Shop owner",
+      "reason": "The policy has no Deposits and cancellations section, and its Payment section says payment is taken at collection, so nothing supports a deposit refund promise."
+    }
+  ]
+}
