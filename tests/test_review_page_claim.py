@@ -115,3 +115,50 @@ def test_bad_reviews_fail(name, mutate, needle):
     errors = errors_after(mutate)
     assert errors, name
     assert any(needle in e for e in errors), (name, errors)
+
+
+# --- Web-lead handoff: compact form and plain-language rendering ---------------------------------------------------
+
+_hspec = importlib.util.spec_from_file_location("review_page_claim_handoff", CHECKER.parent / "handoff.py")
+ho = importlib.util.module_from_spec(_hspec)
+_hspec.loader.exec_module(ho)
+
+REVIEW_REF = "examples/review-page-claim/hollow-ridge-cycles/review.json"
+COMPACT = (FIXTURE / "handoff.compact.jsonl").read_text(encoding="utf-8")
+HANDOFF = (FIXTURE / "handoff.md").read_text(encoding="utf-8")
+
+
+def test_saved_handoff_matches_review_and_passes_check():
+    assert COMPACT == ho.dumps_compact(ho.compact(REVIEW, POLICY, REVIEW_REF), REVIEW["evidence_label"])
+    assert HANDOFF == ho.render(*ho.loads_compact(COMPACT))
+    assert ho.check(COMPACT, REVIEW, HTML, POLICY, HANDOFF, REVIEW_REF) == []
+
+
+def _compact_without(cid, key):
+    header, rows = ho.loads_compact(COMPACT)
+    for r in rows:
+        if r["id"] == cid:
+            r.pop(key)
+    return ho.dumps_compact(rows, header["evidence_label"])
+
+
+@pytest.mark.parametrize(
+    "cid,key",
+    [("tune-up-48h", "qualification"), ("deposit-refund", "missing"), ("deposit-refund", "owner"), ("safety-check", "recheck")],
+)
+def test_handoff_dropping_a_required_field_fails(cid, key):
+    errors = ho.check(_compact_without(cid, key), REVIEW, HTML, POLICY, None, REVIEW_REF)
+    assert any(f"{cid}: required field '{key}' is missing" in e for e in errors)
+
+
+def test_saved_negative_control_fails():
+    neg = (FIXTURE / "negative-control" / "handoff.compact.no-qualification.jsonl").read_text(encoding="utf-8")
+    assert ho.check(neg, REVIEW, HTML, POLICY, None, REVIEW_REF) == ["tune-up-48h: required field 'qualification' is missing"]
+
+
+def test_handoff_md_missing_the_qualification_line_fails():
+    md = HANDOFF.replace('- Qualification the page leaves out: "when every part is in stock"\n', "").replace(
+        "when every part is in stock", "when parts allow"
+    )
+    errors = ho.check(COMPACT, REVIEW, HTML, POLICY, md, REVIEW_REF)
+    assert any("handoff.md: missing required text 'when every part is in stock'" in e for e in errors)

@@ -42,3 +42,14 @@ or if the owner is not the policy's. Report only a passing review, with its evid
 `examples/review-page-claim/hollow-ridge-cycles/`: a fictional Pittsburgh bike shop. Expected decisions:
 `safety-check` keep, `tune-up-48h` qualify ("when every part is in stock"), `deposit-refund` hold (no deposit and
 cancellation policy; owner: Shop owner). Tests: `tests/test_review_page_claim.py`.
+
+## Hand off to the web lead
+After the review passes, turn it into a plain-language handoff and check that nothing required was lost:
+```bash
+python .agents/skills/review-page-claim/handoff.py compact path/to/review.json > handoff.compact.jsonl
+python .agents/skills/review-page-claim/handoff.py render handoff.compact.jsonl > handoff.md
+python .agents/skills/review-page-claim/handoff.py check handoff.compact.jsonl path/to/review.json handoff.md
+```
+The compact form keeps one line per claim: source sentence, scope, qualification (qualify), missing evidence (hold),
+owner and recheck. `check` fails if any of them is missing or changed; the worked example's
+`negative-control/` drops the qualification and must fail.
