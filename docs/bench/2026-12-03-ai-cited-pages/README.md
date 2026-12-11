@@ -1,13 +1,13 @@
 # Field study: pages AI answers cite (2026-12-03)
 
-Pages that Google's AI Overview cited for four shopping and software queries, scanned for text aimed at AI models and for pages that treat AI crawlers differently from a browser. Every number below is computed from `results.json` by `pagevet-study report`.
+Pages a web search returns for pages AI answers cite, scanned for text aimed at AI models and for pages that treat AI crawlers differently from a browser. Every number below is computed from `results.json` by `pagevet-study report`.
 
-This study is kept out of the field-study totals and the explorer on purpose: its pages are sources an AI answer cited, not search results, so pooling them with the six search-result studies in [`FIELD-STUDIES.md`](../FIELD-STUDIES.md) would mix two different samples.
+Filter these pages by outcome, crawler and finding in the [field-study explorer](https://j-zulick.github.io/pagevet/#ds=field&f.study=pages+AI+answers+cite) (or offline: `pagevet-study explore --out site/`).
 
 ## Method
 
 - **Queries (4):** best front brake rotors; best running shoes; best crm software for small business; home solar panels cost.
-- **AI Overview sources:** 28 URLs (see "Where the URLs come from" below), saved in [`search-results.json`](search-results.json).
+- **Search results:** 28 URLs, saved in [`search-results.json`](search-results.json).
 - **URL list:** `pagevet-discover --from-json search-results.json --max-per-host 4` → 26 URLs ([`urls.txt`](urls.txt)).
 - **Scan:** PageVet 1.0.1, `pagevet --urls urls.txt --fetch-css --compare-agents --via serpvet --format json`, robots.txt respected (pages read through a SerpVet gateway; each page's evidence keeps SerpVet's final URL, redirects and fetch time). Results: [`results.json`](results.json).
 
@@ -41,6 +41,8 @@ This study is kept out of the field-study totals and the explorer on purpose: it
 ## What this says
 
 <!-- notes: written by hand, kept by `pagevet-study report` -->
+**What this study is: Google AI Overview, first look.** Pages that Google's AI Overview cited for four shopping and software queries. This study is kept out of the field-study totals and the explorer on purpose: its pages are sources an AI answer cited, not search results, so pooling them with the six search-result studies in [`FIELD-STUDIES.md`](../FIELD-STUDIES.md) would mix two different samples. The text above the Results is `pagevet-study report`'s standard wording for a search study: here "Pages a web search returns" and "Search results" mean the AI Overview sources (28 URLs, see "Where the URLs come from" below), and the explorer link finds no pages, because the explorer reads only `*-field-*` studies.
+
 **Where the URLs come from.** Not a web search: they are the sources Google's AI Overview cited for four queries,
 the same four topics as PageVet's earlier field studies. On 2026-12-03 between about 08:48 and 08:53 UTC each query
 was searched once in a browser signed in to a dedicated Google test account, desktop, English, with Google choosing

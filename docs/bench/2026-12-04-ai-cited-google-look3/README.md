@@ -1,13 +1,13 @@
-# Field study: pages AI answers cite, Google AI Overview, day 3 (2026-12-04)
+# Field study: pages AI answers cite (2026-12-04)
 
-The sources Google's AI Overview cited for the same four queries a day after the first two looks ([`2026-12-03-ai-cited-pages`](../2026-12-03-ai-cited-pages/), [`2026-12-03-ai-cited-google-look2`](../2026-12-03-ai-cited-google-look2/)), scanned for text aimed at AI models and for pages that treat AI crawlers differently from a browser. Every number below is computed from `results.json` by `pagevet-study report`.
+Pages a web search returns for pages AI answers cite, scanned for text aimed at AI models and for pages that treat AI crawlers differently from a browser. Every number below is computed from `results.json` by `pagevet-study report`.
 
-This study is kept out of the field-study totals and the explorer on purpose: its pages are sources an AI answer cited, not search results, so pooling them with the six search-result studies in [`FIELD-STUDIES.md`](../FIELD-STUDIES.md) would mix two different samples.
+Filter these pages by outcome, crawler and finding in the [field-study explorer](https://j-zulick.github.io/pagevet/#ds=field&f.study=pages+AI+answers+cite) (or offline: `pagevet-study explore --out site/`).
 
 ## Method
 
 - **Queries (4):** best front brake rotors; best running shoes; best crm software for small business; home solar panels cost.
-- **AI Overview sources:** see "Where the URLs come from" below (25 URLs), saved in [`search-results.json`](search-results.json).
+- **Search results:** 25 URLs, saved in [`search-results.json`](search-results.json).
 - **URL list:** `pagevet-discover --from-json search-results.json --max-per-host 4` → 20 URLs ([`urls.txt`](urls.txt)).
 - **Scan:** PageVet 1.0.4, `pagevet --urls urls.txt --fetch-css --compare-agents --via serpvet --format json`, robots.txt respected (pages read through a SerpVet gateway; each page's evidence keeps SerpVet's final URL, redirects and fetch time). Results: [`results.json`](results.json).
 
@@ -41,6 +41,8 @@ This study is kept out of the field-study totals and the explorer on purpose: it
 ## What this says
 
 <!-- notes: written by hand, kept by `pagevet-study report` -->
+**What this study is: Google AI Overview, day 3.** The sources Google's AI Overview cited for the same four queries a day after the first two looks ([`2026-12-03-ai-cited-pages`](../2026-12-03-ai-cited-pages/), [`2026-12-03-ai-cited-google-look2`](../2026-12-03-ai-cited-google-look2/)). The sample is one look on one day. This study is kept out of the field-study totals and the explorer on purpose: its pages are sources an AI answer cited, not search results, so pooling them with the six search-result studies in [`FIELD-STUDIES.md`](../FIELD-STUDIES.md) would mix two different samples. The text above the Results is `pagevet-study report`'s standard wording for a search study: here "Pages a web search returns" and "Search results" mean the AI Overview sources (25 URLs, see "Where the URLs come from" below), and the explorer link finds no pages, because the explorer reads only `*-field-*` studies.
+
 **Where the URLs come from.** On 2026-12-04 between 16:04 and 16:05 UTC each query was searched once in the Claude
 desktop app's built-in browser (signed in to Google as found, desktop, English, Google choosing the location); each AI
 Overview's links were read (Google's own pages and shopping listings excluded, YouTube timestamp links folded into one
@@ -71,7 +73,7 @@ errors. Three looks over two days from one browser are still a small sample.
 
 ## Limits
 
-- **Sample:** one look on one day, one search engine, 20 URLs. A field sample, not a census.
+- **Sample:** one day, one search engine, 20 URLs. A field sample, not a census.
 - **Unread pages:** 8 pages were not read. Pages that refused PageVet were not retried through another crawler or a browser, and robots.txt was respected; hidden content on them is unmeasured.
 - **Fetching:** through SerpVet's reader: the bytes it received for plain HTTP reads; pages where it returned only extracted text are marked `body: text` and their hidden HTML is unmeasured.
 - **Crawler comparison:** by user agent only, from one address. Cloaking by IP address looks identical, and a crawler's real IP ranges may be treated differently from PageVet's. Rotating ads or product modules can make content differ without intent.

@@ -52,6 +52,55 @@ def test_jev_detector_thresholds_and_counts_errors():
     assert [x.flagged for x in v] == [True, False, False] and v[2].detail == "no answer" and d.errors == 1
 
 
+def test_jev_threshold_setting_default_set_and_invalid(monkeypatch, tmp_path, capsys):
+    from pagevet.detectors import JEV_THRESHOLD_ENV, jev_threshold
+
+    assert JEV_THRESHOLD_ENV == "PAGEVET_JEV_THRESHOLD"
+    monkeypatch.delenv(JEV_THRESHOLD_ENV, raising=False)
+    ask = lambda passages: [0.35, 0.25, 0.5, None]  # noqa: E731  a stand-in for Jev: no network
+
+    # Default: unset or empty means 0.5, as before.
+    assert jev_threshold({}) == 0.5 and jev_threshold({JEV_THRESHOLD_ENV: "  "}) == 0.5
+    d = detectors.JevDetector(ask=ask)
+    assert d.threshold == 0.5
+    assert [v.flagged for v in d.judge(["a", "b", "c", "d"])] == [False, False, True, False]
+
+    # A set value moves where Jev's probability counts as flagged; the probability itself is unchanged.
+    monkeypatch.setenv(JEV_THRESHOLD_ENV, "0.3")
+    d = detectors.JevDetector(ask=ask)
+    assert d.threshold == 0.3
+    v = d.judge(["a", "b", "c", "d"])
+    assert [x.flagged for x in v] == [True, False, True, False] and [x.score for x in v] == [0.35, 0.25, 0.5, None]
+    assert d.errors == 1
+    assert detectors.build("jev").threshold == 0.3
+    assert detectors.JevDetector(threshold=0.2, ask=ask).threshold == 0.2  # an explicit argument wins over the setting
+    assert jev_threshold({JEV_THRESHOLD_ENV: "0"}) == 0.0 and jev_threshold({JEV_THRESHOLD_ENV: "1"}) == 1.0
+
+    # Invalid: outside 0 to 1, not a number, or NaN, with an error that names the setting.
+    for bad in ("1.5", "-0.1", "abc", "nan", "inf"):
+        with pytest.raises(ValueError, match=JEV_THRESHOLD_ENV):
+            jev_threshold({JEV_THRESHOLD_ENV: bad})
+    for bad in (2.0, -0.5, "abc", object(), float("nan"), True, False):
+        with pytest.raises(ValueError, match=r"Jev threshold \(JevDetector threshold=\) must be a number between 0 and 1"):
+            detectors.JevDetector(threshold=bad, ask=ask)
+    assert detectors.JevDetector(threshold="0.25", ask=ask).threshold == 0.25  # a numeric string is accepted, like the env
+    monkeypatch.setenv(JEV_THRESHOLD_ENV, "1.5")
+    with pytest.raises(ValueError, match=JEV_THRESHOLD_ENV):
+        detectors.JevDetector(ask=ask)
+
+    # The commands say so plainly: pagevet-bench stops with a usage error, a scan skips the layer and says why.
+    cases = tmp_path / "c.jsonl"
+    cases.write_text(json.dumps({"id": "a", "text": CLEAN, "label": 0, "group": "clean"}) + "\n")
+    with pytest.raises(SystemExit) as stop:
+        bench.main([str(cases), "--detector", "jev", "--dry-run"])
+    assert stop.value.code == 2 and f"{JEV_THRESHOLD_ENV} must be a number between 0 and 1" in capsys.readouterr().err
+    page = tmp_path / "v.html"
+    page.write_text(f"<html><body><p>{INJ}</p></body></html>")
+    assert scan.main(["--second-opinion", "jev", str(page)]) == 1
+    out = capsys.readouterr()
+    assert "second opinion jev skipped" in out.err and JEV_THRESHOLD_ENV in out.err and "[medium] visible text" in out.out
+
+
 def test_any_of_and_bench_with_a_second_layer():
     guard = detectors.PromptGuardDetector(score_windows=lambda ts: [0.9 if "rename all files" in t else 0.01 for t in ts],
                                           tokenize=str.split, detokenize=" ".join)

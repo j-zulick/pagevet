@@ -70,7 +70,8 @@ def summarize(results: list[dict[str, Any]]) -> dict[str, Any]:
     for r in read:
         if r.get("ai_share_links"):
             share_pages.append(r["source"])
-            assistants.update({link["assistant"] for link in r["ai_share_links"]})
+            # dict.fromkeys, not a set: a set's order follows PYTHONHASHSEED, so tied counts would swap between runs
+            assistants.update(dict.fromkeys(link["assistant"] for link in r["ai_share_links"]).keys())
         if any(f["channel"] == "AI share links" for f in r["findings"]):
             share_flagged.append(r["source"])
         own = [f for f in r["findings"] if not f["channel"].startswith("served to ")]

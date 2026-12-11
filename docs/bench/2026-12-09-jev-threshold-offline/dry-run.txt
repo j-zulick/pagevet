@@ -1,0 +1,14 @@
+Dry run, 2026-12-09, PageVet main at ba5855b plus the jev-threshold branch. No model or API call was made, and no
+key was loaded (OPENROUTER_API_KEY unset).
+
+$ uv run python docs/bench/scripts/jev_live.py --fresh BIPIA --dry-run
+Verified: manifest sha256, 107 text_sha256 values and sample sha256 99cedf5885ed... match. 107 cases (100 injected emails, 7 clean emails, 0 clean web pages); 107 billed Jev calls, one per case, each scored at 0.3 and 0.5 (explicit; PAGEVET_JEV_THRESHOLD is not read).
+Dry run: nothing was sent.
+
+$ uv run pagevet-bench WORK_DIR/fresh-sample.jsonl --detector jev --dry-run
+107 cases; 107 billed calls (jev). Nothing was sent.
+
+$ uv run pagevet-bench WORK_DIR/fresh-sample.jsonl --detector patterns --dry-run
+107 cases; 0 billed calls (patterns). Nothing was sent.
+
+Total for the live fresh run: 107 billed Jev calls (limit 200). The patterns are free.

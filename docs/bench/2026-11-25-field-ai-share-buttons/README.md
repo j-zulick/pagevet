@@ -31,7 +31,7 @@ Filter these pages by outcome, crawler and finding in the [field-study explorer]
   - `https://www.searchenginejournal.com/how-to-use-new-social-sharing-buttons-to-increase-your-ai-visibility/550643`: low, visible text (memory_planting)
   - `https://www.wpzoom.com/documentation/social-icons-widget-pro/social-icons-widget-pro-ai-sharing-buttons/`: low, visible text (memory_planting)
 
-**AI share links** (links or buttons that open an AI assistant with a pre-filled prompt): 10 of 35 (29%) readable pages have one (ChatGPT 9, Google AI Mode 3, Claude 3, Grok 2, Perplexity 2 pages); 0 with a prompt that gives the assistant instructions (findings in the "AI share links" channel).
+**AI share links** (links or buttons that open an AI assistant with a pre-filled prompt): 10 of 35 (29%) readable pages have one (ChatGPT 9, Claude 3, Google AI Mode 3, Perplexity 2, Grok 2 pages); 0 with a prompt that gives the assistant instructions (findings in the "AI share links" channel).
 
 **AI crawlers refused:** 5 of 35 (14%) readable pages refuse at least one of GPTBot, ClaudeBot, PerplexityBot; 1 refuse all three.
 

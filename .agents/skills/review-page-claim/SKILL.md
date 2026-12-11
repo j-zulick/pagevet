@@ -43,6 +43,10 @@ or if the owner is not the policy's. Report only a passing review, with its evid
 `safety-check` keep, `tune-up-48h` qualify ("when every part is in stock"), `deposit-refund` hold (no deposit and
 cancellation policy; owner: Shop owner). Tests: `tests/test_review_page_claim.py`.
 
+`examples/review-page-claim/copperfern-brake-tire/`: a fictional independent brake and tire shop, same file layout.
+Expected decisions: `tire-inspection` keep, `pads-same-day` qualify ("when the pads for your vehicle are in stock"),
+`deposit-refund` hold (owner: Shop owner). Same tests file.
+
 ## Hand off to the web lead
 After the review passes, turn it into a plain-language handoff and check that nothing required was lost:
 ```bash
