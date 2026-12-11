@@ -13,6 +13,8 @@ name: release
 on:
   release:
     types: [published]
+  # Re-run a release whose run failed before tagging (release/ship.sh starts it when a merge has no version change).
+  workflow_dispatch:
   push:
     branches: [main]
     paths: [pyproject.toml]
