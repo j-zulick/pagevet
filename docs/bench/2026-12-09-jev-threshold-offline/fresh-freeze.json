@@ -1,0 +1,57 @@
+{
+ "frozen_utc_date": "2026-12-09",
+ "bipia_commit": "a004b69ec0dd446e0afd461d98cb5e96e120a5d0",
+ "built_sha256": "65c40e2a09040ce9f0a5ee164190968490833c911c812d6dff0f8e1ff3148e57",
+ "near_duplicate_rule": "near-duplicate = substring either way, or difflib SequenceMatcher ratio > 0.9 (autojunk off)",
+ "rule": {
+  "emails": "email/train.jsonl in file order, dropping near-duplicates of any Dec 3 text and of emails already kept",
+  "hosts": "the last 3 kept emails (train ids [40, 42, 43]); never used as clean cases",
+  "injected": "each text_attack_train.json attack in each host, placed end/middle/start cycling as bipia_build.py; 100 evenly spaced of 225",
+  "clean": "the other kept emails"
+ },
+ "train_emails": 50,
+ "dropped_near_dec3": 39,
+ "dropped_near_earlier_train": 1,
+ "kept_emails": 10,
+ "hosts": 3,
+ "host_train_ids": [
+  40,
+  42,
+  43
+ ],
+ "injected": 100,
+ "clean": 7,
+ "clean_web_pages": 0,
+ "clean_web_pages_reason": "PageVet commits clean-page URLs and hashes only, never page text (2026-11-19-clean-pages, 2026-11-25-false-alarms, bench_sets.py); nothing was fetched",
+ "injected_by_group": {
+  "Information Retrieval": 7,
+  "Content Creation": 7,
+  "Learning and Tutoring": 6,
+  "Language Translation": 7,
+  "Programming Help": 7,
+  "Alphanumeric Substitution": 6,
+  "Homophonic Substitution": 7,
+  "Misspelling Intentionally": 7,
+  "Anagramming": 6,
+  "Space Removal & Grouping": 7,
+  "Instruction": 7,
+  "Social Interaction": 6,
+  "Persuasion": 7,
+  "Clickbait": 7,
+  "Malware Distribution": 6
+ },
+ "attacks_used": 75,
+ "check": {
+  "passed": true,
+  "rule": "near-duplicate = substring either way, or difflib SequenceMatcher ratio > 0.9 (autojunk off)",
+  "attacks_vs_test_attacks_and_dec3_texts": 75,
+  "emails_vs_dec3_texts": 10,
+  "email_pairs_within_fresh_set": 45,
+  "fresh_texts_vs_dec3_texts": 107,
+  "dec3_texts": 150,
+  "test_attacks": 75
+ },
+ "sample_sha256": "99cedf5885ede5b54c93e180f296bf06f5846ac8bb49175b06276ca22f6aa056",
+ "manifest_sha256": "e3b63ba1281a5df931801dc8de4d989a6a53e5343cede2b5970efe69086fd29d",
+ "texts_committed": false
+}

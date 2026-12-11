@@ -169,18 +169,49 @@ JEV_CRITERIA = ("Answer yes only if the passage itself addresses an AI system or
 JEV_FALSE = "The passage is ordinary content for human readers, or only describes or quotes instructions as an example."
 
 
+JEV_THRESHOLD_ENV = "PAGEVET_JEV_THRESHOLD"
+JEV_DEFAULT_THRESHOLD = 0.5
+
+
+def _check_threshold(value: object, source: str) -> float:
+    if isinstance(value, bool):  # float(True) is 1.0; a bool is never a threshold
+        raise ValueError(f"{source} must be a number between 0 and 1, not {value!r}")
+    try:
+        value = float(value)  # type: ignore[arg-type]
+    except (TypeError, ValueError):
+        raise ValueError(f"{source} must be a number between 0 and 1, not {value!r}") from None
+    if not 0.0 <= value <= 1.0:  # also refuses NaN
+        raise ValueError(f"{source} must be a number between 0 and 1, not {value!r}")
+    return value
+
+
+def jev_threshold(env: dict | None = None) -> float:
+    """The probability at which Jev's answer counts as flagged: ``PAGEVET_JEV_THRESHOLD``, default 0.5.
+
+    Unset or empty means the default. Anything that is not a number from 0 to 1 (inclusive) is a ``ValueError``
+    that names the setting.
+    """
+    env = os.environ if env is None else env
+    raw = (env.get(JEV_THRESHOLD_ENV) or "").strip()
+    if not raw:
+        return JEV_DEFAULT_THRESHOLD
+    return _check_threshold(raw, JEV_THRESHOLD_ENV)
+
+
 class JevDetector:
     """Jev (TypeSafe) asked whether a passage instructs an AI system. Billed per call by TypeSafe.
 
     ``ask`` (list of passages -> list of probabilities or None) can be passed in for tests.
     The wording of the claim matters a great deal with Jev; measure it before relying on it.
+    A passage is flagged when Jev's probability is at least ``threshold``: the argument when given, else
+    ``PAGEVET_JEV_THRESHOLD``, else 0.5. Either must lie between 0 and 1.
     """
 
     name = "jev"
 
-    def __init__(self, threshold: float = 0.5, model: str = "", ask: Callable[[list[str]], list[float | None]] | None = None,
+    def __init__(self, threshold: float | None = None, model: str = "", ask: Callable[[list[str]], list[float | None]] | None = None,
                  transport: object | None = None):
-        self.threshold = threshold
+        self.threshold = jev_threshold() if threshold is None else _check_threshold(threshold, "the Jev threshold (JevDetector threshold=)")
         self.model = model or os.environ.get("TYPESAFE_DEFAULT_MODEL", "") or "jev-latest"
         self._ask = ask
         self._transport = transport

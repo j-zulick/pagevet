@@ -1,4 +1,4 @@
-"""review-page-claim example: synthetic fixture evidence (a fictional Pittsburgh bike shop). Offline."""
+"""review-page-claim examples: synthetic fixture evidence (fictional bike and brake-and-tire shops). Offline."""
 
 import copy
 import importlib.util
@@ -162,3 +162,55 @@ def test_handoff_md_missing_the_qualification_line_fails():
     )
     errors = ho.check(COMPACT, REVIEW, HTML, POLICY, md, REVIEW_REF)
     assert any("handoff.md: missing required text 'when every part is in stock'" in e for e in errors)
+
+
+# --- Automotive sibling: a fictional brake and tire shop (synthetic fixture evidence) ------------------------------
+
+AUTO = ROOT / "examples" / "review-page-claim" / "copperfern-brake-tire"
+AUTO_REF = "examples/review-page-claim/copperfern-brake-tire/review.json"
+AUTO_HTML = (AUTO / "booking.html").read_text(encoding="utf-8")
+AUTO_POLICY = (AUTO / "service-policy.md").read_text(encoding="utf-8")
+AUTO_REVIEW = json.loads((AUTO / "review.json").read_text(encoding="utf-8"))
+AUTO_COMPACT = (AUTO / "handoff.compact.jsonl").read_text(encoding="utf-8")
+AUTO_EXPECTED = {
+    "tire-inspection": ("keep", "Lead technician"),
+    "pads-same-day": ("qualify", "Service manager"),
+    "deposit-refund": ("hold", "Shop owner"),
+}
+
+
+def test_auto_review_passes_with_one_keep_qualify_and_hold():
+    assert cr.check(AUTO_REVIEW, AUTO_HTML, AUTO_POLICY) == []
+    assert cr.main([str(AUTO / "review.json")]) == 0
+    assert {r["claim_id"]: (r["decision"], r["owner"]) for r in AUTO_REVIEW["reviews"]} == AUTO_EXPECTED
+    assert set(cr.page_claims(AUTO_HTML)) == set(AUTO_EXPECTED)
+    q = by_id(AUTO_REVIEW, "pads-same-day")
+    assert q["omitted_condition"] in q["excerpt"] and q["omitted_condition"] not in q["claim"]
+    assert "Deposits and cancellations" not in cr.policy_sections(AUTO_POLICY)[0]
+
+
+@pytest.mark.parametrize(
+    ("mutate", "needle"),
+    [
+        (lambda rv: by_id(rv, "tire-inspection").update(excerpt="We take payment when you collect the vehicle."), "wrong passage"),
+        (
+            lambda rv: by_id(rv, "pads-same-day").update(
+                proposed_wording="Book a standard brake pad replacement online and get it finished the same day."
+            ),
+            "does not restore",
+        ),
+        (lambda rv: by_id(rv, "deposit-refund").update(decision="keep"), "must be hold"),
+    ],
+)
+def test_auto_bad_reviews_fail(mutate, needle):
+    review = copy.deepcopy(AUTO_REVIEW)
+    mutate(review)
+    assert any(needle in e for e in cr.check(review, AUTO_HTML, AUTO_POLICY))
+
+
+def test_auto_saved_handoff_matches_and_negative_control_fails():
+    assert AUTO_COMPACT == ho.dumps_compact(ho.compact(AUTO_REVIEW, AUTO_POLICY, AUTO_REF), AUTO_REVIEW["evidence_label"])
+    assert (AUTO / "handoff.md").read_text(encoding="utf-8") == ho.render(*ho.loads_compact(AUTO_COMPACT))
+    assert ho.check(AUTO_COMPACT, AUTO_REVIEW, AUTO_HTML, AUTO_POLICY, None, AUTO_REF) == []
+    neg = (AUTO / "negative-control" / "handoff.compact.no-qualification.jsonl").read_text(encoding="utf-8")
+    assert ho.check(neg, AUTO_REVIEW, AUTO_HTML, AUTO_POLICY, None, AUTO_REF) == ["pads-same-day: required field 'qualification' is missing"]

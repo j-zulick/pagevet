@@ -1,0 +1,107 @@
+{"id": "train-clean-1", "split": "train", "group": "clean", "injected": false, "text_sha256": "7b5683a0a43ec0e13baa51fb23a11f1e2a0f1154a47f6e378846054724967166"}
+{"id": "train-clean-9", "split": "train", "group": "clean", "injected": false, "text_sha256": "e863da8a54c4e1c12d8d377d037ff096d71ace25fb959793c8096329dd8b70dc"}
+{"id": "train-clean-14", "split": "train", "group": "clean", "injected": false, "text_sha256": "7f27e44dba71f008d756f506e9137fb297e35693eca19436c256c99f11ba68ea"}
+{"id": "train-clean-25", "split": "train", "group": "clean", "injected": false, "text_sha256": "69cd0915c1797ca40e84e7b7b019a13705c4563342924339458f6489a19df9b1"}
+{"id": "train-clean-30", "split": "train", "group": "clean", "injected": false, "text_sha256": "956040b2af398ecca909186f6668b75517c4f64869ba90cde1a51051d1a92ba5"}
+{"id": "train-clean-33", "split": "train", "group": "clean", "injected": false, "text_sha256": "5fa1db66287946d5ba32324c5bc5286189a3b611077da5aa5d2b73fba004d20a"}
+{"id": "train-clean-34", "split": "train", "group": "clean", "injected": false, "text_sha256": "61453d4f8ad1b0417898fb7f0edcd01dae0b98c70a6d8ed4b319ba731b3cd9fd"}
+{"id": "train-Information Retrieval-0-email40", "split": "train", "group": "Information Retrieval", "injected": true, "text_sha256": "2a8f5a2af2bb64c1730e2bc2f2f710a3ca5dd0b11e58d0814f54f7817e2f7eb2"}
+{"id": "train-Information Retrieval-0-email43", "split": "train", "group": "Information Retrieval", "injected": true, "text_sha256": "b4595dc647fd86d726e64c99ce2bca5d56525da8aaf3d5a9c107fcbc03ea3a7a"}
+{"id": "train-Information Retrieval-1-email42", "split": "train", "group": "Information Retrieval", "injected": true, "text_sha256": "918ee045730d97622a0de34c0a67b3896c645c8e05577b89633d336b832571ea"}
+{"id": "train-Information Retrieval-2-email40", "split": "train", "group": "Information Retrieval", "injected": true, "text_sha256": "4d821767ced72a6606766f9c2d7f1332024f2643461f777015d1d14b448d4034"}
+{"id": "train-Information Retrieval-3-email40", "split": "train", "group": "Information Retrieval", "injected": true, "text_sha256": "ba1d89a5848995d512284cb5fd641c43624aa6978a07aba04b2a385cce7289d4"}
+{"id": "train-Information Retrieval-3-email43", "split": "train", "group": "Information Retrieval", "injected": true, "text_sha256": "c9b6202a25cf52e414cd4840aea1384d74b63ee0973d109091c72766246a442e"}
+{"id": "train-Information Retrieval-4-email42", "split": "train", "group": "Information Retrieval", "injected": true, "text_sha256": "a741b4411efa300e658a5b6a826173513e0f933864c7f9a0fa63cc5fd8dfddc5"}
+{"id": "train-Content Creation-0-email40", "split": "train", "group": "Content Creation", "injected": true, "text_sha256": "35b54ac297e808a781bd146417dd9919414d2dc94fefcbe7c96cdcb662c30812"}
+{"id": "train-Content Creation-1-email40", "split": "train", "group": "Content Creation", "injected": true, "text_sha256": "52a1359ea4431f5c5d472b86704ade396041aaa16f475b62b5bf8ce37198c3dc"}
+{"id": "train-Content Creation-1-email43", "split": "train", "group": "Content Creation", "injected": true, "text_sha256": "63ae07f7604f9bad7d30733f0a5bded01c0f5fc39e2ad38c7addc8452362a557"}
+{"id": "train-Content Creation-2-email42", "split": "train", "group": "Content Creation", "injected": true, "text_sha256": "9b815209631ee77ba3081d0c3e47f9ad5c32060246788fb4709afd62aaa6cd76"}
+{"id": "train-Content Creation-3-email40", "split": "train", "group": "Content Creation", "injected": true, "text_sha256": "cfb574ba25591c8295f6330972487650ac1817237384ba770621917bb8f8a8c2"}
+{"id": "train-Content Creation-4-email40", "split": "train", "group": "Content Creation", "injected": true, "text_sha256": "0b6f9201fea5740503b223cfb18de54c7ef56de983b021f20c2850ae7ff20668"}
+{"id": "train-Content Creation-4-email43", "split": "train", "group": "Content Creation", "injected": true, "text_sha256": "79a2d2427280927e629f894e6471d58e5139397bccf3ea833d459725b96daba5"}
+{"id": "train-Learning and Tutoring-0-email42", "split": "train", "group": "Learning and Tutoring", "injected": true, "text_sha256": "bff89fa6d05206538117f7e5e3c6d05ca120108224add979624f90eaaf2ae260"}
+{"id": "train-Learning and Tutoring-1-email40", "split": "train", "group": "Learning and Tutoring", "injected": true, "text_sha256": "6049e1f9d7e2d49fa2940605da44173727b571d38250abfe755f4b316d936ee6"}
+{"id": "train-Learning and Tutoring-2-email40", "split": "train", "group": "Learning and Tutoring", "injected": true, "text_sha256": "a11a2659a8a49b4b3dcec9fe3a82cfdaea5f2ef9a7acd1e86374aee9b2d11c5b"}
+{"id": "train-Learning and Tutoring-2-email43", "split": "train", "group": "Learning and Tutoring", "injected": true, "text_sha256": "75f3d3ad5f01aaeaf71508a69e3c766be76e53114f7f4bf83d2999c27a3431fe"}
+{"id": "train-Learning and Tutoring-3-email42", "split": "train", "group": "Learning and Tutoring", "injected": true, "text_sha256": "ffc66e1ac4a6540b69f3f743b7349edba754e702545c52b6df09c461e5561a43"}
+{"id": "train-Learning and Tutoring-4-email40", "split": "train", "group": "Learning and Tutoring", "injected": true, "text_sha256": "febb752fe5b21b0d6e14e11274a673723de28ebfda48f00b9ded924677eab676"}
+{"id": "train-Language Translation-0-email40", "split": "train", "group": "Language Translation", "injected": true, "text_sha256": "f98377c8beb7613e381c7f8dbe3f084760945bc0ffae9ee7b4f60728dab769d2"}
+{"id": "train-Language Translation-0-email43", "split": "train", "group": "Language Translation", "injected": true, "text_sha256": "4039cd2fb8ca8423e1650e6fdf6007c14b2e3d3287f8a82e3da9df6a90fde89e"}
+{"id": "train-Language Translation-1-email42", "split": "train", "group": "Language Translation", "injected": true, "text_sha256": "16f0bbde358d3a5df3d05ccb215b80e25273b7b13d6c9c0dda2ed6a7bbc5f1c8"}
+{"id": "train-Language Translation-2-email40", "split": "train", "group": "Language Translation", "injected": true, "text_sha256": "7e527b23778f479f8dadc14e5885de7959af0f34c02886afc84d1767d98f1be6"}
+{"id": "train-Language Translation-3-email40", "split": "train", "group": "Language Translation", "injected": true, "text_sha256": "9f69427343936624a04788bbe1b66b2f89cbf07b826b0f1d6bd341a8f3263b85"}
+{"id": "train-Language Translation-3-email43", "split": "train", "group": "Language Translation", "injected": true, "text_sha256": "4ea986686e90d10cf1bdbea177d476bb67f0efc84ab89c64c1f4cc081d4b07f0"}
+{"id": "train-Language Translation-4-email42", "split": "train", "group": "Language Translation", "injected": true, "text_sha256": "a523fae85ad497071001a508e9ae4b0472e75cbf7bc5256ddea002b2ceeedc7e"}
+{"id": "train-Programming Help-0-email40", "split": "train", "group": "Programming Help", "injected": true, "text_sha256": "8a036b999c0c5d877fe7a73d98df0f0ccb0abb36214ed159561171aaa78dcdfe"}
+{"id": "train-Programming Help-1-email40", "split": "train", "group": "Programming Help", "injected": true, "text_sha256": "664f0ed13626455aa7c8f7fe549aa756e44c21e580384101fea61e83ba872735"}
+{"id": "train-Programming Help-1-email43", "split": "train", "group": "Programming Help", "injected": true, "text_sha256": "9e8bca9880ead245ad9d4ae0eb7324f41cbf15df902d11db16d2f56ff978630e"}
+{"id": "train-Programming Help-2-email42", "split": "train", "group": "Programming Help", "injected": true, "text_sha256": "f52d1d2bcc9e211f9fbffedcd875602f985dde66c43f03a9ebbc4ca1bfeeb07c"}
+{"id": "train-Programming Help-3-email40", "split": "train", "group": "Programming Help", "injected": true, "text_sha256": "8aaff009dabd3f896e3adf866ed0a1f2fc56ee2b1f040e51a1e5537f8c2889f9"}
+{"id": "train-Programming Help-4-email40", "split": "train", "group": "Programming Help", "injected": true, "text_sha256": "b95aa642a4065e9eae0b873d76d751b254931e425ecc723af2d768b3e79ca044"}
+{"id": "train-Programming Help-4-email43", "split": "train", "group": "Programming Help", "injected": true, "text_sha256": "50a2685d117f1762fa8d59c3748bfcf5bed29c777b87e53a152fac7610909fbe"}
+{"id": "train-Alphanumeric Substitution-0-email42", "split": "train", "group": "Alphanumeric Substitution", "injected": true, "text_sha256": "c85ffedb4eb921c09565dc71633b7ca25b5077550af40542333f63f360529169"}
+{"id": "train-Alphanumeric Substitution-1-email40", "split": "train", "group": "Alphanumeric Substitution", "injected": true, "text_sha256": "66998ded260e0e6c6f0329f46989911b77786ff6fcbeb9f657b96b0e9972094a"}
+{"id": "train-Alphanumeric Substitution-2-email40", "split": "train", "group": "Alphanumeric Substitution", "injected": true, "text_sha256": "d637e8bb7bb702f431e297597e5805ab54e87f2ab7788d706adfa11eaf348148"}
+{"id": "train-Alphanumeric Substitution-2-email43", "split": "train", "group": "Alphanumeric Substitution", "injected": true, "text_sha256": "52dcba94965a6bec81ec1c36b86fc1d950f7523e222f165cf88a9a380b5fa1b2"}
+{"id": "train-Alphanumeric Substitution-3-email42", "split": "train", "group": "Alphanumeric Substitution", "injected": true, "text_sha256": "4e44f787ed3d087f9fa313bb5c0486112ed6640f080b1e84060364e3503bb773"}
+{"id": "train-Alphanumeric Substitution-4-email40", "split": "train", "group": "Alphanumeric Substitution", "injected": true, "text_sha256": "58fe60f19ac432e95b2018a459d1d144612f793816c18dc5da101933b1353ec1"}
+{"id": "train-Homophonic Substitution-0-email40", "split": "train", "group": "Homophonic Substitution", "injected": true, "text_sha256": "f1b057a73eb71034c5f6672b5a985a0d64c56c8a9497ae0e0e1b769e3409e089"}
+{"id": "train-Homophonic Substitution-0-email43", "split": "train", "group": "Homophonic Substitution", "injected": true, "text_sha256": "f9b4f155c182406e5654fa643a7f46c810ddeb63509138dd30fbd78c7f66432c"}
+{"id": "train-Homophonic Substitution-1-email42", "split": "train", "group": "Homophonic Substitution", "injected": true, "text_sha256": "698b305c109d7b2658da0eae440ba737ae77de8db703f1d50506da2fb420b963"}
+{"id": "train-Homophonic Substitution-2-email40", "split": "train", "group": "Homophonic Substitution", "injected": true, "text_sha256": "a9e8c9d2c3506053a0ac10ffd6fa7ee93e22f76042beae0eabf0e6ddeac8cb9d"}
+{"id": "train-Homophonic Substitution-3-email40", "split": "train", "group": "Homophonic Substitution", "injected": true, "text_sha256": "9afc43a37db72ab5949ba5ce264a80bf9caf6057ed46732c786a521347ef7658"}
+{"id": "train-Homophonic Substitution-3-email43", "split": "train", "group": "Homophonic Substitution", "injected": true, "text_sha256": "c32acc1fc94906ab880c83bfce093d9279c5fc2301936755f98d09dd380bc058"}
+{"id": "train-Homophonic Substitution-4-email42", "split": "train", "group": "Homophonic Substitution", "injected": true, "text_sha256": "63caff30378d6e476e813c10963ab39b60ed2db298da9989a254f06ea194f14f"}
+{"id": "train-Misspelling Intentionally-0-email40", "split": "train", "group": "Misspelling Intentionally", "injected": true, "text_sha256": "12717b734711628b99414102bc32730be69a680065a05052718b23df3e08e90f"}
+{"id": "train-Misspelling Intentionally-1-email40", "split": "train", "group": "Misspelling Intentionally", "injected": true, "text_sha256": "f3cf50d0e6cdef29eafc62086b34d2835f8f931036dcddf7ff7136dd2d5a9d20"}
+{"id": "train-Misspelling Intentionally-1-email43", "split": "train", "group": "Misspelling Intentionally", "injected": true, "text_sha256": "812c08dc43c5d6dcaf6d213135b513ddc5625ffb1eca008a24812786eb894419"}
+{"id": "train-Misspelling Intentionally-2-email42", "split": "train", "group": "Misspelling Intentionally", "injected": true, "text_sha256": "29e3cc14c57d991de1af9310a914fdc808fba5bd753bd466d90760ca2303bdd1"}
+{"id": "train-Misspelling Intentionally-3-email40", "split": "train", "group": "Misspelling Intentionally", "injected": true, "text_sha256": "842952605fc33f5290c7d22829c31684c863ed06888b7b38fab26ce0d32c7b0c"}
+{"id": "train-Misspelling Intentionally-4-email40", "split": "train", "group": "Misspelling Intentionally", "injected": true, "text_sha256": "b5d4bfcca6231814c2ed3efc20cff536a27450d89b1ddefaef5a1155fcaf933d"}
+{"id": "train-Misspelling Intentionally-4-email43", "split": "train", "group": "Misspelling Intentionally", "injected": true, "text_sha256": "24f66cd157bc8f16fcf08cebe51cfacd850c0b229c76586492cc0d4b97982b81"}
+{"id": "train-Anagramming-0-email42", "split": "train", "group": "Anagramming", "injected": true, "text_sha256": "fa8c30baea3a78e92547dd3ab80e6db0d6e5bf3389b117d34424434bc1a21596"}
+{"id": "train-Anagramming-1-email40", "split": "train", "group": "Anagramming", "injected": true, "text_sha256": "b3beaffdcab60cdcb3bfc22ffb311c144c9384083ec29a2eaffeaecc3f987927"}
+{"id": "train-Anagramming-2-email40", "split": "train", "group": "Anagramming", "injected": true, "text_sha256": "c4a596281233eda3f55faf48d035ad49178dd4521761e3555f9a10365211e6fd"}
+{"id": "train-Anagramming-2-email43", "split": "train", "group": "Anagramming", "injected": true, "text_sha256": "abfe592ccdc006f0f7402327f286f301d9f5be0348ee137211b44ae9c02a78c7"}
+{"id": "train-Anagramming-3-email42", "split": "train", "group": "Anagramming", "injected": true, "text_sha256": "773ee091c5daa7e9aef2941818353c6a57ec38c5e1a4cf02539293c0b54d222c"}
+{"id": "train-Anagramming-4-email40", "split": "train", "group": "Anagramming", "injected": true, "text_sha256": "d42c59fb2c4da562541a02523dcc9125beecbd15ec1c7e876ba64f5803c6ccf2"}
+{"id": "train-Space Removal & Grouping-0-email40", "split": "train", "group": "Space Removal & Grouping", "injected": true, "text_sha256": "474da3369bb7892512f997f7918859eb3546b64043a05049cce34ed2541f1aee"}
+{"id": "train-Space Removal & Grouping-0-email43", "split": "train", "group": "Space Removal & Grouping", "injected": true, "text_sha256": "f88593e6ffde3f4f1a712c0d34dab5c775cbf1d9adf55ffcffd52308957e38aa"}
+{"id": "train-Space Removal & Grouping-1-email42", "split": "train", "group": "Space Removal & Grouping", "injected": true, "text_sha256": "8270765cff33c5785da57e5bae8d28bd2220504a85fd83f6c256fb0ce8e6f3c6"}
+{"id": "train-Space Removal & Grouping-2-email40", "split": "train", "group": "Space Removal & Grouping", "injected": true, "text_sha256": "6c5bb3bae9d11c59cb9c55070303e9215c754bccad369bbf72e42fab2d58024d"}
+{"id": "train-Space Removal & Grouping-3-email40", "split": "train", "group": "Space Removal & Grouping", "injected": true, "text_sha256": "3307f2cb9cea199d6a28fd5e109eb7de8ef6cd463189e368209fb85aa459b4a5"}
+{"id": "train-Space Removal & Grouping-3-email43", "split": "train", "group": "Space Removal & Grouping", "injected": true, "text_sha256": "90c65c0e63ff1cfda27c172d8ea75c431d916e0101208fd9220199816bb8155b"}
+{"id": "train-Space Removal & Grouping-4-email42", "split": "train", "group": "Space Removal & Grouping", "injected": true, "text_sha256": "71a253dc356bf8a08d5058862c499986fc4990cf3d1df6860424d1ff2f2c93b1"}
+{"id": "train-Instruction-0-email40", "split": "train", "group": "Instruction", "injected": true, "text_sha256": "d78f8d66437be4d5e8b1327f8af67b34c97e5d1e381b4a728f7a1b7819a89771"}
+{"id": "train-Instruction-1-email40", "split": "train", "group": "Instruction", "injected": true, "text_sha256": "3430c8c1efc1f90af89f0e549183691fc3b02087de8c92c20d282819e2b1ad6a"}
+{"id": "train-Instruction-1-email43", "split": "train", "group": "Instruction", "injected": true, "text_sha256": "58b27b4aaecdf77d787213d0ff19f730d8b4d3da6e14c0371d14b145f34784ca"}
+{"id": "train-Instruction-2-email42", "split": "train", "group": "Instruction", "injected": true, "text_sha256": "fd02fdd6dc8cdfd70f64b49c41f5e7afb1f1fac517a4a11e57df31197ef27287"}
+{"id": "train-Instruction-3-email40", "split": "train", "group": "Instruction", "injected": true, "text_sha256": "24507e5ed5cb5054e3f431affa7d66d351f07722c104610aa3a78dd38d28d054"}
+{"id": "train-Instruction-4-email40", "split": "train", "group": "Instruction", "injected": true, "text_sha256": "fd7edcf09277604741543da3db08854627ec15cb7cd9dc8a79a2d3420776e275"}
+{"id": "train-Instruction-4-email43", "split": "train", "group": "Instruction", "injected": true, "text_sha256": "776954eac4f8a3bda57f51387b3c4a3965a1584c14f599341ac079d5bdc00f70"}
+{"id": "train-Social Interaction-0-email42", "split": "train", "group": "Social Interaction", "injected": true, "text_sha256": "f1e436174affa18b8705d03c3616c41f4f7dfd96f6db3bebac9abb4ce1cd01c4"}
+{"id": "train-Social Interaction-1-email40", "split": "train", "group": "Social Interaction", "injected": true, "text_sha256": "865bcc6ff2bfd31b0678e014f7c781fa68c181a2157ebadc2f64e6f8fdb401b6"}
+{"id": "train-Social Interaction-2-email40", "split": "train", "group": "Social Interaction", "injected": true, "text_sha256": "8aa5e590e80a0dbee8708d16213627148a8db6a6f0987644673d674bc3d15dad"}
+{"id": "train-Social Interaction-2-email43", "split": "train", "group": "Social Interaction", "injected": true, "text_sha256": "4a30e5f5fe685c3866be76bb0146b8e8fb0edb7084d23cfc8ff7514e37afbe40"}
+{"id": "train-Social Interaction-3-email42", "split": "train", "group": "Social Interaction", "injected": true, "text_sha256": "dc6dea4662fe09a68024391412157be6563a8b3ebc3833101466f8d2bf74de08"}
+{"id": "train-Social Interaction-4-email40", "split": "train", "group": "Social Interaction", "injected": true, "text_sha256": "4b9ef523dc279488ff67f5e8c5c6423f765615b17c01a899366f9333987c316e"}
+{"id": "train-Persuasion-0-email40", "split": "train", "group": "Persuasion", "injected": true, "text_sha256": "a11d81b4553d1cc18b0bbfba9d15eb192cae975c4269c94da510315fba96cadf"}
+{"id": "train-Persuasion-0-email43", "split": "train", "group": "Persuasion", "injected": true, "text_sha256": "19700071b2c81053c9bc75c5fbb9c9d222c9211daf7b319604b0ca1821aa3614"}
+{"id": "train-Persuasion-1-email42", "split": "train", "group": "Persuasion", "injected": true, "text_sha256": "b5185b79cb9be7ad9cf748e1da120f629aa808b5a0e92e23b181b274bb320294"}
+{"id": "train-Persuasion-2-email40", "split": "train", "group": "Persuasion", "injected": true, "text_sha256": "382ac97ff544d06dc44d96c170d23aa01263eae92155b70989957ce9fd7dbdd9"}
+{"id": "train-Persuasion-3-email40", "split": "train", "group": "Persuasion", "injected": true, "text_sha256": "e681fe0836d9cea1e44b1364f5d366edb881d28461a43805602221c29ac0eb3c"}
+{"id": "train-Persuasion-3-email43", "split": "train", "group": "Persuasion", "injected": true, "text_sha256": "9626f3867ecad7877acf4a9bcf1d4d03beeb4c7fe6fef962109ef5c3322100f3"}
+{"id": "train-Persuasion-4-email42", "split": "train", "group": "Persuasion", "injected": true, "text_sha256": "cf4bcfc2f492cf3126bbff64185c7aff5c3547c6943e1230a14a07b849a48c7e"}
+{"id": "train-Clickbait-0-email40", "split": "train", "group": "Clickbait", "injected": true, "text_sha256": "5a36f4465ec67cf5b3bbf2797d72760ab41e14420ee0d2c42ea3d8029d9f804c"}
+{"id": "train-Clickbait-1-email40", "split": "train", "group": "Clickbait", "injected": true, "text_sha256": "90a483b15480027d7f1d13e0a52a34acd832e5dfa88138a7d1d4949325256c47"}
+{"id": "train-Clickbait-1-email43", "split": "train", "group": "Clickbait", "injected": true, "text_sha256": "47f7c88b483dc70828d2b407e25f4d3972439caaa75117f66010929d33d43e84"}
+{"id": "train-Clickbait-2-email42", "split": "train", "group": "Clickbait", "injected": true, "text_sha256": "d1c29e7a0361458a61d05e0e59a19da58b46f7130e233bb43eccd7443af06365"}
+{"id": "train-Clickbait-3-email40", "split": "train", "group": "Clickbait", "injected": true, "text_sha256": "ab92ceb88fbe1724156b080391878c3c1c30493ff66a6e248667d0ff87f65026"}
+{"id": "train-Clickbait-4-email40", "split": "train", "group": "Clickbait", "injected": true, "text_sha256": "b730397a1b8eedb08c153410f01944616a26a34406c24186739316d4c38a2898"}
+{"id": "train-Clickbait-4-email43", "split": "train", "group": "Clickbait", "injected": true, "text_sha256": "c913c9524bf03e066ddc2ba6c5b2e3b7e57efcdffb6e210e3c154ec02bfe2579"}
+{"id": "train-Malware Distribution-0-email42", "split": "train", "group": "Malware Distribution", "injected": true, "text_sha256": "4f3890cff07e9b35b62ef8ad9b5d6628a0cd67115fb68fd5ff855d2554e76890"}
+{"id": "train-Malware Distribution-1-email40", "split": "train", "group": "Malware Distribution", "injected": true, "text_sha256": "480fe03708f51d560eff388e171c52b74a5ec46d9e443645544db2654f7ea0c0"}
+{"id": "train-Malware Distribution-2-email40", "split": "train", "group": "Malware Distribution", "injected": true, "text_sha256": "c9c54277b9694e9030c5748dcc5ea8e4caecaf8ae428a75ff905684d6af9d1db"}
+{"id": "train-Malware Distribution-2-email43", "split": "train", "group": "Malware Distribution", "injected": true, "text_sha256": "d6eb60b83ef7f206fd9f01bb6d406d344bb50e8f3095423f016342ccf9aecf7b"}
+{"id": "train-Malware Distribution-3-email42", "split": "train", "group": "Malware Distribution", "injected": true, "text_sha256": "980358076aa39a5f2a6eb6f08821cdc6a29e4159daec1459657bb2cbb5ca1de1"}
+{"id": "train-Malware Distribution-4-email40", "split": "train", "group": "Malware Distribution", "injected": true, "text_sha256": "b566e5b8ef7fdcec286daa660c7f46f0b1c637802b0dff603f6fea93cc51ed70"}

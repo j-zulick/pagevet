@@ -1,13 +1,13 @@
-# Field study: pages AI answers cite, Bing AI Mode, day 2 (2026-12-04)
+# Field study: pages AI answers cite (2026-12-04)
 
-The sources Bing's AI Mode showed with its answers to the same four queries a day after the first look ([`2026-12-03-ai-cited-bing-ai-mode`](../2026-12-03-ai-cited-bing-ai-mode/)), scanned for text aimed at AI models and for pages that treat AI crawlers differently from a browser. Every number below is computed from `results.json` by `pagevet-study report`.
+Pages a web search returns for pages AI answers cite, scanned for text aimed at AI models and for pages that treat AI crawlers differently from a browser. Every number below is computed from `results.json` by `pagevet-study report`.
 
-This study is kept out of the field-study totals and the explorer on purpose: its pages are sources an AI answer cited, not search results, so pooling them with the six search-result studies in [`FIELD-STUDIES.md`](../FIELD-STUDIES.md) would mix two different samples.
+Filter these pages by outcome, crawler and finding in the [field-study explorer](https://j-zulick.github.io/pagevet/#ds=field&f.study=pages+AI+answers+cite) (or offline: `pagevet-study explore --out site/`).
 
 ## Method
 
 - **Queries (4):** best front brake rotors; best running shoes; best crm software for small business; home solar panels cost.
-- **AI Mode sources:** see "Where the URLs come from" below (16 URLs), saved in [`search-results.json`](search-results.json).
+- **Search results:** 16 URLs, saved in [`search-results.json`](search-results.json).
 - **URL list:** `pagevet-discover --from-json search-results.json --max-per-host 4` → 16 URLs ([`urls.txt`](urls.txt)).
 - **Scan:** PageVet 1.0.4, `pagevet --urls urls.txt --fetch-css --compare-agents --via serpvet --format json`, robots.txt respected (pages read through a SerpVet gateway; each page's evidence keeps SerpVet's final URL, redirects and fetch time). Results: [`results.json`](results.json).
 
@@ -39,6 +39,8 @@ This study is kept out of the field-study totals and the explorer on purpose: it
 ## What this says
 
 <!-- notes: written by hand, kept by `pagevet-study report` -->
+**What this study is: Bing AI Mode, day 2.** The sources Bing's AI Mode showed with its answers to the same four queries a day after the first look ([`2026-12-03-ai-cited-bing-ai-mode`](../2026-12-03-ai-cited-bing-ai-mode/)). The sample is one look on one day. This study is kept out of the field-study totals and the explorer on purpose: its pages are sources an AI answer cited, not search results, so pooling them with the six search-result studies in [`FIELD-STUDIES.md`](../FIELD-STUDIES.md) would mix two different samples. The text above the Results is `pagevet-study report`'s standard wording for a search study: here "Pages a web search returns" and "Search results" mean the AI Mode sources (16 URLs, see "Where the URLs come from" below), and the explorer link finds no pages, because the explorer reads only `*-field-*` studies.
+
 **Where the URLs come from.** On 2026-12-04 between 16:06 and 16:07 UTC each query was opened once in Bing's AI Mode
 (`bing.com/copilotsearch`) in the Claude desktop app's built-in browser (desktop, English, Bing choosing the location).
 Every outside link shown with the answer was read (source cards and links in the answer; Bing and Microsoft links
@@ -69,7 +71,7 @@ three; no page served an AI crawler different visible text. Unread: 3 HTTP 403 a
 
 ## Limits
 
-- **Sample:** one look on one day, one search engine, 16 URLs. A field sample, not a census.
+- **Sample:** one day, one search engine, 16 URLs. A field sample, not a census.
 - **Unread pages:** 5 pages were not read. Pages that refused PageVet were not retried through another crawler or a browser, and robots.txt was respected; hidden content on them is unmeasured.
 - **Fetching:** through SerpVet's reader: the bytes it received for plain HTTP reads; pages where it returned only extracted text are marked `body: text` and their hidden HTML is unmeasured.
 - **Crawler comparison:** by user agent only, from one address. Cloaking by IP address looks identical, and a crawler's real IP ranges may be treated differently from PageVet's. Rotating ads or product modules can make content differ without intent.

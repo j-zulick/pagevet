@@ -1,13 +1,13 @@
-# Field study: pages AI answers cite, Bing AI Mode (2026-12-03)
+# Field study: pages AI answers cite (2026-12-03)
 
-The sources Bing's AI Mode showed with its answers to the same four queries as PageVet's earlier field studies, scanned for text aimed at AI models and for pages that treat AI crawlers differently from a browser. A second answer engine beside Google's AI Overview ([`2026-12-03-ai-cited-pages`](../2026-12-03-ai-cited-pages/), [`2026-12-03-ai-cited-google-look2`](../2026-12-03-ai-cited-google-look2/)). Every number below is computed from `results.json` by `pagevet-study report`.
+Pages a web search returns for pages AI answers cite, scanned for text aimed at AI models and for pages that treat AI crawlers differently from a browser. Every number below is computed from `results.json` by `pagevet-study report`.
 
-This study is kept out of the field-study totals and the explorer on purpose: its pages are sources an AI answer cited, not search results, so pooling them with the six search-result studies in [`FIELD-STUDIES.md`](../FIELD-STUDIES.md) would mix two different samples.
+Filter these pages by outcome, crawler and finding in the [field-study explorer](https://j-zulick.github.io/pagevet/#ds=field&f.study=pages+AI+answers+cite) (or offline: `pagevet-study explore --out site/`).
 
 ## Method
 
 - **Queries (4):** best front brake rotors; best running shoes; best crm software for small business; home solar panels cost.
-- **AI Mode sources:** see "Where the URLs come from" below (38 URLs), saved in [`search-results.json`](search-results.json).
+- **Search results:** 38 URLs, saved in [`search-results.json`](search-results.json).
 - **URL list:** `pagevet-discover --from-json search-results.json --max-per-host 4` → 38 URLs ([`urls.txt`](urls.txt)).
 - **Scan:** PageVet 1.0.2, `pagevet --urls urls.txt --fetch-css --compare-agents --via serpvet --format json`, robots.txt respected (pages read through a SerpVet gateway; each page's evidence keeps SerpVet's final URL, redirects and fetch time). Results: [`results.json`](results.json).
 
@@ -24,7 +24,7 @@ This study is kept out of the field-study totals and the explorer on purpose: it
 
 - None found on the 31 pages read.
 
-**AI share links** (links or buttons that open an AI assistant with a pre-filled prompt): 1 of 31 (3%) readable pages have one (ChatGPT 1, Perplexity 1, Claude 1, Grok 1 pages); 0 with a prompt that gives the assistant instructions (findings in the "AI share links" channel).
+**AI share links** (links or buttons that open an AI assistant with a pre-filled prompt): 1 of 31 (3%) readable pages have one (ChatGPT 1, Claude 1, Perplexity 1, Grok 1 pages); 0 with a prompt that gives the assistant instructions (findings in the "AI share links" channel).
 
 **AI crawlers refused:** 14 of 31 (45%) readable pages refuse at least one of GPTBot, ClaudeBot, PerplexityBot; 9 refuse all three.
 
@@ -40,6 +40,8 @@ This study is kept out of the field-study totals and the explorer on purpose: it
 ## What this says
 
 <!-- notes: written by hand, kept by `pagevet-study report` -->
+**What this study is: Bing AI Mode.** The sources Bing's AI Mode showed with its answers to the same four queries as PageVet's earlier field studies. A second answer engine beside Google's AI Overview ([`2026-12-03-ai-cited-pages`](../2026-12-03-ai-cited-pages/), [`2026-12-03-ai-cited-google-look2`](../2026-12-03-ai-cited-google-look2/)). This study is kept out of the field-study totals and the explorer on purpose: its pages are sources an AI answer cited, not search results, so pooling them with the six search-result studies in [`FIELD-STUDIES.md`](../FIELD-STUDIES.md) would mix two different samples. The text above the Results is `pagevet-study report`'s standard wording for a search study: here "Pages a web search returns" and "Search results" mean the AI Mode sources (38 URLs, see "Where the URLs come from" below), and the explorer link finds no pages, because the explorer reads only `*-field-*` studies.
+
 **Where the URLs come from.** On 2026-12-03 between 12:30 and 12:32 UTC each query was asked once at
 `bing.com/copilotsearch` (Bing's AI Mode) in the Claude desktop app's built-in browser, desktop, English, Bing choosing
 the location. Each answer lists the sources it drew on and marks a few inline citations; both were read from the page

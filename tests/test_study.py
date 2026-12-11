@@ -88,3 +88,23 @@ def test_cli(tmp_path, capsys, monkeypatch):
     queries.write_text("# comment\nbest running shoes\n")
     get = lambda url, params: {"results": [{"url": "https://a.test/best"}]}  # noqa: E731
     assert study.main(["run", "x", "--queries", str(queries), "--out", str(tmp_path / "q")], get=get, **HOOKS) == 0
+
+
+def test_report_is_stable_across_hash_seeds_and_reruns(tmp_path):
+    """Tied counts keep one order whatever PYTHONHASHSEED is, and a second report changes nothing."""
+    import os
+    import shutil
+    import subprocess
+    import sys
+
+    src = Path(__file__).resolve().parents[1] / "docs" / "bench" / "2026-11-25-field-ai-share-buttons"
+    code = ("import json, sys; from pagevet import study; "
+            "print(json.dumps(study.summarize(json.load(open(sys.argv[1], encoding='utf-8')))['share_assistants']))")
+    seen = {subprocess.run([sys.executable, "-c", code, str(src / "results.json")], capture_output=True, text=True, check=True,
+                           env={**os.environ, "PYTHONHASHSEED": seed}).stdout for seed in ("0", "1", "2", "3", "7", "42")}
+    assert len(seen) == 1
+    folder = tmp_path / "study"
+    shutil.copytree(src, folder)
+    first = study.report(str(folder))
+    assert study.report(str(folder)) == first
+    assert (folder / "README.md").read_text(encoding="utf-8") == first

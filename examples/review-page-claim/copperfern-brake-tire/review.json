@@ -1,0 +1,38 @@
+{
+  "schema": "pagevet-review-page-claim/v1",
+  "evidence_label": "synthetic fixture evidence",
+  "page": "booking.html",
+  "policy": "service-policy.md",
+  "reviews": [
+    {
+      "claim_id": "tire-inspection",
+      "claim": "Every booked brake service includes a free tire inspection.",
+      "decision": "keep",
+      "policy_section": "Inspections",
+      "excerpt": "Every booked brake service includes a free tire inspection of tread depth, pressure and sidewalls.",
+      "owner": "Lead technician",
+      "reason": "The policy states the promise without extra conditions."
+    },
+    {
+      "claim_id": "pads-same-day",
+      "claim": "Book online and get your brake pads replaced the same day.",
+      "decision": "qualify",
+      "policy_section": "Turnaround",
+      "excerpt": "Standard brake pad replacements booked online are finished the same day when the pads for your vehicle are in stock.",
+      "omitted_condition": "when the pads for your vehicle are in stock",
+      "proposed_wording": "Book a standard brake pad replacement online and get it finished the same day when the pads for your vehicle are in stock.",
+      "owner": "Service manager",
+      "reason": "The page drops the pads-in-stock condition and the word 'standard'; a customer waiting on ordered pads would not get the vehicle back the same day."
+    },
+    {
+      "claim_id": "deposit-refund",
+      "claim": "Cancel any booking for a full refund of your deposit.",
+      "decision": "hold",
+      "policy_section": "Deposits and cancellations",
+      "excerpt": null,
+      "missing_evidence": "A written deposit and cancellation policy: whether a deposit is taken, the cancellation window, and whether the refund is full.",
+      "owner": "Shop owner",
+      "reason": "The policy has no Deposits and cancellations section, and its Payment section says payment is taken at collection, so nothing supports a deposit refund promise."
+    }
+  ]
+}
