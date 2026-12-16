@@ -2,6 +2,10 @@
 
 All notable changes, newest first. Versions follow [semantic versioning](https://semver.org/); the public interface and how it may change are in [docs/API.md](docs/API.md#stability).
 
+## [1.1.2] - 2026-12-16
+No pattern changes, so detection results are the same as 1.1.1 and there is nothing to offer Crossvet.
+- **Measured:** [Jev on fresh BIPIA emails](docs/bench/2026-12-11-jev-fresh/) caught 84 of 100 injections at 0.3 and 82 at 0.5. Both thresholds flagged 0 of 7 clean emails. No clean web pages were tested.
+
 ## [1.1.1] - 2026-12-15
 No pattern changes, so detection results are the same as 1.1.0 and there is nothing to offer Crossvet.
 - **Fixed: `--via firecrawl` works with current Firecrawl.** Firecrawl removed its `/v1` API (it answers `ENDPOINT_REMOVED`; seen on a self-hosted server from 2026-12-10), so PageVet's Firecrawl source failed on every page. It now posts the same request to `/v2/scrape` (`src/pagevet/sources.py`); the test pins the `/v2` URL. No pattern or detection change.

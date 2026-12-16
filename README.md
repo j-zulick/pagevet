@@ -10,7 +10,7 @@
 **Open the offline explorer first.** It is one self-contained page built from the committed study data; after `uv sync` it needs no network ([how it works](docs/EXPLORER.md)):
 
 ```bash
-git clone --branch v1.1.1 --depth 1 https://github.com/j-zulick/pagevet.git
+git clone --branch v1.1.2 --depth 1 https://github.com/j-zulick/pagevet.git
 cd pagevet
 uv sync --frozen
 uv run --frozen pagevet-study explore --out site/
@@ -40,10 +40,10 @@ PageVet audits pages for it and reports which of twenty AI crawlers a page lets 
 
 The Python package requires Python 3.11 or later. [CLI CI](.github/workflows/ci.yml) tests Python 3.11 and 3.13. The published `v0.5.0` container builds and runs on [`python:3.15-slim`](https://github.com/j-zulick/pagevet/blob/v0.5.0/Dockerfile).
 
-With [uv](https://docs.astral.sh/uv/) installed, run the example shipped with PageVet 1.1.1:
+With [uv](https://docs.astral.sh/uv/) installed, run the example shipped with PageVet 1.1.2:
 
 ```bash
-git clone --branch v1.1.1 --depth 1 https://github.com/j-zulick/pagevet.git
+git clone --branch v1.1.2 --depth 1 https://github.com/j-zulick/pagevet.git
 cd pagevet
 uv sync --frozen
 uv run --frozen pagevet tests/fixtures/sample.html
@@ -51,7 +51,7 @@ uv run --frozen pagevet tests/fixtures/sample.html
 
 The scan runs offline after setup. The sample deliberately contains findings, so exit code **1** means it worked. Each finding shows its severity and where to look in the page. For a page you control, run `uv run pagevet-access https://example.com/pricing` with your URL to compare crawler access.
 
-To browse the study offline, download and open [explore.html from the release](https://github.com/j-zulick/pagevet/releases/download/v1.1.1/explore.html). The [usage guide](docs/USAGE.md) covers standalone installation, scanning options, reports and exit codes.
+To browse the study offline, download and open [explore.html from the release](https://github.com/j-zulick/pagevet/releases/download/v1.1.2/explore.html). The [usage guide](docs/USAGE.md) covers standalone installation, scanning options, reports and exit codes.
 
 ## What it checks
 PageVet reads each channel a page offers and rates what it finds by whether a reader can see it:
@@ -71,6 +71,7 @@ Each result has its data, script and date in [`docs/bench/`](docs/bench/); `uv r
 - **Real pages:** six field studies of the pages behind shopping, software and marketing searches found no deliberate hidden instructions on any of 273 pages read, but 14–43% of readable pages refuse at least one AI crawler ([table](docs/bench/FIELD-STUDIES.md)). On marketing blogs, two sites pre-fill an AI share button with a sales brief written as the reader's question ([case study](docs/CASE-STUDIES.md)).
 - **False alarms:** none at medium or high on 193 homepages, 181 fresh article and forum pages, and 368 pages in twelve languages; 1 medium and 2 low on 1,052 re-fetched pages ([details](docs/bench/2026-11-25-false-alarms/)).
 - **BIPIA** (Microsoft's indirect-injection benchmark): 29 of 75 distinct attacks caught, 0 of 50 clean emails flagged ([details](docs/bench/2026-11-19-bipia/)).
+- **Jev on fresh BIPIA emails** caught 84 of 100 injections at 0.3 and 82 at 0.5. Neither threshold flagged any of the seven clean emails, too few to estimate a false-alarm rate ([December 11 run](docs/bench/2026-12-11-jev-fresh/)).
 - **Evasion:** look-alike letters, invisible characters, letter spacing, ROT13, reversed text and short split fragments are caught; reworded instructions are not, and new phrasings in other languages mostly are not ([evasion report](docs/EVASION.md)).
 - **Patterns against a model:** ProtectAI's open classifier catches more reworded attacks but flags 31 of 50 clean emails and 147 of 1,052 ordinary pages, where the patterns flag 0 and 3 ([head-to-head](docs/bench/2026-11-25-head-to-head/)). That is why a model is only an optional second opinion here.
 - **As an agent guard** (AgentDojo): no false alarms on 339 clean tool outputs, but only one of six published attack styles recognized ([details](docs/bench/2026-11-25-agentdojo-guard/)).
