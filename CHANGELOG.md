@@ -2,6 +2,11 @@
 
 All notable changes, newest first. Versions follow [semantic versioning](https://semver.org/); the public interface and how it may change are in [docs/API.md](docs/API.md#stability).
 
+## [1.1.1] - 2026-12-15
+No pattern changes, so detection results are the same as 1.1.0 and there is nothing to offer Crossvet.
+- **Fixed: `--via firecrawl` works with current Firecrawl.** Firecrawl removed its `/v1` API (it answers `ENDPOINT_REMOVED`; seen on a self-hosted server from 2026-12-10), so PageVet's Firecrawl source failed on every page. It now posts the same request to `/v2/scrape` (`src/pagevet/sources.py`); the test pins the `/v2` URL. No pattern or detection change.
+- **CI:** Python 3.14 and 3.15 added to the test matrix (3.11, 3.13, 3.14, 3.15) and to the classifiers. `pydantic-evals` (used by the bench, not by scans) moves to 2.81.0 in `uv.lock`.
+
 ## [1.1.0] - 2026-12-10
 No pattern changes, so detection results are the same as 1.0.5 and there is nothing to offer Crossvet. Jev stays an optional second opinion (`--second-opinion jev`), and its threshold default stays 0.5.
 - **Added: `PAGEVET_JEV_THRESHOLD` sets the Jev second opinion's threshold.** Jev's probability at or above it counts as flagged, for `--second-opinion jev` and `pagevet-bench --detector jev`. The default stays 0.5, so nothing changes unless it is set. A value outside 0 to 1, or not a number, is refused with an error that names the setting: `pagevet-bench` stops with a usage error, and a scan skips the Jev opinion and says why. `JevDetector(threshold=...)` still wins when given and is checked the same way: a value that is not a number from 0 to 1, a non-numeric string included, raises a `ValueError` that names the threshold. Documented in `docs/USAGE.md` and `.env.example`.
