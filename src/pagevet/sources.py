@@ -7,7 +7,7 @@
 Plain HTTP is the default and needs nothing. The other two use services you run yourself, set by
 environment variables (never command-line arguments, so tokens stay out of shell history):
 
-    PAGEVET_FIRECRAWL_URL, PAGEVET_FIRECRAWL_KEY     a Firecrawl instance (API v1: POST /v1/scrape)
+    PAGEVET_FIRECRAWL_URL, PAGEVET_FIRECRAWL_KEY     a Firecrawl instance (API v2: POST /v2/scrape; Firecrawl removed /v1)
     PAGEVET_CRAWL_URL, PAGEVET_CRAWL_TOKEN           a crawlee-server instance (POST /v1/crawl)
     PAGEVET_SERPVET_URL, PAGEVET_SERPVET_TOKEN       a SerpVet gateway (POST /v1/call, tool read_page)
 
@@ -67,7 +67,7 @@ def firecrawl_fetcher(post: Post = _post) -> Callable[[str], str]:
     headers = {"authorization": f"Bearer {key}"} if key else {}
 
     def fetch(url: str) -> str:
-        out = post(f"{base}/v1/scrape", headers, {"url": _http_url(url), "formats": ["rawHtml"]})
+        out = post(f"{base}/v2/scrape", headers, {"url": _http_url(url), "formats": ["rawHtml"]})
         html = (out.get("data") or {}).get("rawHtml")
         if not out.get("success", True) or not isinstance(html, str):
             raise SourceError("Firecrawl returned no rawHtml for this page")

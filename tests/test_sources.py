@@ -23,7 +23,7 @@ def test_firecrawl_fetcher_requests_raw_html(monkeypatch):
         return {"success": True, "data": {"rawHtml": HIDDEN}}
 
     assert sources.firecrawl_fetcher(post)("https://a.example/") == HIDDEN
-    assert calls == [("http://fc.internal:3002/v1/scrape", {"authorization": "Bearer k"}, {"url": "https://a.example/", "formats": ["rawHtml"]})]
+    assert calls == [("http://fc.internal:3002/v2/scrape", {"authorization": "Bearer k"}, {"url": "https://a.example/", "formats": ["rawHtml"]})]
     with pytest.raises(sources.SourceError):
         sources.firecrawl_fetcher(lambda u, h, b: {"success": False})("https://a.example/")
     with pytest.raises(ValueError):

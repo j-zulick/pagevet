@@ -1,6 +1,6 @@
 [project]
 name = "pagevet"
-version = "1.1.0"
+version = "1.1.1"
 description = "Find text in web pages aimed at AI models (indirect prompt injection), and check which AI crawlers may read them. Severity, advice and SARIF output."
 readme = "README.md"
 license = "MIT"
@@ -15,6 +15,8 @@ classifiers = [
     "Programming Language :: Python :: 3.11",
     "Programming Language :: Python :: 3.12",
     "Programming Language :: Python :: 3.13",
+    "Programming Language :: Python :: 3.14",
+    "Programming Language :: Python :: 3.15",
     "Topic :: Security",
     "Topic :: Internet :: WWW/HTTP :: Indexing/Search",
 ]
@@ -56,7 +58,7 @@ dev = [
     "ruff>=0.8",
     "jsonschema>=4",
     "pypdf>=5",
-    "pydantic-evals>=2.75.0",
+    "pydantic-evals>=2.81.0",
 ]
 # Only for tests/test_explore_browser.py: drives an installed Chrome; never a runtime dependency.
 browser = ["playwright>=1.48"]
