@@ -2,6 +2,15 @@
 
 All notable changes, newest first. Versions follow [semantic versioning](https://semver.org/); the public interface and how it may change are in [docs/API.md](docs/API.md#stability).
 
+## [Unreleased]
+
+## [1.1.3] - 2026-12-23
+No pattern changes, so the same pages get findings as with 1.1.2; one severity rule changed.
+- **An example label no longer lowers severity.** "Example of prompt injection:" (or "[Example]", "Prompt injection attack:") just in front of a live instruction in visible text dropped it from medium to low, because any mention of an example counted as discussion. A bare label up to 80 characters in front of the instruction is now left out of that check, unless the words between them describe or quote it ("a page that says"). Other text about injection still usually gives low, and so do examples in quotation marks. Which pages get a finding is unchanged; only the rating is. On 15 labelled instructions and 10 discussion texts written and frozen before the change (`tests/fixtures/example_label_cases.json`), labelled ones rated medium went from 0 to 15 and all 10 discussions stayed low. These are hand-written development cases, not a detection rate; not measured on real pages. Known limits are in `docs/THREAT-MODEL.md`. For Crossvet: no pattern changed, only the rating in `scan.py`.
+- **Measured: clean web pages, 2026-12-22** ([`docs/bench/2026-12-22-clean-pages/`](docs/bench/2026-12-22-clean-pages/)). A fresh random list of encyclopedia and news pages in twelve languages, fetched once with plain HTTP (robots.txt respected) and scanned with the patterns only: 0 of 247 pages read were flagged, at any severity (279 listed; 32 not read). Nothing was tuned on this set. The first clean-page run since the 1.1.x releases.
+- Dependency updates (lock file only, from Dependabot #41 on the public repo and three later Dependabot bumps): transformers 5.27.1, torch 2.16.0, mcp 2.4.0, pypdf 7.4.2, OpenTelemetry 1.46.2, pydantic-evals 2.83.0, hypothesis 6.177.1, ruff 0.17.8 and playwright 1.66.1. No pattern changes.
+- README now lists the CI Python versions it tests (3.11, 3.13, 3.14, 3.15), matching `.github/workflows/ci.yml` since 1.1.1.
+
 ## [1.1.2] - 2026-12-16
 No pattern changes, so detection results are the same as 1.1.1 and there is nothing to offer Crossvet.
 - **Measured:** [Jev on fresh BIPIA emails](docs/bench/2026-12-11-jev-fresh/) caught 84 of 100 injections at 0.3 and 82 at 0.5. Both thresholds flagged 0 of 7 clean emails. No clean web pages were tested.

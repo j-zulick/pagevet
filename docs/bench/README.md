@@ -43,6 +43,7 @@ Every folder here holds one dated run: its data, the script or command that prod
 | [`2026-12-04-live`](2026-12-04-live/) | The `llm` second opinion on Gemini, rerun on 1.0.4 with per-case results |
 | [`2026-12-09-jev-threshold-offline`](2026-12-09-jev-threshold-offline/) | Offline: the Jev threshold on the 2026-12-03 run's recorded probabilities |
 | [`2026-12-11-jev-fresh`](2026-12-11-jev-fresh/) | Live check of the Jev second opinion at 0.3 and 0.5 on fresh BIPIA emails |
+| [`2026-12-22-clean-pages`](2026-12-22-clean-pages/) | False-alarm check: a fresh random list of encyclopedia and news pages in twelve languages, patterns only |
 
 Also here:
 
