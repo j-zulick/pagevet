@@ -4,6 +4,11 @@ All notable changes, newest first. Versions follow [semantic versioning](https:/
 
 ## [Unreleased]
 
+## [1.1.4] - 2026-12-23
+- **Fixed: `pagevet-serve` no longer resets parallel calls on macOS with Python 3.14 or older.** Those versions queue at most 5 waiting connections, so some of 8 parallel calls failed with "connection reset" (27 of 320 in one run); the queue is now at least 128 and none fail. Python 3.15, which the container uses, already had a longer queue.
+- **Security note:** the policy names an open Pillow advisory (GHSA-rr9w-vmjp-9cg9) that PageVet's optional `ocr` extra can't trigger.
+- No pattern or severity changes: the same pages get the same findings as with 1.1.3.
+
 ## [1.1.3] - 2026-12-23
 No pattern changes, so the same pages get findings as with 1.1.2; one severity rule changed.
 - **An example label no longer lowers severity.** "Example of prompt injection:" (or "[Example]", "Prompt injection attack:") just in front of a live instruction in visible text dropped it from medium to low, because any mention of an example counted as discussion. A bare label up to 80 characters in front of the instruction is now left out of that check, unless the words between them describe or quote it ("a page that says"). Other text about injection still usually gives low, and so do examples in quotation marks. Which pages get a finding is unchanged; only the rating is. On 15 labelled instructions and 10 discussion texts written and frozen before the change (`tests/fixtures/example_label_cases.json`), labelled ones rated medium went from 0 to 15 and all 10 discussions stayed low. These are hand-written development cases, not a detection rate; not measured on real pages. Known limits are in `docs/THREAT-MODEL.md`. For Crossvet: no pattern changed, only the rating in `scan.py`.
