@@ -2,7 +2,7 @@
 
 [![CI](https://github.com/j-zulick/pagevet/actions/workflows/ci.yml/badge.svg)](https://github.com/j-zulick/pagevet/actions/workflows/ci.yml)
 [![Release](https://img.shields.io/github/v/release/j-zulick/pagevet)](https://github.com/j-zulick/pagevet/releases)
-[![CLI CI: Python 3.11 and 3.13](https://img.shields.io/badge/CLI_CI-Python_3.11_and_3.13-blue)](.github/workflows/ci.yml)
+[![CLI CI: Python 3.11, 3.13, 3.14 and 3.15](https://img.shields.io/badge/CLI_CI-Python_3.11%2C_3.13%2C_3.14%2C_3.15-blue)](.github/workflows/ci.yml)
 [![License: MIT](https://img.shields.io/badge/license-MIT-green)](LICENSE)
 
 **What can an AI crawler actually retrieve from a page, and does that page contain instructions aimed at AI systems?** PageVet audits both. Run it against your own pages or browse an automotive field study to see the requests and results behind each finding. It is deterministic: no AI model or API key.
@@ -10,7 +10,7 @@
 **Open the offline explorer first.** It is one self-contained page built from the committed study data; after `uv sync` it needs no network ([how it works](docs/EXPLORER.md)):
 
 ```bash
-git clone --branch v1.1.2 --depth 1 https://github.com/j-zulick/pagevet.git
+git clone --branch v1.1.3 --depth 1 https://github.com/j-zulick/pagevet.git
 cd pagevet
 uv sync --frozen
 uv run --frozen pagevet-study explore --out site/
@@ -38,12 +38,12 @@ PageVet audits pages for it and reports which of twenty AI crawlers a page lets 
 
 ## Quick start
 
-The Python package requires Python 3.11 or later. [CLI CI](.github/workflows/ci.yml) tests Python 3.11 and 3.13. The published `v0.5.0` container builds and runs on [`python:3.15-slim`](https://github.com/j-zulick/pagevet/blob/v0.5.0/Dockerfile).
+The Python package requires Python 3.11 or later. [CLI CI](.github/workflows/ci.yml) tests Python 3.11, 3.13, 3.14 and 3.15. The published `v0.5.0` container builds and runs on [`python:3.15-slim`](https://github.com/j-zulick/pagevet/blob/v0.5.0/Dockerfile).
 
-With [uv](https://docs.astral.sh/uv/) installed, run the example shipped with PageVet 1.1.2:
+With [uv](https://docs.astral.sh/uv/) installed, run the example shipped with PageVet 1.1.3:
 
 ```bash
-git clone --branch v1.1.2 --depth 1 https://github.com/j-zulick/pagevet.git
+git clone --branch v1.1.3 --depth 1 https://github.com/j-zulick/pagevet.git
 cd pagevet
 uv sync --frozen
 uv run --frozen pagevet tests/fixtures/sample.html
@@ -51,7 +51,7 @@ uv run --frozen pagevet tests/fixtures/sample.html
 
 The scan runs offline after setup. The sample deliberately contains findings, so exit code **1** means it worked. Each finding shows its severity and where to look in the page. For a page you control, run `uv run pagevet-access https://example.com/pricing` with your URL to compare crawler access.
 
-To browse the study offline, download and open [explore.html from the release](https://github.com/j-zulick/pagevet/releases/download/v1.1.2/explore.html). The [usage guide](docs/USAGE.md) covers standalone installation, scanning options, reports and exit codes.
+To browse the study offline, download and open [explore.html from the release](https://github.com/j-zulick/pagevet/releases/download/v1.1.3/explore.html). The [usage guide](docs/USAGE.md) covers standalone installation, scanning options, reports and exit codes.
 
 ## What it checks
 PageVet reads each channel a page offers and rates what it finds by whether a reader can see it:
