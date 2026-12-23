@@ -9,5 +9,8 @@ In scope: anything that lets a scanned page, sitemap, stylesheet, PDF or MCP req
 - **A prompt injection PageVet misses, or a false alarm.** Detection is pattern matching and its limits are documented in the README and [docs/THREAT-MODEL.md](docs/THREAT-MODEL.md). Please report these with the **Missed injection or false alarm** issue form, so they become test cases.
 - The CLI fetching private addresses: the operator chooses the URL there, by design. The library and the MCP tool refuse them.
 
+## Known advisories in dependencies
+- **Pillow 13.0.0** ([GHSA-rr9w-vmjp-9cg9](https://github.com/advisories/GHSA-rr9w-vmjp-9cg9)): a crash in `ImageMath` integer division. No fixed version existed on 23 December 2026. Pillow is installed only with the optional `ocr` extra, through `rapidocr-onnxruntime` 1.4.4. Neither PageVet nor that package uses `ImageMath`, so a scanned image can't reach the affected code.
+
 ## Supported versions
 Only the latest release gets fixes.
