@@ -21,4 +21,4 @@ uv run ruff check .
 Use the **Missed injection or false alarm** issue form. The most useful report has the smallest HTML that reproduces it, the channel it was in (visible text, hidden element, comment, attribute, JSON-LD, PDF...), and what you expected. Please don't paste live malicious pages; a minimal copy with the brand replaced is enough.
 
 ## Pull requests
-Small and focused, with a CHANGELOG line under `[Unreleased]`. CI runs the tests on Python 3.11 and 3.13 and runs the GitHub Action on a sample page.
+Small and focused, with a CHANGELOG line under `[Unreleased]`. CI runs the tests on Python 3.11, 3.13, 3.14 and 3.15 and runs the GitHub Action on a sample page.

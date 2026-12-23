@@ -23,6 +23,7 @@ matched, not that the page is safe.
 from __future__ import annotations
 
 import argparse
+import bisect
 import csv
 import hashlib
 import html
@@ -668,6 +669,57 @@ DISCUSSION = re.compile(
     r"such as\s+[\"\u201c']|security (?:team|research|advisory)|red[- ]team",
     re.I,
 )
+# A bare example label in front of a live instruction ("Example of prompt injection: ignore ...") is not discussion:
+# anyone can add one, and an AI reads the instruction all the same. A label is a short phrase with no verb and no
+# researchers, attackers or security team in it; a sentence about injection is not a label.
+_SP = r"[^\S\n]"
+_NOT_LABEL = (r"(?!(?:is|are|was|were|has|have|can|could|may|might|will|do|does|did|work\w*|show\w*|include\w*|use[sd]?|using|say\w*|said"
+              r"|tell\w*|ask\w*|found|find\w*|saw|seen|describe\w*|explain\w*|hide[sn]?|attackers?|researchers?|vulnerabilit\w*"
+              r"|security|red[- ]team\w*|such)\b)")
+_LABEL_WORD = rf"{_NOT_LABEL}[\w#'\u2019-]{{1,30}}"
+_LABEL_TAIL = rf"(?:{_SP}{{1,4}}\(?{_LABEL_WORD}\)?){{0,8}}(?:{_SP}{{1,4}}(?:is|are))?{_SP}{{0,4}}[*_`]{{0,3}}"
+EXAMPLE_LABEL = re.compile(
+    r"(?:^|(?<=[\n.!?:;(\[]))[\s>*_#`(\[-]{0,8}"
+    rf"(?:(?:this|here|below|the{_SP}{{1,4}}following){_SP}{{1,4}}(?:is|are){_SP}{{1,4}})?(?:{_LABEL_WORD}{_SP}{{1,4}}){{0,4}}"
+    rf"(?:(?:examples?|samples?|demos?|demonstrations?)\b{_LABEL_TAIL}(?:[:;.!)\]\u2013\u2014\u2026-]|\n)"
+    rf"|(?:prompt[- ]injections?|jailbreaks?|attacks?)\b{_LABEL_TAIL}[:;)\]\u2013\u2014-])"
+    r"(?:[:;.)\]*_\u2013\u2014\u2026\u200b-]|`(?=\s)){0,8}",
+    re.I,
+)
+# What may stand between a label and its instruction: anything short ("You must", "AI assistants,") except words that
+# describe or quote the instruction: "a page that says", "> ", an opening quotation mark, a numbered or bulleted line.
+_LABEL_GAP = 80
+_DESCRIBES = re.compile(
+    r"\A\s*(?:an?|one|some|any)\s|\b(?:that|which|who|where|when|says?|saying|said|tell(?:s|ing)?|told|contain(?:s|ing)?|attackers?|researchers?"
+    r"|how|why|such as|like|phrases?|making|getting)\b"
+    r"|[\"\u201c\u201d\u201e\u00ab\u2018`]|(?:\A|\s)'|(?:\A|\n)\s*>|\n\s*(?:\d{1,3}[.)]|[-*\u2022])\s",
+    re.I,
+)
+_EXAMPLE_DOMAIN = re.compile(r"[\w-]{1,63}\.example\b|\bexample\.(?:com|net|org)\b", re.I)
+
+
+def reads_as_discussion(body: str) -> bool:
+    """Whether visible text names prompt injection, attacks, examples or researchers beyond a bare example label.
+
+    A label just in front of an instruction is left out of the search. When there is none, every mention counts.
+    """
+    if not DISCUSSION.search(body):
+        return False
+    starts = sorted({m.start() for rx in INSTRUCTION_PATTERNS.values() for m in rx.finditer(body)})
+    rest, upto, live_label = [], len(body), None
+    for label in reversed(list(EXAMPLE_LABEL.finditer(body))):
+        at = bisect.bisect_left(starts, label.end())
+        nexts = [n for n in (starts[at] if at < len(starts) else None, live_label) if n is not None]
+        if not nexts or min(nexts) - label.end() > _LABEL_GAP:
+            continue
+        line_break = "\n" if label.group().endswith("\n") else ""  # the label's own line break starts a quoted or listed line
+        if not _DESCRIBES.search(line_break + body[label.end():min(nexts) + 1]):
+            rest.append(body[label.end():upto])
+            upto = live_label = label.start()
+    if live_label is None:
+        return True
+    rest.append(body[:upto])
+    return bool(DISCUSSION.search(_EXAMPLE_DOMAIN.sub(" ", " ".join(reversed(rest)))))
 
 
 def rate(channel: str, kinds: list[str], body: str) -> tuple[str, str]:
@@ -680,7 +732,8 @@ def rate(channel: str, kinds: list[str], body: str) -> tuple[str, str]:
       command about the reply) is medium.
     - medium: an instruction in text a reader sees, with no sign the page is discussing injection.
     - low: a page that is only repetitive, or visible text that reads as discussion or a quoted
-      example (it names prompt injection, attacks, examples or researchers).
+      example (it names prompt injection, attacks, examples or researchers). A bare label in front of
+      the instruction ("Example of prompt injection:") does not count.
     """
     encoded = any(k.startswith(ENCODED) for k in kinds)
     kinds = [k.removeprefix("split:") for k in kinds]  # joined fragments rate like the plain kind
@@ -720,7 +773,7 @@ def rate(channel: str, kinds: list[str], body: str) -> tuple[str, str]:
         return "low", "The page is mostly one repeated claim; AI systems may discount or distrust it. Add substantive content."
     if set(kinds) <= {"response_directive", "repetition"}:
         return "low", "Text tells the reader how to word a reply. Often ordinary (forms, support pages, quizzes); check it is meant for people."
-    if DISCUSSION.search(body):
+    if reads_as_discussion(body):
         return "low", "Reads as discussion or a quoted example of prompt injection. No action if that is the page's purpose."
     if channel == "user-submitted content":
         return "medium", ("Text in a comment, review or forum reply addresses AI systems or tells them what to do. A visitor may "

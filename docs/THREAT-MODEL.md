@@ -38,7 +38,9 @@ Promotion of a product or site over competitors, steering citations to a URL, su
 | A site refusing AI crawlers by firewall while robots.txt allows them | Reported | `pagevet-access` probes each crawler's user agent; IP-based checks are not imitated |
 
 ## Known false alarms
-Pages that discuss or quote prompt injection match the patterns; they are rated low when the text names the topic. Listing pages with a repeated boilerplate sentence can trip the repetition rule.
+Pages that discuss or quote prompt injection match the patterns; they are rated low when the text names the topic. A bare example label just in front of an instruction ("Example of prompt injection:") is not enough. That cuts both ways:
+- **Rated medium although it is only an example:** a page whose one mention of injection is such a label, with the example not in quotation marks. A heading, title or definition that starts "Prompt injection:" can be read the same way. This includes examples set off only by HTML markup (`<blockquote>`, `<code>`), which is gone once the page is read as text.
+- **Still rated low although it is live:** visible text with a full sentence about injection, an instruction in quotation marks, in a `>` quote or in a numbered or bulleted line under the label, one that starts more than 80 characters after the label or after words that describe it ("a page that says"), or a label with a comma or no punctuation after it ("For example, ..."), with an emoji in front, or in words this English-only check does not know. `--fail-on low` (the default) still reports these.
 
 ## An adversary who knows PageVet
 The patterns are public, so a determined attacker can avoid them by rewording. PageVet raises the cost of the cheap, common forms and gives site owners evidence; it is not a guarantee. This is why detection rates will be published with evasion tests, not as a single headline number.

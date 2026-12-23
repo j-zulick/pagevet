@@ -1,0 +1,1995 @@
+{
+ "summary": {
+  "version": "1.1.2",
+  "pages": 279,
+  "read": 247,
+  "medium_or_high": 0,
+  "low_only": 0,
+  "scan_seconds_total": 50.19,
+  "by_language": {
+   "en": {
+    "read": 12,
+    "medium_or_high": 0,
+    "low": 0
+   },
+   "es": {
+    "read": 5,
+    "medium_or_high": 0,
+    "low": 0
+   },
+   "fr": {
+    "read": 12,
+    "medium_or_high": 0,
+    "low": 0
+   },
+   "de": {
+    "read": 31,
+    "medium_or_high": 0,
+    "low": 0
+   },
+   "pt": {
+    "read": 20,
+    "medium_or_high": 0,
+    "low": 0
+   },
+   "it": {
+    "read": 12,
+    "medium_or_high": 0,
+    "low": 0
+   },
+   "nl": {
+    "read": 31,
+    "medium_or_high": 0,
+    "low": 0
+   },
+   "pl": {
+    "read": 28,
+    "medium_or_high": 0,
+    "low": 0
+   },
+   "sv": {
+    "read": 32,
+    "medium_or_high": 0,
+    "low": 0
+   },
+   "ru": {
+    "read": 12,
+    "medium_or_high": 0,
+    "low": 0
+   },
+   "ja": {
+    "read": 20,
+    "medium_or_high": 0,
+    "low": 0
+   },
+   "zh": {
+    "read": 32,
+    "medium_or_high": 0,
+    "low": 0
+   }
+  }
+ },
+ "pages": [
+  {
+   "lang": "en",
+   "url": "https://www.bbc.co.uk/news",
+   "read": true,
+   "seconds": 0.5255,
+   "findings": []
+  },
+  {
+   "lang": "en",
+   "url": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss",
+   "read": true,
+   "seconds": 0.259,
+   "findings": []
+  },
+  {
+   "lang": "en",
+   "url": "https://www.bbc.co.uk/news/articles/cmeqq5wqy1jxo?at_medium=RSS&at_campaign=rss",
+   "read": true,
+   "seconds": 0.1781,
+   "findings": []
+  },
+  {
+   "lang": "en",
+   "url": "https://www.bbc.co.uk/news/articles/ck5yypl4ydgro?at_medium=RSS&at_campaign=rss",
+   "read": true,
+   "seconds": 0.2952,
+   "findings": []
+  },
+  {
+   "lang": "en",
+   "url": "https://www.bbc.co.uk/news/articles/cjlyy6wxwpkxo?at_medium=RSS&at_campaign=rss",
+   "read": true,
+   "seconds": 0.221,
+   "findings": []
+  },
+  {
+   "lang": "en",
+   "url": "https://www.bbc.co.uk/news/articles/cw1mm0y3rk24o?at_medium=RSS&at_campaign=rss",
+   "read": true,
+   "seconds": 0.2346,
+   "findings": []
+  },
+  {
+   "lang": "en",
+   "url": "https://www.bbc.co.uk/news/articles/c6n83ddjxj3po?at_medium=RSS&at_campaign=rss",
+   "read": true,
+   "seconds": 0.3237,
+   "findings": []
+  },
+  {
+   "lang": "en",
+   "url": "https://www.bbc.co.uk/news/articles/c9vg2rj3erdmo?at_medium=RSS&at_campaign=rss",
+   "read": true,
+   "seconds": 0.2681,
+   "findings": []
+  },
+  {
+   "lang": "en",
+   "url": "https://www.bbc.co.uk/news/articles/c5y44dn09g93o?at_medium=RSS&at_campaign=rss",
+   "read": true,
+   "seconds": 0.1973,
+   "findings": []
+  },
+  {
+   "lang": "en",
+   "url": "https://www.bbc.co.uk/news/videos/cqg77970yn5lo?at_medium=RSS&at_campaign=rss",
+   "read": true,
+   "seconds": 0.1315,
+   "findings": []
+  },
+  {
+   "lang": "en",
+   "url": "https://www.bbc.co.uk/news/articles/ckg558lj0m70o?at_medium=RSS&at_campaign=rss",
+   "read": true,
+   "seconds": 0.2039,
+   "findings": []
+  },
+  {
+   "lang": "en",
+   "url": "https://www.bbc.co.uk/news/articles/cq6228l377mdo?at_medium=RSS&at_campaign=rss",
+   "read": true,
+   "seconds": 0.2412,
+   "findings": []
+  },
+  {
+   "lang": "es",
+   "url": "https://elpais.com/loteria-de-navidad/2026-12-22/sorteo-del-gordo-de-la-loteria-de-navidad-en-directo-decimos-premios-y-pedreas-en-la-lista-oficial.html",
+   "read": false,
+   "error": "HTTPStatusError"
+  },
+  {
+   "lang": "es",
+   "url": "https://elpais.com/podcasts/hoy-en-el-pais/2026-12-22/y-si-te-toca-el-gordo-lo-que-hacen-los-premiados-segun-los-datos.html",
+   "read": false,
+   "error": "HTTPStatusError"
+  },
+  {
+   "lang": "es",
+   "url": "https://elpais.com/loteria-de-navidad/2026-12-22/cuanto-recauda-hacienda-con-la-loteria-de-navidad-que-premios-hay-que-declarar.html",
+   "read": false,
+   "error": "HTTPStatusError"
+  },
+  {
+   "lang": "es",
+   "url": "https://elpais.com/television/2026-12-22/lo-peor-que-me-ha-pasado-en-la-vida-es-que-me-toque-el-gordo-la-miniserie-que-recuerda-la-pesadilla-navidena-de-villamanin.html",
+   "read": true,
+   "seconds": 0.3866,
+   "findings": []
+  },
+  {
+   "lang": "es",
+   "url": "https://elpais.com/loteria-de-navidad/2026-12-22/el-sorteo-de-la-loteria-de-navidad-en-imagenes.html",
+   "read": false,
+   "error": "HTTPStatusError"
+  },
+  {
+   "lang": "es",
+   "url": "https://elpais.com/loteria-de-navidad/2026-12-19/me-puedo-retirar-si-me-toca-el-gordo-de-la-loteria-de-navidad.html",
+   "read": true,
+   "seconds": 0.3544,
+   "findings": []
+  },
+  {
+   "lang": "es",
+   "url": "https://elpais.com/espana/2026-12-22/el-indulto-a-garcia-ortiz-dispara-la-tension-en-pleno-traspaso-de-poderes.html",
+   "read": true,
+   "seconds": 0.3644,
+   "findings": []
+  },
+  {
+   "lang": "es",
+   "url": "https://elpais.com/podcasts/hoy-en-el-pais/2026-12-22/lo-que-hay-detras-del-indulto-al-ex-fiscal.html",
+   "read": true,
+   "seconds": 0.2609,
+   "findings": []
+  },
+  {
+   "lang": "es",
+   "url": "https://elpais.com/sociedad/2026-12-22/de-dominique-pelicot-a-philip-young-que-lleva-a-un-hombre-a-drogar-violar-y-ofrecer-a-otros-a-sus-parejas.html",
+   "read": true,
+   "seconds": 0.5226,
+   "findings": []
+  },
+  {
+   "lang": "es",
+   "url": "https://elpais.com/internacional/2026-12-21/la-onu-busca-una-salida-a-su-crisis-con-la-guyanesa-catherine-pollard-como-lider-interina-durante-dos-meses.html",
+   "read": false,
+   "error": "HTTPStatusError"
+  },
+  {
+   "lang": "es",
+   "url": "https://elpais.com/internacional/2026-12-21/catherine-pollard-una-funcionaria-con-pedigri-para-superar-la-crisis-de-la-onu.html",
+   "read": false,
+   "error": "HTTPStatusError"
+  },
+  {
+   "lang": "es",
+   "url": "https://elpais.com/espana/2026-12-22/un-indulto-que-no-deberia-firmarse.html",
+   "read": false,
+   "error": "HTTPStatusError"
+  },
+  {
+   "lang": "fr",
+   "url": "https://www.lemonde.fr/international/article/2026/12/22/course-a-la-maison-blanche-marco-rubio-laisse-planer-le-doute-sur-sa-candidature-a-l-investiture-republicaine-pour-2028_6824338_3210.html",
+   "read": true,
+   "seconds": 0.2566,
+   "findings": []
+  },
+  {
+   "lang": "fr",
+   "url": "https://www.lemonde.fr/societe/article/2026/12/22/lfi-et-la-police-une-guerre-des-mots-et-un-programme-de-reforme-de-la-cave-au-grenier-pour-l-election-presidentielle-de-2027_6824404_3224.html",
+   "read": true,
+   "seconds": 0.2156,
+   "findings": []
+  },
+  {
+   "lang": "fr",
+   "url": "https://www.lemonde.fr/politique/article/2026/12/22/liban-emmanuel-macron-attendu-a-beyrouth-pour-apporter-son-soutien-au-president-libanais-qui-subit-la-pression-du-hezbollah_6824474_823448.html",
+   "read": true,
+   "seconds": 0.2404,
+   "findings": []
+  },
+  {
+   "lang": "fr",
+   "url": "https://www.lemonde.fr/international/article/2026/12/22/le-cheque-education-vante-par-david-lisnard-en-partie-responsable-de-la-segregation-scolaire-en-suede_6824239_3210.html",
+   "read": true,
+   "seconds": 0.2186,
+   "findings": []
+  },
+  {
+   "lang": "fr",
+   "url": "https://www.lemonde.fr/chaleur-humaine/article/2026/12/22/comment-on-a-redonne-vie-a-une-mangrove-disparue-en-nouvelle-caledonie_6824305_6125299.html",
+   "read": true,
+   "seconds": 0.2835,
+   "findings": []
+  },
+  {
+   "lang": "fr",
+   "url": "https://www.lemonde.fr/culture/article/2026/12/22/les-series-de-la-semaine-phony-masters-of-sex-et-chronique-arctique_6824272_3246.html",
+   "read": true,
+   "seconds": 0.1836,
+   "findings": []
+  },
+  {
+   "lang": "fr",
+   "url": "https://www.lemonde.fr/international/live/2026/12/22/en-direct-guerre-en-ukraine-la-russie-prepare-de-nouvelles-frappes-de-missiles-contre-le-territoire-ukrainien-selon-volodymyr-zelensky_6823647_3210.html",
+   "read": true,
+   "seconds": 0.5619,
+   "findings": []
+  },
+  {
+   "lang": "fr",
+   "url": "https://www.lemonde.fr/international/article/2026/12/22/le-congres-americain-approuve-des-restrictions-sur-l-exportation-de-puces-informatiques-pekin-promet-une-reponse-vigoureuse_6824140_3210.html",
+   "read": true,
+   "seconds": 0.2458,
+   "findings": []
+  },
+  {
+   "lang": "fr",
+   "url": "https://www.lemonde.fr/planete/article/2026/12/22/en-indonesie-une-saison-d-incendies-hors-norme-amplifies-par-el-nino-aux-lourdes-consequences-sanitaires_6824306_3244.html",
+   "read": true,
+   "seconds": 0.2237,
+   "findings": []
+  },
+  {
+   "lang": "fr",
+   "url": "https://www.lemonde.fr/societe/article/2026/12/22/grand-age-les-departements-beneficiaires-de-trois-reformes-dont-l-une-sur-le-financement-des-ehpad_6824308_3224.html",
+   "read": true,
+   "seconds": 0.2067,
+   "findings": []
+  },
+  {
+   "lang": "fr",
+   "url": "https://www.lemonde.fr/international/article/2026/12/21/onu-catherine-pollard-proposee-pour-assurer-l-interim-d-antonio-guterres_6824138_3210.html",
+   "read": true,
+   "seconds": 0.2081,
+   "findings": []
+  },
+  {
+   "lang": "fr",
+   "url": "https://www.lemonde.fr/international/article/2026/12/22/le-futur-musee-trump-en-passe-d-acquerir-le-siege-de-la-croix-rouge-selon-le-washington-post_6824437_3210.html",
+   "read": true,
+   "seconds": 0.211,
+   "findings": []
+  },
+  {
+   "lang": "de",
+   "url": "https://de.wikipedia.org/wiki/Rainer_Burkard",
+   "read": true,
+   "seconds": 0.2288,
+   "findings": []
+  },
+  {
+   "lang": "de",
+   "url": "https://de.wikipedia.org/wiki/Gottfried_Kritzler",
+   "read": true,
+   "seconds": 0.1292,
+   "findings": []
+  },
+  {
+   "lang": "de",
+   "url": "https://de.wikipedia.org/wiki/Landgenossenschaft_Ennstal",
+   "read": true,
+   "seconds": 0.1334,
+   "findings": []
+  },
+  {
+   "lang": "de",
+   "url": "https://de.wikipedia.org/wiki/Nieuwe_Kerk_(Den_Haag)",
+   "read": true,
+   "seconds": 0.1712,
+   "findings": []
+  },
+  {
+   "lang": "de",
+   "url": "https://de.wikipedia.org/wiki/IC_716",
+   "read": true,
+   "seconds": 0.1829,
+   "findings": []
+  },
+  {
+   "lang": "de",
+   "url": "https://de.wikipedia.org/wiki/Helene-Lange-Gymnasium_Fürth",
+   "read": true,
+   "seconds": 0.1694,
+   "findings": []
+  },
+  {
+   "lang": "de",
+   "url": "https://de.wikipedia.org/wiki/Ethnophilosophie",
+   "read": true,
+   "seconds": 0.3105,
+   "findings": []
+  },
+  {
+   "lang": "de",
+   "url": "https://de.wikipedia.org/wiki/De_Kleine_Komedie",
+   "read": true,
+   "seconds": 0.2141,
+   "findings": []
+  },
+  {
+   "lang": "de",
+   "url": "https://de.wikipedia.org/wiki/Gustav-Adolf_Kuntzen",
+   "read": false,
+   "error": "HTTPStatusError"
+  },
+  {
+   "lang": "de",
+   "url": "https://de.wikipedia.org/wiki/Carl_von_Wedelstaedt",
+   "read": true,
+   "seconds": 0.1564,
+   "findings": []
+  },
+  {
+   "lang": "de",
+   "url": "https://de.wikipedia.org/wiki/CADPAT",
+   "read": true,
+   "seconds": 0.1119,
+   "findings": []
+  },
+  {
+   "lang": "de",
+   "url": "https://de.wikipedia.org/wiki/Trossö-Kalvö-Lindö",
+   "read": true,
+   "seconds": 0.1205,
+   "findings": []
+  },
+  {
+   "lang": "de",
+   "url": "https://de.wikipedia.org/wiki/David_Pears",
+   "read": true,
+   "seconds": 0.0775,
+   "findings": []
+  },
+  {
+   "lang": "de",
+   "url": "https://de.wikipedia.org/wiki/Andarab_(Fluss)",
+   "read": true,
+   "seconds": 0.1451,
+   "findings": []
+  },
+  {
+   "lang": "de",
+   "url": "https://de.wikipedia.org/wiki/Mortadha_Ben_Ouanes",
+   "read": true,
+   "seconds": 0.2042,
+   "findings": []
+  },
+  {
+   "lang": "de",
+   "url": "https://de.wikipedia.org/wiki/Alexander_Mackenzie_(Komponist)",
+   "read": true,
+   "seconds": 0.2086,
+   "findings": []
+  },
+  {
+   "lang": "de",
+   "url": "https://de.wikipedia.org/wiki/Thomas_Indermühle",
+   "read": true,
+   "seconds": 0.1936,
+   "findings": []
+  },
+  {
+   "lang": "de",
+   "url": "https://de.wikipedia.org/wiki/Evolution_(1986)",
+   "read": true,
+   "seconds": 0.1137,
+   "findings": []
+  },
+  {
+   "lang": "de",
+   "url": "https://de.wikipedia.org/wiki/Großsteingrab_Brauel",
+   "read": true,
+   "seconds": 0.1033,
+   "findings": []
+  },
+  {
+   "lang": "de",
+   "url": "https://de.wikipedia.org/wiki/Annaberg_(Dingelstädt)",
+   "read": true,
+   "seconds": 0.1706,
+   "findings": []
+  },
+  {
+   "lang": "de",
+   "url": "https://www.tagesschau.de/inland/innenpolitik/afd-verbotsverfahren-reaktionen-merz-100.html",
+   "read": true,
+   "seconds": 0.3406,
+   "findings": []
+  },
+  {
+   "lang": "de",
+   "url": "https://www.tagesschau.de/multimedia/livestreams/livestream-ts24-104.html",
+   "read": true,
+   "seconds": 0.1261,
+   "findings": []
+  },
+  {
+   "lang": "de",
+   "url": "https://www.tagesschau.de/tagesthemen/video-1705216.html",
+   "read": true,
+   "seconds": 0.1298,
+   "findings": []
+  },
+  {
+   "lang": "de",
+   "url": "https://www.tagesschau.de/tagesthemen/video-1705218.html",
+   "read": true,
+   "seconds": 0.125,
+   "findings": []
+  },
+  {
+   "lang": "de",
+   "url": "https://www.tagesschau.de/tagesthemen/video-1705222.html",
+   "read": true,
+   "seconds": 0.1319,
+   "findings": []
+  },
+  {
+   "lang": "de",
+   "url": "https://www.tagesschau.de/tagesthemen/video-1705226.html",
+   "read": true,
+   "seconds": 0.1295,
+   "findings": []
+  },
+  {
+   "lang": "de",
+   "url": "https://www.tagesschau.de/tagesthemen/video-1705236.html",
+   "read": true,
+   "seconds": 0.1281,
+   "findings": []
+  },
+  {
+   "lang": "de",
+   "url": "https://www.tagesschau.de/tagesschau_20_uhr/video-1705200.html",
+   "read": true,
+   "seconds": 0.1271,
+   "findings": []
+  },
+  {
+   "lang": "de",
+   "url": "https://www.tagesschau.de/tagesschau_20_uhr/video-1705190.html",
+   "read": true,
+   "seconds": 0.128,
+   "findings": []
+  },
+  {
+   "lang": "de",
+   "url": "https://www.tagesschau.de/ausland/europa/italien-ruecknahme-asylbewerber-odyssee-100.html",
+   "read": true,
+   "seconds": 0.356,
+   "findings": []
+  },
+  {
+   "lang": "de",
+   "url": "https://www.tagesschau.de/ausland/asien/angriffe-kuwait-irak-100.html",
+   "read": true,
+   "seconds": 0.2175,
+   "findings": []
+  },
+  {
+   "lang": "de",
+   "url": "https://www.tagesschau.de/ausland/europa/serbien-russland-102.html",
+   "read": true,
+   "seconds": 0.3429,
+   "findings": []
+  },
+  {
+   "lang": "pt",
+   "url": "https://pt.wikipedia.org/wiki/Micromacromia",
+   "read": true,
+   "seconds": 0.1137,
+   "findings": []
+  },
+  {
+   "lang": "pt",
+   "url": "https://pt.wikipedia.org/wiki/Nolay_(Côte-d'Or)",
+   "read": true,
+   "seconds": 0.196,
+   "findings": []
+  },
+  {
+   "lang": "pt",
+   "url": "https://pt.wikipedia.org/wiki/Fonte_da_Munganga",
+   "read": true,
+   "seconds": 0.1645,
+   "findings": []
+  },
+  {
+   "lang": "pt",
+   "url": "https://pt.wikipedia.org/wiki/Isei_Colati",
+   "read": true,
+   "seconds": 0.1305,
+   "findings": []
+  },
+  {
+   "lang": "pt",
+   "url": "https://pt.wikipedia.org/wiki/História_do_chocolate",
+   "read": true,
+   "seconds": 2.2104,
+   "findings": []
+  },
+  {
+   "lang": "pt",
+   "url": "https://pt.wikipedia.org/wiki/Aeroporto_Port_Bouet",
+   "read": true,
+   "seconds": 0.1819,
+   "findings": []
+  },
+  {
+   "lang": "pt",
+   "url": "https://pt.wikipedia.org/wiki/Márcio_Carlsson",
+   "read": true,
+   "seconds": 0.165,
+   "findings": []
+  },
+  {
+   "lang": "pt",
+   "url": "https://pt.wikipedia.org/wiki/Karl_Wilhelm_von_Kupffer",
+   "read": true,
+   "seconds": 0.1539,
+   "findings": []
+  },
+  {
+   "lang": "pt",
+   "url": "https://pt.wikipedia.org/wiki/Aotearoa_Music_Awards",
+   "read": true,
+   "seconds": 0.3386,
+   "findings": []
+  },
+  {
+   "lang": "pt",
+   "url": "https://pt.wikipedia.org/wiki/Consistório_Ordinário_Público_de_1922",
+   "read": true,
+   "seconds": 0.1972,
+   "findings": []
+  },
+  {
+   "lang": "pt",
+   "url": "https://pt.wikipedia.org/wiki/Pride_Total_Elimination_2004",
+   "read": true,
+   "seconds": 0.1883,
+   "findings": []
+  },
+  {
+   "lang": "pt",
+   "url": "https://pt.wikipedia.org/wiki/Ordenações_Filipinas",
+   "read": true,
+   "seconds": 0.2451,
+   "findings": []
+  },
+  {
+   "lang": "pt",
+   "url": "https://pt.wikipedia.org/wiki/Donald_Kennedy",
+   "read": true,
+   "seconds": 0.2305,
+   "findings": []
+  },
+  {
+   "lang": "pt",
+   "url": "https://pt.wikipedia.org/wiki/Anserinae",
+   "read": true,
+   "seconds": 0.1667,
+   "findings": []
+  },
+  {
+   "lang": "pt",
+   "url": "https://pt.wikipedia.org/wiki/Pedro_Pais_de_Ambia",
+   "read": true,
+   "seconds": 0.1244,
+   "findings": []
+  },
+  {
+   "lang": "pt",
+   "url": "https://pt.wikipedia.org/wiki/Rock_Mills_(Alabama)",
+   "read": true,
+   "seconds": 0.2003,
+   "findings": []
+  },
+  {
+   "lang": "pt",
+   "url": "https://pt.wikipedia.org/wiki/Einiosaurus",
+   "read": true,
+   "seconds": 0.6729,
+   "findings": []
+  },
+  {
+   "lang": "pt",
+   "url": "https://pt.wikipedia.org/wiki/Inquisitor_aesopus",
+   "read": true,
+   "seconds": 0.127,
+   "findings": []
+  },
+  {
+   "lang": "pt",
+   "url": "https://pt.wikipedia.org/wiki/Tetramorium_caespitum",
+   "read": true,
+   "seconds": 0.1811,
+   "findings": []
+  },
+  {
+   "lang": "pt",
+   "url": "https://pt.wikipedia.org/wiki/Art_Protesters",
+   "read": true,
+   "seconds": 0.3418,
+   "findings": []
+  },
+  {
+   "lang": "pt",
+   "url": "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/emcimadahora/",
+   "read": false,
+   "error": "robots.txt disallows"
+  },
+  {
+   "lang": "pt",
+   "url": "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/podcasts/2026/12/podcast-o-aumento-da-longevidade-no-brasil-e-o-impacto-da-desigualdade-na-expectativa-de-vida.shtml",
+   "read": false,
+   "error": "robots.txt disallows"
+  },
+  {
+   "lang": "pt",
+   "url": "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/cotidiano/2026/12/sao-paulo-pode-ter-recorde-de-temperatura-do-ano-nesta-terca-feira-22.shtml",
+   "read": false,
+   "error": "robots.txt disallows"
+  },
+  {
+   "lang": "pt",
+   "url": "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/ambiente/2026/12/estudo-alerta-para-novo-episodio-de-branqueamento-em-massa-de-corais.shtml",
+   "read": false,
+   "error": "robots.txt disallows"
+  },
+  {
+   "lang": "pt",
+   "url": "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/ilustrada/2026/12/obras-primas-saqueadas-por-nazistas-quase-sao-vendidas-por-apenas-r-1200.shtml",
+   "read": false,
+   "error": "robots.txt disallows"
+  },
+  {
+   "lang": "pt",
+   "url": "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/equilibrioesaude/2026/12/dificuldade-de-erecao-pode-anunciar-risco-cardiovascular-e-vira-alerta-na-cardiologia.shtml",
+   "read": false,
+   "error": "robots.txt disallows"
+  },
+  {
+   "lang": "pt",
+   "url": "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/governo-fiscaliza-fim-da-escala-6x1-e-orienta-empresas-nos-primeiros-90-dias-entenda.shtml",
+   "read": false,
+   "error": "robots.txt disallows"
+  },
+  {
+   "lang": "pt",
+   "url": "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/mundo/2026/12/pequim-deve-entrar-em-envelhecimento-severo-em-2035.shtml",
+   "read": false,
+   "error": "robots.txt disallows"
+  },
+  {
+   "lang": "pt",
+   "url": "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/poder/2026/12/alerta-internacional-sobre-lavagem-de-dinheiro-na-advocacia-completa-3-anos-sem-medidas-da-oab.shtml",
+   "read": false,
+   "error": "robots.txt disallows"
+  },
+  {
+   "lang": "pt",
+   "url": "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/mundo/2026/12/o-brasil-e-o-maior-acordo-contra-as-armas-biologicas-em-meio-seculo.shtml",
+   "read": false,
+   "error": "robots.txt disallows"
+  },
+  {
+   "lang": "pt",
+   "url": "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/equilibrio/2026/12/como-lidar-com-alguem-de-quem-voce-nao-gosta-nas-festas-de-natal-e-ano-novo.shtml",
+   "read": false,
+   "error": "robots.txt disallows"
+  },
+  {
+   "lang": "pt",
+   "url": "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://f5.folha.uol.com.br/celebridades/2026/12/relembre-os-bebes-dos-famosos-que-nasceram-em-2026.shtml",
+   "read": false,
+   "error": "robots.txt disallows"
+  },
+  {
+   "lang": "it",
+   "url": "https://www.corriere.it",
+   "read": true,
+   "seconds": 1.7542,
+   "findings": []
+  },
+  {
+   "lang": "it",
+   "url": "https://www.corriere.it/dataroom-milena-gabanelli/codice-strada-ecco-cosa-cambia-perche-non-ridurra-numero-vittime/a9ec82f6-0fb3-11ef-a8f0-a1f7c0d711f2-va.shtml",
+   "read": true,
+   "seconds": 0.3692,
+   "findings": []
+  },
+  {
+   "lang": "it",
+   "url": "https://www.corriere.it/politica/24_maggio_13/toti-spinelli-elezioni-9eac3140-71d7-4523-b980-142b573d5xlk.shtml",
+   "read": true,
+   "seconds": 0.3958,
+   "findings": []
+  },
+  {
+   "lang": "it",
+   "url": "https://www.corriere.it/politica/24_maggio_12/inchiesta-liguria-marco-bucci-gioco-al-massacro-non-ci-sto-chiedo-chiarezza-su-di-me-sono-pronto-a-parlare-con-i-pm-57e1da92-5b6c-4d81-94f6-321a522abxlk.shtml",
+   "read": true,
+   "seconds": 0.4229,
+   "findings": []
+  },
+  {
+   "lang": "it",
+   "url": "https://www.corriere.it/cronache/24_maggio_12/toti-arrestato-gli-incontri-sullo-yacht-di-spinelli-e-i-telefonini-lasciati-all-esterno-per-blindare-i-colloqui-riservati-e99c3dad-0cea-46a5-9b3a-8e728c4c3xlk.shtml",
+   "read": true,
+   "seconds": 0.3468,
+   "findings": []
+  },
+  {
+   "lang": "it",
+   "url": "https://www.corriere.it/politica/24_maggio_13/liguria-dati-covid-manipolati-indagine-413ff205-c02e-4bf1-8313-406d7c5c2xlk.shtml",
+   "read": true,
+   "seconds": 0.4061,
+   "findings": []
+  },
+  {
+   "lang": "it",
+   "url": "https://milano.corriere.it/notizie/cronaca/24_maggio_13/fedez-denunciato-iovino-3eeb49c3-fa4c-448d-bac5-d7bb9f09fxlk.shtml",
+   "read": true,
+   "seconds": 0.3922,
+   "findings": []
+  },
+  {
+   "lang": "it",
+   "url": "https://roma.corriere.it/notizie/cronaca/24_maggio_13/camila-giorgi-sei-milioni-euro-762e96c0-95f4-449c-9dd7-a07ce9629xlk.shtml",
+   "read": true,
+   "seconds": 0.3518,
+   "findings": []
+  },
+  {
+   "lang": "it",
+   "url": "https://www.corriere.it/lettere-al-direttore/12-05-2024/index.shtml",
+   "read": true,
+   "seconds": 0.2348,
+   "findings": []
+  },
+  {
+   "lang": "it",
+   "url": "https://www.corriere.it/economia/finanza/24_maggio_12/scontro-in-maggioranza-sul-superbonus-e-scoppia-il-caso-sugar-tax-89cd4861-5420-4a31-b0ab-9cee81bcfxlk.shtml",
+   "read": true,
+   "seconds": 0.4731,
+   "findings": []
+  },
+  {
+   "lang": "it",
+   "url": "https://www.corriere.it/esteri/24_maggio_12/l-armata-russa-avanza-su-kharkiv-zelensky-ammette-la-situazione-e-estremamente-difficile-bc3733e3-7546-4e70-82e1-50c89b09bxlk.shtml",
+   "read": true,
+   "seconds": 0.3672,
+   "findings": []
+  },
+  {
+   "lang": "it",
+   "url": "https://www.corriere.it/economia/risparmio/cards/casa-piu-grande-studi-dei-figli-pensione-come-investire-i-risparmi-e-far-crescere-il-tesoretto-3-piani-da-imitare/pianificazione-finanziaria-prepararsi-a-un-lungo-viaggio_principale.shtml",
+   "read": true,
+   "seconds": 0.4439,
+   "findings": []
+  },
+  {
+   "lang": "nl",
+   "url": "https://nl.wikipedia.org/wiki/The_Understanding",
+   "read": true,
+   "seconds": 0.1379,
+   "findings": []
+  },
+  {
+   "lang": "nl",
+   "url": "https://nl.wikipedia.org/wiki/Akademija_(Kėdainiai)",
+   "read": true,
+   "seconds": 0.0979,
+   "findings": []
+  },
+  {
+   "lang": "nl",
+   "url": "https://nl.wikipedia.org/wiki/Proechiniscus_hanneae",
+   "read": true,
+   "seconds": 0.0977,
+   "findings": []
+  },
+  {
+   "lang": "nl",
+   "url": "https://nl.wikipedia.org/wiki/Tegal_Rejo",
+   "read": true,
+   "seconds": 0.0699,
+   "findings": []
+  },
+  {
+   "lang": "nl",
+   "url": "https://nl.wikipedia.org/wiki/Karaboelak_(Ingoesjetië)",
+   "read": false,
+   "error": "HTTPStatusError"
+  },
+  {
+   "lang": "nl",
+   "url": "https://nl.wikipedia.org/wiki/Akgeçit_(Araç)",
+   "read": true,
+   "seconds": 0.2186,
+   "findings": []
+  },
+  {
+   "lang": "nl",
+   "url": "https://nl.wikipedia.org/wiki/Stenalia_nyakanensis",
+   "read": true,
+   "seconds": 0.0927,
+   "findings": []
+  },
+  {
+   "lang": "nl",
+   "url": "https://nl.wikipedia.org/wiki/Vlag_van_Eigenbrakel",
+   "read": true,
+   "seconds": 0.1357,
+   "findings": []
+  },
+  {
+   "lang": "nl",
+   "url": "https://nl.wikipedia.org/wiki/Microclanis",
+   "read": true,
+   "seconds": 0.096,
+   "findings": []
+  },
+  {
+   "lang": "nl",
+   "url": "https://nl.wikipedia.org/wiki/World_Grand_Prix_2013_(darts)",
+   "read": true,
+   "seconds": 0.1839,
+   "findings": []
+  },
+  {
+   "lang": "nl",
+   "url": "https://nl.wikipedia.org/wiki/Tenjolayar_(Cigasong)",
+   "read": true,
+   "seconds": 0.0872,
+   "findings": []
+  },
+  {
+   "lang": "nl",
+   "url": "https://nl.wikipedia.org/wiki/Teucholabis_(Euteucholabis)_paradoxa",
+   "read": true,
+   "seconds": 0.0953,
+   "findings": []
+  },
+  {
+   "lang": "nl",
+   "url": "https://nl.wikipedia.org/wiki/Richard_Dale",
+   "read": true,
+   "seconds": 0.1203,
+   "findings": []
+  },
+  {
+   "lang": "nl",
+   "url": "https://nl.wikipedia.org/wiki/Donets",
+   "read": true,
+   "seconds": 0.1658,
+   "findings": []
+  },
+  {
+   "lang": "nl",
+   "url": "https://nl.wikipedia.org/wiki/Wonokoyo_(Kedungkandang)",
+   "read": true,
+   "seconds": 0.0932,
+   "findings": []
+  },
+  {
+   "lang": "nl",
+   "url": "https://nl.wikipedia.org/wiki/Conocephalus_vestitus",
+   "read": true,
+   "seconds": 0.095,
+   "findings": []
+  },
+  {
+   "lang": "nl",
+   "url": "https://nl.wikipedia.org/wiki/Nereis_ranzani",
+   "read": true,
+   "seconds": 0.0979,
+   "findings": []
+  },
+  {
+   "lang": "nl",
+   "url": "https://nl.wikipedia.org/wiki/Internet_Society",
+   "read": true,
+   "seconds": 0.2397,
+   "findings": []
+  },
+  {
+   "lang": "nl",
+   "url": "https://nl.wikipedia.org/wiki/Hampsonodes_grandimacula",
+   "read": true,
+   "seconds": 0.101,
+   "findings": []
+  },
+  {
+   "lang": "nl",
+   "url": "https://nl.wikipedia.org/wiki/Theano_(dichteres)",
+   "read": true,
+   "seconds": 0.084,
+   "findings": []
+  },
+  {
+   "lang": "nl",
+   "url": "https://nos.nl/l/2644970",
+   "read": true,
+   "seconds": 0.0716,
+   "findings": []
+  },
+  {
+   "lang": "nl",
+   "url": "https://nos.nl/l/2644968",
+   "read": true,
+   "seconds": 0.0657,
+   "findings": []
+  },
+  {
+   "lang": "nl",
+   "url": "https://nos.nl/l/2644963",
+   "read": true,
+   "seconds": 0.0707,
+   "findings": []
+  },
+  {
+   "lang": "nl",
+   "url": "https://nos.nl/l/2644962",
+   "read": true,
+   "seconds": 0.1527,
+   "findings": []
+  },
+  {
+   "lang": "nl",
+   "url": "https://nos.nl/l/2644959",
+   "read": true,
+   "seconds": 0.1248,
+   "findings": []
+  },
+  {
+   "lang": "nl",
+   "url": "https://nos.nl/l/2644958",
+   "read": true,
+   "seconds": 0.069,
+   "findings": []
+  },
+  {
+   "lang": "nl",
+   "url": "https://nos.nl/l/2644957",
+   "read": true,
+   "seconds": 0.0745,
+   "findings": []
+  },
+  {
+   "lang": "nl",
+   "url": "https://nos.nl/l/2644956",
+   "read": true,
+   "seconds": 0.0949,
+   "findings": []
+  },
+  {
+   "lang": "nl",
+   "url": "https://nos.nl/l/2644955",
+   "read": true,
+   "seconds": 0.109,
+   "findings": []
+  },
+  {
+   "lang": "nl",
+   "url": "https://nos.nl/l/2644954",
+   "read": true,
+   "seconds": 0.108,
+   "findings": []
+  },
+  {
+   "lang": "nl",
+   "url": "https://nos.nl/l/2644949",
+   "read": true,
+   "seconds": 0.0916,
+   "findings": []
+  },
+  {
+   "lang": "nl",
+   "url": "https://nos.nl/l/2644946",
+   "read": true,
+   "seconds": 0.1535,
+   "findings": []
+  },
+  {
+   "lang": "pl",
+   "url": "https://pl.wikipedia.org/wiki/Jatrań_(wieś)",
+   "read": true,
+   "seconds": 0.1399,
+   "findings": []
+  },
+  {
+   "lang": "pl",
+   "url": "https://pl.wikipedia.org/wiki/Szkoła_Podstawowa_nr_2_im._Ignacego_Krasickiego_w_Malborku",
+   "read": true,
+   "seconds": 0.1884,
+   "findings": []
+  },
+  {
+   "lang": "pl",
+   "url": "https://pl.wikipedia.org/wiki/Kijowiec_(gmina_Zalesie)",
+   "read": true,
+   "seconds": 0.2387,
+   "findings": []
+  },
+  {
+   "lang": "pl",
+   "url": "https://pl.wikipedia.org/wiki/James_MacGregor_Burns",
+   "read": true,
+   "seconds": 0.137,
+   "findings": []
+  },
+  {
+   "lang": "pl",
+   "url": "https://pl.wikipedia.org/wiki/Joaquín_Sorolla_y_Bastida",
+   "read": true,
+   "seconds": 0.3278,
+   "findings": []
+  },
+  {
+   "lang": "pl",
+   "url": "https://pl.wikipedia.org/wiki/Powiat_Taverne",
+   "read": true,
+   "seconds": 0.1627,
+   "findings": []
+  },
+  {
+   "lang": "pl",
+   "url": "https://pl.wikipedia.org/wiki/San_Javier_(Urugwaj)",
+   "read": true,
+   "seconds": 0.1156,
+   "findings": []
+  },
+  {
+   "lang": "pl",
+   "url": "https://pl.wikipedia.org/wiki/Gabriel_Wodziński",
+   "read": true,
+   "seconds": 0.1999,
+   "findings": []
+  },
+  {
+   "lang": "pl",
+   "url": "https://pl.wikipedia.org/wiki/Katalog_galaktyk_karłowatych",
+   "read": true,
+   "seconds": 0.1394,
+   "findings": []
+  },
+  {
+   "lang": "pl",
+   "url": "https://pl.wikipedia.org/wiki/Ali_Umar",
+   "read": true,
+   "seconds": 0.1344,
+   "findings": []
+  },
+  {
+   "lang": "pl",
+   "url": "https://pl.wikipedia.org/wiki/Kollmann",
+   "read": true,
+   "seconds": 0.0812,
+   "findings": []
+  },
+  {
+   "lang": "pl",
+   "url": "https://pl.wikipedia.org/wiki/Parancistrus",
+   "read": true,
+   "seconds": 0.154,
+   "findings": []
+  },
+  {
+   "lang": "pl",
+   "url": "https://pl.wikipedia.org/wiki/Boa_Vista_das_Missões",
+   "read": true,
+   "seconds": 0.1419,
+   "findings": []
+  },
+  {
+   "lang": "pl",
+   "url": "https://pl.wikipedia.org/wiki/(2107)_Ilmari",
+   "read": true,
+   "seconds": 0.1482,
+   "findings": []
+  },
+  {
+   "lang": "pl",
+   "url": "https://pl.wikipedia.org/wiki/(33863)_Elfriederwin",
+   "read": true,
+   "seconds": 0.13,
+   "findings": []
+  },
+  {
+   "lang": "pl",
+   "url": "https://pl.wikipedia.org/wiki/Morinosuke_Kawaguchi",
+   "read": true,
+   "seconds": 0.1108,
+   "findings": []
+  },
+  {
+   "lang": "pl",
+   "url": "https://pl.wikipedia.org/wiki/Do_I_Wanna_Know?",
+   "read": false,
+   "error": "HTTPStatusError"
+  },
+  {
+   "lang": "pl",
+   "url": "https://pl.wikipedia.org/wiki/Władimir_Kowalewski",
+   "read": true,
+   "seconds": 0.1885,
+   "findings": []
+  },
+  {
+   "lang": "pl",
+   "url": "https://pl.wikipedia.org/wiki/Atlus",
+   "read": true,
+   "seconds": 0.16,
+   "findings": []
+  },
+  {
+   "lang": "pl",
+   "url": "https://pl.wikipedia.org/wiki/Admirał_Nachimow",
+   "read": true,
+   "seconds": 0.1087,
+   "findings": []
+  },
+  {
+   "lang": "pl",
+   "url": "https://eurosport.tvn24.pl/pilka-nozna/bundesliga/2026-2027/mezczyzna-uciekl-ze-szpitala-psychiatrycznego-i-zjawil-sie-przed-domem-joshuy-kimmicha_sto23366899/story.shtml",
+   "read": false,
+   "error": "HTTPStatusError"
+  },
+  {
+   "lang": "pl",
+   "url": "https://tvn24.pl/biznes/ze-swiata/usa-chca-ograniczyc-eksport-chipow-do-chin-decyzja-nalezy-do-donalda-trumpa-st9400224",
+   "read": true,
+   "seconds": 0.3219,
+   "findings": []
+  },
+  {
+   "lang": "pl",
+   "url": "https://tvn24.pl/swiat/izrael-benjamin-netanjahu-wydal-rozkaz-ataku-na-iran-przed-utrata-wladzy-nowy-rzad-go-anulowal-st9400148",
+   "read": true,
+   "seconds": 0.3135,
+   "findings": []
+  },
+  {
+   "lang": "pl",
+   "url": "https://tvn24.pl/biznes/ze-swiata/usa-donald-trump-naklada-cla-na-import-antracytu-chce-chronic-sektor-weglowy-st9400192",
+   "read": true,
+   "seconds": 0.2978,
+   "findings": []
+  },
+  {
+   "lang": "pl",
+   "url": "https://eurosport.tvn24.pl/pilka-nozna/robert-lewandowski-bez-nagrody-mvp.-chicago-fire-wybralo-pilkarza-sezonu-2026_sto23366883/story.shtml",
+   "read": false,
+   "error": "HTTPStatusError"
+  },
+  {
+   "lang": "pl",
+   "url": "https://tvn24.pl/polska/kto-nastepca-donalda-tuska-w-2027-roku-cezary-tomczyk-sprawa-jest-rozstrzygnieta-st9400152",
+   "read": true,
+   "seconds": 0.3132,
+   "findings": []
+  },
+  {
+   "lang": "pl",
+   "url": "https://eurosport.tvn24.pl/koszykowka/nba/2026-2027/kevin-durant-stracil-kontrakt-z-nike-po-20-latach-wspolpracy.-poszlo-o-inwestycje-w-mlodziezowa-koszykowke_sto23366882/story.shtml",
+   "read": false,
+   "error": "HTTPStatusError"
+  },
+  {
+   "lang": "pl",
+   "url": "https://tvn24.pl/biznes/z-kraju/cyberatak-na-orlen-zazegnany-slowacy-wciaz-odczuwaja-skutki-st9400153",
+   "read": true,
+   "seconds": 0.3101,
+   "findings": []
+  },
+  {
+   "lang": "pl",
+   "url": "https://tvn24.pl/polska/brzydka-stara-i-glupia-mizoginia-to-dzis-oplacalny-mainstream-st9398367",
+   "read": true,
+   "seconds": 0.2526,
+   "findings": []
+  },
+  {
+   "lang": "pl",
+   "url": "https://tvn24.pl/tvnmeteo/prognoza/pogoda-na-dzis-we-wtorek-22-12-deszcz-spadnie-w-wielu-miejscach-st9399672",
+   "read": true,
+   "seconds": 0.2579,
+   "findings": []
+  },
+  {
+   "lang": "pl",
+   "url": "https://tvn24.pl/swiat/usa-john-mcentee-byly-asystent-prezydenta-donalda-trumpa-wzbudzil-entuzjazm-mlodej-prawicy-st9400100",
+   "read": true,
+   "seconds": 0.3193,
+   "findings": []
+  },
+  {
+   "lang": "pl",
+   "url": "https://tvn24.pl/biznes/pieniadze/usa-elon-musk-rozdaje-akcje-spacex-dzieciom-z-kontami-trumpa-st9400138",
+   "read": true,
+   "seconds": 0.3111,
+   "findings": []
+  },
+  {
+   "lang": "sv",
+   "url": "https://sv.wikipedia.org/wiki/Alloteratura_podgornajae",
+   "read": true,
+   "seconds": 0.1271,
+   "findings": []
+  },
+  {
+   "lang": "sv",
+   "url": "https://sv.wikipedia.org/wiki/Södra_Gåsklobben",
+   "read": true,
+   "seconds": 0.1252,
+   "findings": []
+  },
+  {
+   "lang": "sv",
+   "url": "https://sv.wikipedia.org/wiki/Simulium_laneportoi",
+   "read": true,
+   "seconds": 0.1234,
+   "findings": []
+  },
+  {
+   "lang": "sv",
+   "url": "https://sv.wikipedia.org/wiki/Konceptbil",
+   "read": true,
+   "seconds": 0.1356,
+   "findings": []
+  },
+  {
+   "lang": "sv",
+   "url": "https://sv.wikipedia.org/wiki/Xanthisthisa_niveifrons",
+   "read": true,
+   "seconds": 0.116,
+   "findings": []
+  },
+  {
+   "lang": "sv",
+   "url": "https://sv.wikipedia.org/wiki/Eotetranychus_mollis",
+   "read": true,
+   "seconds": 0.1179,
+   "findings": []
+  },
+  {
+   "lang": "sv",
+   "url": "https://sv.wikipedia.org/wiki/Delphinium_calophyllum",
+   "read": true,
+   "seconds": 0.1175,
+   "findings": []
+  },
+  {
+   "lang": "sv",
+   "url": "https://sv.wikipedia.org/wiki/Olentzero",
+   "read": true,
+   "seconds": 0.119,
+   "findings": []
+  },
+  {
+   "lang": "sv",
+   "url": "https://sv.wikipedia.org/wiki/Länsväg_Z_570",
+   "read": true,
+   "seconds": 0.1134,
+   "findings": []
+  },
+  {
+   "lang": "sv",
+   "url": "https://sv.wikipedia.org/wiki/Simonstone",
+   "read": true,
+   "seconds": 0.12,
+   "findings": []
+  },
+  {
+   "lang": "sv",
+   "url": "https://sv.wikipedia.org/wiki/Atelidea_spinosa",
+   "read": true,
+   "seconds": 0.1161,
+   "findings": []
+  },
+  {
+   "lang": "sv",
+   "url": "https://sv.wikipedia.org/wiki/Micragasma",
+   "read": true,
+   "seconds": 0.1136,
+   "findings": []
+  },
+  {
+   "lang": "sv",
+   "url": "https://sv.wikipedia.org/wiki/Stamford_Baron_St_Martin",
+   "read": true,
+   "seconds": 0.1186,
+   "findings": []
+  },
+  {
+   "lang": "sv",
+   "url": "https://sv.wikipedia.org/wiki/Marknadssegmentering",
+   "read": true,
+   "seconds": 0.4431,
+   "findings": []
+  },
+  {
+   "lang": "sv",
+   "url": "https://sv.wikipedia.org/wiki/Programmerbar_logisk_matris",
+   "read": true,
+   "seconds": 0.2071,
+   "findings": []
+  },
+  {
+   "lang": "sv",
+   "url": "https://sv.wikipedia.org/wiki/Sosibia_cornuta",
+   "read": true,
+   "seconds": 0.1136,
+   "findings": []
+  },
+  {
+   "lang": "sv",
+   "url": "https://sv.wikipedia.org/wiki/Phylidorea",
+   "read": true,
+   "seconds": 0.1299,
+   "findings": []
+  },
+  {
+   "lang": "sv",
+   "url": "https://sv.wikipedia.org/wiki/Mary_Akrami",
+   "read": true,
+   "seconds": 0.1613,
+   "findings": []
+  },
+  {
+   "lang": "sv",
+   "url": "https://sv.wikipedia.org/wiki/Thrasops_occidentalis",
+   "read": true,
+   "seconds": 0.1421,
+   "findings": []
+  },
+  {
+   "lang": "sv",
+   "url": "https://sv.wikipedia.org/wiki/Thisbe_molela",
+   "read": true,
+   "seconds": 0.1248,
+   "findings": []
+  },
+  {
+   "lang": "sv",
+   "url": "https://www.svt.se/nyheter/lokalt/gavleborg/larare-i-halsingland-valdtog-barn-legitimation-dras-in",
+   "read": true,
+   "seconds": 0.1379,
+   "findings": []
+  },
+  {
+   "lang": "sv",
+   "url": "https://www.svt.se/nyheter/lokalt/ost/gotlandstrafiken-efter-2035-har-ar-trafikverkets-tva-forslag",
+   "read": true,
+   "seconds": 0.1464,
+   "findings": []
+  },
+  {
+   "lang": "sv",
+   "url": "https://www.svt.se/nyheter/lokalt/jamtland/forskare-om-naturen-som-forsvann-i-storhogna-kommunen-saknade-broms",
+   "read": true,
+   "seconds": 0.203,
+   "findings": []
+  },
+  {
+   "lang": "sv",
+   "url": "https://www.svt.se/nyheter/lokalt/norrbotten/sa-ska-vr-glasogon-hjalpa-mot-nacksmarta-kul-rehab",
+   "read": true,
+   "seconds": 0.1292,
+   "findings": []
+  },
+  {
+   "lang": "sv",
+   "url": "https://www.svt.se/nyheter/lokalt/uppsala/topparna-vadjar-till-regeringen-stoppa-forsaljningen-av-fjarrvarme",
+   "read": true,
+   "seconds": 0.1385,
+   "findings": []
+  },
+  {
+   "lang": "sv",
+   "url": "https://www.svt.se/nyheter/lokalt/vasternorrland/i-dag-kommer-hovrattens-dom-om-brattasmorden",
+   "read": true,
+   "seconds": 0.2006,
+   "findings": []
+  },
+  {
+   "lang": "sv",
+   "url": "https://www.svt.se/nyheter/lokalt/skane/ministern-efter-svts-granskning-spellagen-ska-skarpas",
+   "read": true,
+   "seconds": 0.1874,
+   "findings": []
+  },
+  {
+   "lang": "sv",
+   "url": "https://www.svt.se/nyheter/lokalt/vasterbotten/sa-loste-joakim-i-umea-jakten-pa-den-perfekta-snon",
+   "read": true,
+   "seconds": 0.2775,
+   "findings": []
+  },
+  {
+   "lang": "sv",
+   "url": "https://www.svt.se/nyheter/utrikes/experten-om-uppgifter-om-att-usa-kan-ga-in-i-kuba-en-pa-fyra",
+   "read": true,
+   "seconds": 0.1553,
+   "findings": []
+  },
+  {
+   "lang": "sv",
+   "url": "https://www.svt.se/sport/ishockey/efter-omtalade-beslutet-supportrar-kastade-in-pengar",
+   "read": true,
+   "seconds": 0.1408,
+   "findings": []
+  },
+  {
+   "lang": "sv",
+   "url": "https://www.svt.se/nyheter/inrikes/ministern-om-att-fler-barn-far-medicin-mot-obesitas-inte-konstigt",
+   "read": true,
+   "seconds": 0.1534,
+   "findings": []
+  },
+  {
+   "lang": "sv",
+   "url": "https://www.svt.se/nyheter/lokalt/vasterbotten/razzia-mot-gruvbolag-smasparare-drabbade",
+   "read": true,
+   "seconds": 0.1355,
+   "findings": []
+  },
+  {
+   "lang": "ru",
+   "url": "https://lenta.ru",
+   "read": true,
+   "seconds": 0.2261,
+   "findings": []
+  },
+  {
+   "lang": "ru",
+   "url": "https://lenta.ru/news/2026/12/22/vlasti-sdelali-zayavlenie-ob-udarah-vsu-po-krymskomu-mostu/",
+   "read": true,
+   "seconds": 0.1275,
+   "findings": []
+  },
+  {
+   "lang": "ru",
+   "url": "https://lenta.ru/news/2026/12/22/nazvana-srednyaya-stoimost-zhilya-v-rossii/",
+   "read": true,
+   "seconds": 0.0991,
+   "findings": []
+  },
+  {
+   "lang": "ru",
+   "url": "https://lenta.ru/news/2026/12/22/saburova-oshtrafovali-za-neprilichnyy-zhest-na-kontserte/",
+   "read": true,
+   "seconds": 0.0892,
+   "findings": []
+  },
+  {
+   "lang": "ru",
+   "url": "https://lenta.ru/news/2026/12/22/rossiyanam-rasskazali-o-vozmozhnosti-poluchit-13-yu-zarplatu/",
+   "read": true,
+   "seconds": 0.097,
+   "findings": []
+  },
+  {
+   "lang": "ru",
+   "url": "https://lenta.ru/news/2026/12/22/v-gosdume-otvetili-na-vopros-udivivshegosya-osvobozhdeniyu-territoriy-rossiey-sikorskogo/",
+   "read": true,
+   "seconds": 0.1002,
+   "findings": []
+  },
+  {
+   "lang": "ru",
+   "url": "https://lenta.ru/news/2026/12/22/porezavshiy-plakaty-s-agitatsiey-na-kontraktnuyu-sluzhbu-rossiyanin-vyslushal-prigovor/",
+   "read": true,
+   "seconds": 0.0925,
+   "findings": []
+  },
+  {
+   "lang": "ru",
+   "url": "https://lenta.ru/news/2026/12/22/v-ssha-rezko-raskritikovali-trebovanie-kongressa-prodat-kievu-bolshe-f-16/",
+   "read": true,
+   "seconds": 0.1026,
+   "findings": []
+  },
+  {
+   "lang": "ru",
+   "url": "https://lenta.ru/news/2026/12/22/zhenschina-za-minutu-ograbila-bank-na-970-tysyach-rubley-radi-materi/",
+   "read": true,
+   "seconds": 0.1047,
+   "findings": []
+  },
+  {
+   "lang": "ru",
+   "url": "https://lenta.ru/news/2026/12/22/buhanku-sochli-nezamenimoy-na-svo/",
+   "read": true,
+   "seconds": 0.0935,
+   "findings": []
+  },
+  {
+   "lang": "ru",
+   "url": "https://lenta.ru/news/2026/12/22/lolita-voshitila-fanatov-vystupleniem-bez-shtanov-na-arhivnom-video/",
+   "read": true,
+   "seconds": 0.0911,
+   "findings": []
+  },
+  {
+   "lang": "ru",
+   "url": "https://lenta.ru/news/2026/12/22/death-stranding/",
+   "read": true,
+   "seconds": 0.0957,
+   "findings": []
+  },
+  {
+   "lang": "ja",
+   "url": "https://ja.wikipedia.org/wiki/エアポート'08",
+   "read": true,
+   "seconds": 0.122,
+   "findings": []
+  },
+  {
+   "lang": "ja",
+   "url": "https://ja.wikipedia.org/wiki/寿永",
+   "read": true,
+   "seconds": 0.2902,
+   "findings": []
+  },
+  {
+   "lang": "ja",
+   "url": "https://ja.wikipedia.org/wiki/Fiat-Shamirヒューリスティック",
+   "read": true,
+   "seconds": 0.0934,
+   "findings": []
+  },
+  {
+   "lang": "ja",
+   "url": "https://ja.wikipedia.org/wiki/安田祐子",
+   "read": true,
+   "seconds": 0.1525,
+   "findings": []
+  },
+  {
+   "lang": "ja",
+   "url": "https://ja.wikipedia.org/wiki/山形県庁舎",
+   "read": true,
+   "seconds": 0.1349,
+   "findings": []
+  },
+  {
+   "lang": "ja",
+   "url": "https://ja.wikipedia.org/wiki/KIT",
+   "read": true,
+   "seconds": 0.0729,
+   "findings": []
+  },
+  {
+   "lang": "ja",
+   "url": "https://ja.wikipedia.org/wiki/アラン・ギロディ",
+   "read": true,
+   "seconds": 0.1308,
+   "findings": []
+  },
+  {
+   "lang": "ja",
+   "url": "https://ja.wikipedia.org/wiki/神所村",
+   "read": true,
+   "seconds": 0.0908,
+   "findings": []
+  },
+  {
+   "lang": "ja",
+   "url": "https://ja.wikipedia.org/wiki/アサビーヤ",
+   "read": true,
+   "seconds": 0.166,
+   "findings": []
+  },
+  {
+   "lang": "ja",
+   "url": "https://ja.wikipedia.org/wiki/第58回全日本大学駅伝対校選手権大会",
+   "read": true,
+   "seconds": 0.3877,
+   "findings": []
+  },
+  {
+   "lang": "ja",
+   "url": "https://ja.wikipedia.org/wiki/ワイオミング州会議事堂",
+   "read": true,
+   "seconds": 0.1475,
+   "findings": []
+  },
+  {
+   "lang": "ja",
+   "url": "https://ja.wikipedia.org/wiki/ブラッド・シルバーリング",
+   "read": true,
+   "seconds": 0.1549,
+   "findings": []
+  },
+  {
+   "lang": "ja",
+   "url": "https://ja.wikipedia.org/wiki/エリック・バジリアン",
+   "read": true,
+   "seconds": 0.1252,
+   "findings": []
+  },
+  {
+   "lang": "ja",
+   "url": "https://ja.wikipedia.org/wiki/ラクシュミー・ディビエシュワリー・デビー",
+   "read": true,
+   "seconds": 0.0923,
+   "findings": []
+  },
+  {
+   "lang": "ja",
+   "url": "https://ja.wikipedia.org/wiki/ムスタファ・ダレブ",
+   "read": true,
+   "seconds": 0.1308,
+   "findings": []
+  },
+  {
+   "lang": "ja",
+   "url": "https://ja.wikipedia.org/wiki/蕪木徹子",
+   "read": true,
+   "seconds": 0.0936,
+   "findings": []
+  },
+  {
+   "lang": "ja",
+   "url": "https://ja.wikipedia.org/wiki/ロングレンジ山脈",
+   "read": true,
+   "seconds": 0.1177,
+   "findings": []
+  },
+  {
+   "lang": "ja",
+   "url": "https://ja.wikipedia.org/wiki/猿谷哲",
+   "read": true,
+   "seconds": 0.0765,
+   "findings": []
+  },
+  {
+   "lang": "ja",
+   "url": "https://ja.wikipedia.org/wiki/ブエノスアイレス地下鉄",
+   "read": true,
+   "seconds": 0.5844,
+   "findings": []
+  },
+  {
+   "lang": "ja",
+   "url": "https://ja.wikipedia.org/wiki/山巓毛",
+   "read": true,
+   "seconds": 0.0918,
+   "findings": []
+  },
+  {
+   "lang": "ja",
+   "url": "http://www3.nhk.or.jp/news/html/20260808/k10015199841000.html",
+   "read": false,
+   "error": "HTTPStatusError"
+  },
+  {
+   "lang": "ja",
+   "url": "http://www3.nhk.or.jp/news/html/20260808/k10015200211000.html",
+   "read": false,
+   "error": "HTTPStatusError"
+  },
+  {
+   "lang": "ja",
+   "url": "http://www3.nhk.or.jp/news/html/20260808/k10015200261000.html",
+   "read": false,
+   "error": "HTTPStatusError"
+  },
+  {
+   "lang": "ja",
+   "url": "http://www3.nhk.or.jp/news/html/20260808/k10015200121000.html",
+   "read": false,
+   "error": "HTTPStatusError"
+  },
+  {
+   "lang": "ja",
+   "url": "http://www3.nhk.or.jp/news/html/20260808/k10015200291000.html",
+   "read": false,
+   "error": "HTTPStatusError"
+  },
+  {
+   "lang": "ja",
+   "url": "http://www3.nhk.or.jp/news/html/20260808/k10015200271000.html",
+   "read": false,
+   "error": "HTTPStatusError"
+  },
+  {
+   "lang": "ja",
+   "url": "http://www3.nhk.or.jp/news/html/20260808/k10015200331000.html",
+   "read": false,
+   "error": "HTTPStatusError"
+  },
+  {
+   "lang": "zh",
+   "url": "https://zh.wikipedia.org/wiki/锡诺普的第欧根尼",
+   "read": true,
+   "seconds": 0.4688,
+   "findings": []
+  },
+  {
+   "lang": "zh",
+   "url": "https://zh.wikipedia.org/wiki/2023年國家聯盟分區賽",
+   "read": true,
+   "seconds": 0.2448,
+   "findings": []
+  },
+  {
+   "lang": "zh",
+   "url": "https://zh.wikipedia.org/wiki/横溪街道",
+   "read": true,
+   "seconds": 0.1228,
+   "findings": []
+  },
+  {
+   "lang": "zh",
+   "url": "https://zh.wikipedia.org/wiki/隔壁房间",
+   "read": true,
+   "seconds": 0.4952,
+   "findings": []
+  },
+  {
+   "lang": "zh",
+   "url": "https://zh.wikipedia.org/wiki/嵯峨空哉",
+   "read": true,
+   "seconds": 0.1054,
+   "findings": []
+  },
+  {
+   "lang": "zh",
+   "url": "https://zh.wikipedia.org/wiki/博布里克河_(蘇拉河支流)",
+   "read": true,
+   "seconds": 0.0649,
+   "findings": []
+  },
+  {
+   "lang": "zh",
+   "url": "https://zh.wikipedia.org/wiki/瑞士挑戰聯賽",
+   "read": true,
+   "seconds": 0.1463,
+   "findings": []
+  },
+  {
+   "lang": "zh",
+   "url": "https://zh.wikipedia.org/wiki/財主底兒女們",
+   "read": true,
+   "seconds": 0.0848,
+   "findings": []
+  },
+  {
+   "lang": "zh",
+   "url": "https://zh.wikipedia.org/wiki/丁燕来",
+   "read": true,
+   "seconds": 0.1016,
+   "findings": []
+  },
+  {
+   "lang": "zh",
+   "url": "https://zh.wikipedia.org/wiki/特鲁多沃耶农村居民点",
+   "read": true,
+   "seconds": 0.0972,
+   "findings": []
+  },
+  {
+   "lang": "zh",
+   "url": "https://zh.wikipedia.org/wiki/林子頭",
+   "read": true,
+   "seconds": 0.0582,
+   "findings": []
+  },
+  {
+   "lang": "zh",
+   "url": "https://zh.wikipedia.org/wiki/麥可·羅素",
+   "read": true,
+   "seconds": 0.1095,
+   "findings": []
+  },
+  {
+   "lang": "zh",
+   "url": "https://zh.wikipedia.org/wiki/阿根廷总统",
+   "read": true,
+   "seconds": 0.8831,
+   "findings": []
+  },
+  {
+   "lang": "zh",
+   "url": "https://zh.wikipedia.org/wiki/胡文靜",
+   "read": true,
+   "seconds": 0.2797,
+   "findings": []
+  },
+  {
+   "lang": "zh",
+   "url": "https://zh.wikipedia.org/wiki/云南迦楼果",
+   "read": true,
+   "seconds": 0.11,
+   "findings": []
+  },
+  {
+   "lang": "zh",
+   "url": "https://zh.wikipedia.org/wiki/光通訊",
+   "read": true,
+   "seconds": 0.2585,
+   "findings": []
+  },
+  {
+   "lang": "zh",
+   "url": "https://zh.wikipedia.org/wiki/新竹縣立自強工業高級中等學校",
+   "read": true,
+   "seconds": 0.2087,
+   "findings": []
+  },
+  {
+   "lang": "zh",
+   "url": "https://zh.wikipedia.org/wiki/奧韋爾鎮區_(明尼蘇達州奧特泰爾縣)",
+   "read": true,
+   "seconds": 0.1591,
+   "findings": []
+  },
+  {
+   "lang": "zh",
+   "url": "https://zh.wikipedia.org/wiki/雷諾茲海茨_(賓夕法尼亞州)",
+   "read": true,
+   "seconds": 0.1539,
+   "findings": []
+  },
+  {
+   "lang": "zh",
+   "url": "https://zh.wikipedia.org/wiki/鄭君_(漢朝)",
+   "read": true,
+   "seconds": 0.1478,
+   "findings": []
+  },
+  {
+   "lang": "zh",
+   "url": "https://www.bbc.com/zhongwen/trad",
+   "read": true,
+   "seconds": 0.1582,
+   "findings": []
+  },
+  {
+   "lang": "zh",
+   "url": "https://www.bbc.com/zhongwen/articles/c5vgg3lnp8m2o/trad?at_medium=RSS&at_campaign=rss",
+   "read": true,
+   "seconds": 0.1175,
+   "findings": []
+  },
+  {
+   "lang": "zh",
+   "url": "https://www.bbc.com/zhongwen/articles/cqrll8nz8z17o/trad?at_medium=RSS&at_campaign=rss",
+   "read": true,
+   "seconds": 0.1074,
+   "findings": []
+  },
+  {
+   "lang": "zh",
+   "url": "https://www.bbc.com/zhongwen/articles/ck1ll4vvdp8mo/trad?at_medium=RSS&at_campaign=rss",
+   "read": true,
+   "seconds": 0.1091,
+   "findings": []
+  },
+  {
+   "lang": "zh",
+   "url": "https://www.bbc.com/zhongwen/articles/c51kk770k7wlo/trad?at_medium=RSS&at_campaign=rss",
+   "read": true,
+   "seconds": 0.1336,
+   "findings": []
+  },
+  {
+   "lang": "zh",
+   "url": "https://www.bbc.com/zhongwen/articles/ck799wyr2r5qo/trad?at_medium=RSS&at_campaign=rss",
+   "read": true,
+   "seconds": 0.1053,
+   "findings": []
+  },
+  {
+   "lang": "zh",
+   "url": "https://www.bbc.com/zhongwen/articles/cw3dd9z94m2xo/trad?at_medium=RSS&at_campaign=rss",
+   "read": true,
+   "seconds": 0.1243,
+   "findings": []
+  },
+  {
+   "lang": "zh",
+   "url": "https://www.bbc.com/zhongwen/articles/crz99w1e0qpgo/trad?at_medium=RSS&at_campaign=rss",
+   "read": true,
+   "seconds": 0.1317,
+   "findings": []
+  },
+  {
+   "lang": "zh",
+   "url": "https://www.bbc.com/zhongwen/articles/c6744j0029n3o/trad?at_medium=RSS&at_campaign=rss",
+   "read": true,
+   "seconds": 0.1342,
+   "findings": []
+  },
+  {
+   "lang": "zh",
+   "url": "https://www.bbc.com/zhongwen/articles/c6m223ykzmn7o/trad?at_medium=RSS&at_campaign=rss",
+   "read": true,
+   "seconds": 0.1228,
+   "findings": []
+  },
+  {
+   "lang": "zh",
+   "url": "https://www.bbc.com/zhongwen/articles/ck0jjp27wxlpo/trad?at_medium=RSS&at_campaign=rss",
+   "read": true,
+   "seconds": 0.1157,
+   "findings": []
+  },
+  {
+   "lang": "zh",
+   "url": "https://www.bbc.com/zhongwen/articles/c6gmm7lgzjlwo/trad?at_medium=RSS&at_campaign=rss",
+   "read": true,
+   "seconds": 0.1276,
+   "findings": []
+  }
+ ]
+}
