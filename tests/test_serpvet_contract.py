@@ -83,7 +83,8 @@ def test_request_size_limits_match():
 
 
 def test_parallel_calls_are_answered():
-    server = serve.ThreadingHTTPServer(("127.0.0.1", 0), serve.make_handler(lambda u: pytest.fail("no fetch")))
+    assert serve.Server.request_queue_size >= 128  # Linux CI can't show the macOS resets
+    server = serve.Server(("127.0.0.1", 0), serve.make_handler(lambda u: pytest.fail("no fetch")))
     threading.Thread(target=server.serve_forever, daemon=True).start()
     url = f"http://127.0.0.1:{server.server_address[1]}"
     raw = json.dumps(serpvet_request(INJECTED)).encode()

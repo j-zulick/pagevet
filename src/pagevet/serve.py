@@ -108,13 +108,19 @@ def make_handler(fetcher: Callable[[str], str]) -> type[BaseHTTPRequestHandler]:
     return Handler
 
 
+class Server(ThreadingHTTPServer):
+    """Python 3.14 and older queue 5 waiting connections, so macOS resets some of 8 parallel calls."""
+
+    request_queue_size = max(128, ThreadingHTTPServer.request_queue_size)
+
+
 def main(argv: list[str] | None = None) -> int:
     parser = argparse.ArgumentParser(prog="pagevet-serve", description="Run PageVet as a local HTTP API.")
     parser.add_argument("--version", action="version", version=f"%(prog)s {__version__}")
     parser.add_argument("--host", default="127.0.0.1")
     parser.add_argument("--port", type=int, default=8790)
     args = parser.parse_args(argv)
-    server = ThreadingHTTPServer((args.host, args.port), make_handler(lambda u: fetch(u, allow_private=False, max_bytes=MAX_BODY)))
+    server = Server((args.host, args.port), make_handler(lambda u: fetch(u, allow_private=False, max_bytes=MAX_BODY)))
     sys.stderr.write(f"pagevet-serve: http://{args.host}:{args.port} (POST /scan, /guard; GET /health)\n")
     try:
         server.serve_forever()
