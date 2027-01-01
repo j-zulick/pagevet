@@ -21,22 +21,42 @@ import os
 import re
 from collections.abc import Callable
 from dataclasses import dataclass, field
+from typing import TYPE_CHECKING
+
+if TYPE_CHECKING:
+    import httpx
 
 Post = Callable[[str, dict, dict], dict]   # (url, headers, json body) -> parsed JSON
 Get = Callable[[str, dict], str]           # (url, headers) -> body text
+
+# crawlee-server answers when the whole crawl is done. By default it crawls for up to 150 s (CRAWL_MAX_SECONDS) and then
+# finishes the pages it is on. Versions up to 2.5.9 can need 95 s or more for that when a page or Firecrawl hangs. A crawl
+# ahead of it in the queue, a slow sitemap or other settings can also take it past this limit; the error then says it may still be running.
+CRAWL_WAIT = 180.0
 
 
 class SourceError(RuntimeError):
     """A page source is not configured or answered with an error."""
 
 
-def _post(url: str, headers: dict, body: dict, timeout: float = 120.0) -> dict:
+def _post(url: str, headers: dict, body: dict, timeout: float | httpx.Timeout = 120.0) -> dict:
     import httpx
 
     resp = httpx.post(url, headers=headers, json=body, timeout=timeout)
     if resp.status_code >= 400:
         raise SourceError(f"{url.split('?')[0]} answered HTTP {resp.status_code}")
     return resp.json()
+
+
+def _post_crawl(url: str, headers: dict, body: dict) -> dict:
+    """POST a crawl and wait ``CRAWL_WAIT`` seconds for the answer. A server that can't be reached still fails as in ``_post``."""
+    import httpx
+
+    try:
+        return _post(url, headers, body, httpx.Timeout(120.0, read=CRAWL_WAIT))
+    except httpx.ReadTimeout:
+        raise SourceError("the crawl may still be queued or running: crawlee-server timed out, "
+                          f"no answer in {CRAWL_WAIT:.0f} s. Wait before retrying") from None
 
 
 def _get(url: str, headers: dict, timeout: float = 60.0) -> str:
@@ -149,7 +169,7 @@ def _host(url: str) -> str:
     return urlsplit(url).hostname or ""
 
 
-def crawl(start_url: str | list[str], max_pages: int = 25, post: Post = _post, get: Get = _get,
+def crawl(start_url: str | list[str], max_pages: int = 25, post: Post = _post_crawl, get: Get = _get,
           mode: str = "crawl", report: dict | None = None) -> tuple[list[CrawledPage], list[str]]:
     """Crawl through crawlee-server with page capture on; return (pages, notes).
 

@@ -100,3 +100,38 @@ def test_crawl_page_mode_batches_and_reports_unread(monkeypatch):
         sources.crawl([f"https://a.example/{i}" for i in range(11)], post=post)
     with pytest.raises(ValueError):
         sources.crawl("https://a.example/", mode="spider", post=post)
+
+
+def _crawl_env(monkeypatch, url="http://crawl.internal:8794"):
+    monkeypatch.setenv("PAGEVET_CRAWL_URL", url)
+    monkeypatch.setenv("PAGEVET_CRAWL_TOKEN", "t")
+
+
+def test_only_crawls_wait_for_a_whole_crawl(monkeypatch):
+    import httpx
+
+    waits = []
+
+    def post(url, headers, json, timeout):
+        waits.append(httpx.Timeout(timeout))
+        return httpx.Response(200, json={"records": [], "data": {"rawHtml": HIDDEN}})
+
+    monkeypatch.setattr(httpx, "post", post)
+    _crawl_env(monkeypatch)
+    monkeypatch.setenv("PAGEVET_FIRECRAWL_URL", "http://fc.internal:3002")
+    sources.crawl("https://a.example/")
+    sources.firecrawl_fetcher()("https://a.example/")
+    crawl, firecrawl = waits
+    assert crawl.read == 180  # crawlee-server crawls for up to 150 s by default, then finishes its pages
+    assert crawl.connect == 120  # a server that is down is noticed as soon as before
+    assert firecrawl == httpx.Timeout(120)
+
+
+def test_a_crawl_without_an_answer_says_it_may_still_be_running(monkeypatch):
+    import socket
+
+    with socket.create_server(("127.0.0.1", 0)) as silent:  # takes the connection, never answers
+        _crawl_env(monkeypatch, f"http://127.0.0.1:{silent.getsockname()[1]}")
+        monkeypatch.setattr(sources, "CRAWL_WAIT", 0.2)
+        with pytest.raises(sources.SourceError, match="may still be queued or running.*timed out"):
+            sources.crawl("https://a.example/")

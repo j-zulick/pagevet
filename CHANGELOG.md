@@ -2,7 +2,12 @@
 
 All notable changes, newest first. Versions follow [semantic versioning](https://semver.org/); the public interface and how it may change are in [docs/API.md](docs/API.md#stability).
 
-## [Unreleased]
+## [1.1.6] - 2027-01-01
+- **Fixed: PageVet waits longer for a crawl.** crawlee-server answers only when the whole crawl is done, and by default it crawls for up to 150 seconds. PageVet stopped waiting after 120 and lost the result. `--crawl` and the crawlee-server step of `--via auto` now wait up to 180 seconds. crawlee-server 2.5.9 and older can take longer when a page hangs (2.6.0 answers within 165 seconds by default); the error from `--crawl` then says the crawl may still be running (`--via auto` can cut that short when the earlier steps failed too). Other sources wait as long as before.
+- **Fixed: `pagevet-serve` no longer hangs when it can't start a thread for a call while its log pipe is full.** It got stuck writing the error, took no more calls and ignored Ctrl-C. The call is now closed, and the log line is left out if there is no room for it.
+- **Fixed: Ctrl-C on `pagevet-serve` during calls no longer ends in "Fatal Python error".** Python could exit while a call was still writing its log line. Now the calls being answered can finish, and then the ones still queued are answered one at a time, all within about 5 seconds. A second Ctrl-C stops the wait. More work than fits in that time still goes unanswered, so calls that arrive just before Ctrl-C while a very long page is being scanned may get no answer. An idle connection doesn't hold up the stop.
+- **Fixed: a call to `pagevet-serve` keeps its answer when the program reading the log has gone.**
+- No pattern or severity changes: the same pages get the same findings as with 1.1.4. Version 1.1.5 was not released; its changes are in this version.
 
 ## [1.1.4] - 2026-12-23
 - **Fixed: `pagevet-serve` no longer resets parallel calls on macOS with Python 3.14 or older.** Those versions queue at most 5 waiting connections, so some of 8 parallel calls failed with "connection reset" (27 of 320 in one run); the queue is now at least 128 and none fail. Python 3.15, which the container uses, already had a longer queue.
